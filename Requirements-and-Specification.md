@@ -42,7 +42,6 @@ mm/dd/yyyy, version Major.minor
 
 **Exceptions**
 * The username and password entered are incorrect or blank
-  * Alert the appropriate warning message.
 
 **Acceptance Test**
 * Users who succeed in logging in should be redirected to the main page and be able to view their profile information instead of the login button at the top of the web.
@@ -70,7 +69,6 @@ mm/dd/yyyy, version Major.minor
 
 **Exceptions**
 * Duplicate user name or nickname, or incorrect field exists.
-  * Alert the appropriate warning message.
 
 **Acceptance Test**
 * Users who succeed in signing up should be redirected to the main page and be able to view their profiles at the top of the web while logged in to the account.
