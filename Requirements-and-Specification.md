@@ -24,21 +24,21 @@ mm/dd/yyyy, version Major.minor
 ### #1 - Log in (Sprint ?)
 
 **Story**
-
-As a regular user,  
-I want to log in and use various functions of the web service.  
-So that I can take actions that require login, such as checking my profile or writing a post.
+> _**As a**_ FITogether user,  
+> _**I want to**_ log in with my account,  
+> _**So that**_ I can do various actions that require account information, such as looking at my profile or writing a post.
 
 **Actor**
-* Users who already have an account and are logged out
+* A regular user
 
 **Precondition**
-* The user must be in a logout state, not a login state.
+* The user should have already signed up and created his own account.
+* The user must not be in the login state.
 
 **Scenario**
-1. The actor clicks the login button at the top of the web, or enters a page that is accessible only to the login users.
+1. The actor clicks the login button at the top of the web, or enters a page that is accessible only login users can access.
 2. The actor enters his username and password and clicks the login button.
-3. Upon successful login, the user is redirected to the main screen.
+3. Upon successful login, the user is redirected to the main page.
 
 **Exceptions**
 * The username and password entered are incorrect or blank
@@ -46,34 +46,38 @@ So that I can take actions that require login, such as checking my profile or wr
 
 **Acceptance Test**
 * Users who succeed in logging in should be redirected to the main page and be able to view their profile information instead of the login button at the top of the web.
+* If the user fails to log in, the user must stay on the login page without redirect, and a message corresponding to the cause of the failure must be alerted.
 
 
 ### #2 - Sign up (Sprint ?)
 
 **Story**
-
-As a ,  
-I want to .  
-So that .
+> _**As a**_ user who want to use FITogether for the first time,  
+> _**I want to**_ create my own account,  
+> _**So that**_ I can log in with my account and use various functions of FITogether.
 
 **Actor**
-* ...
+* User without an account
 
 **Precondition**
-* ...
+* The user must not be in the login state.
 
 **Scenario**
-1. Scenario can be more than one.
-2. ...
-3. ...
+1. The actor clicks the login button at the top of the web, or enters a page that is accessible only login users can access.
+2. The actor clicks the create new account button at the bottom of the login page.
+3. The actor enters the information needed to create an account. Items required are username, password, password confirm, height, weight, and gender.
+4. 
 
 **Exceptions**
-* ...
-  * ...
+* ???
+  * ???
 
 **Acceptance Test**
-* Acceptance Test can be more than one.
+* ???
+* ???
 
 
 ## User Interface Requirements
 ...
+
+***
