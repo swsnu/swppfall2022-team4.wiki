@@ -52,7 +52,7 @@ mm/dd/yyyy, version Major.minor
 ### #2 - Sign up (Sprint ?)
 
 **Story**
-> _**As a**_ user who want to use FITogether for the first time,  
+> _**As a**_ user who is new to FITogether,  
 > _**I want to**_ create my own account,  
 > _**So that**_ I can log in with my account and use various functions of FITogether.
 
@@ -86,7 +86,7 @@ mm/dd/yyyy, version Major.minor
 **Story**
 > _**As a**_ regular user,  
 > _**I want to**_ log out,  
-> _**So that**_ I can get out of the login status after using the service.
+> _**So that**_ I can get out of the login state after using the service.
 
 **Actor**
 * A regular user
