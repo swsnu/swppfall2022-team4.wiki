@@ -79,5 +79,3 @@ mm/dd/yyyy, version Major.minor
 
 ## User Interface Requirements
 ...
-
-***
