@@ -75,6 +75,10 @@ mm/dd/yyyy, version Major.minor
 **Acceptance Test**
 * Users who succeed in signing up should be redirected to the main page and be able to view their profiles at the top of the web while logged in to the account.
 * If the user fails to sign up, the user must stay on the signup page without redirect, and a message corresponding to the cause of the failure must be alerted.
+  * If a user with the same username or nickname already exists, alert the message that it is duplicated.
+  * If the password and password confirm do not match, the mismatch message is alerted.
+  * Alert a warning message if an empty or unselected field exists.
+  * If body information data such as height or weight is abnormally input, an invalid message is alerted.
 
 
 ## User Interface Requirements
