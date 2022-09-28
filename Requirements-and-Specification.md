@@ -84,8 +84,8 @@ mm/dd/yyyy, version Major.minor
 ### #3 - Log out (Sprint ?)
 
 **Story**
-> _**As a**_ regular user,
-> _**I want to**_ log out,
+> _**As a**_ regular user,  
+> _**I want to**_ log out,  
 > _**So that**_ I can get out of the login status after using the service.
 
 **Actor**
