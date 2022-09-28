@@ -48,7 +48,7 @@ mm/dd/yyyy, version Major.minor
 **Acceptance Test**
 * **GIVEN** that the user enters a valid username and password
 * **WHEN** the user clicks login button
-* **THEN** the user is redirected to the main page and be able to view profile information instead of the login text at the top of the web
+* **THEN** the page is redirected to the main page and be able to view profile information instead of the login text at the top of the web
 * **GIVEN** that the user entered a blank or incorrect username and password
 * **WHEN** the user clicks login button
 * **THEN** the user stays on the page without redirecting, and error message for blank or incorrect input is alerted
@@ -83,7 +83,7 @@ mm/dd/yyyy, version Major.minor
 * **GIVEN** that the user enters valid inputs
 * **WHEN** the user clicks signup button
 * **THEN** the user's account is created on the server based on the input value
-* **THEN** the user is redirected to the main page and be able to view profile information instead of the login text at the top of the web
+* **THEN** the page is redirected to the main page and be able to view profile information instead of the login text at the top of the web
 * **GIVEN** that the user enters one or more invalid input
 * **WHEN** the user clicks signup button
 * **THEN** the user stays on the page without redirecting, and error message is alerted. The message appears appropriate for each situation, such as duplicate values with already existing accounts, incorrect password verification, empty or unselected values, or abnormal body information figures.
@@ -115,7 +115,7 @@ mm/dd/yyyy, version Major.minor
 * **GIVEN** that the user is working on tasks that require account information, such as modifying profiles
 * **WHEN** the user clicks logout button
 * **THEN** the user state becomes a logout state.
-* **THEN** the page is redirected to the main page without any errors.
+* **THEN** the page is redirected to the main page without any errors or alerts.
 
 
 ## User Interface Requirements
