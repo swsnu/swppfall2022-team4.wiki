@@ -118,5 +118,46 @@ mm/dd/yyyy, version Major.minor
 * **THEN** the page is redirected to the main page without any errors or alerts.
 
 
+### #4 - Check profile (Sprint ?)
+
+**Story**
+> _**As a**_ regular user,  
+> _**I want to**_ check the profile of myself or other users,  
+> _**So that**_ I can see basic information or a list of posts written, and send messages to others.
+
+**Actor**
+* A regular user
+
+**Precondition**
+* None
+
+**Scenario**
+1. The actor enters his/her profile page. 
+2. The actor checks related information such as profile picture, nickname, and list of writing.
+3. The actor clicks the 'edit profile' button, changes nickname and profile picture, and then clicks the confirm button.
+4. The information appears with changes.
+5. The actor enters another person's profile page.
+6. The actor clicks the 'send message' button on the profile page and sends a message related to the exercise question.
+7. The actor looks up the post about the exercise routine in the list of posts written on the profile page.
+
+**Exceptions**
+* Access the profile page of a non-existent user
+* Attempt to change profile to invalid input value
+
+**Acceptance Test**
+* **GIVEN** that the user is not logged in
+* **WHEN** the user enters another user's profile page
+* **THEN** the user can only see published information such as nicknames and written posts
+* **THEN** the user cannot use profile editing or message sending functions
+* **GIVEN** that the user is logged in
+* **WHEN** the user enters his/her profile page
+* **THEN** the user can check all related information by changing the tab at the top and edit the profile. The 'send message' button is not visible
+* **WHEN** the user enters another user's profile page
+* **THEN** the user can only see published information, such as nicknames or written articles, and can start chatting with the 'send message' button
+* **GIVEN** that the user regardless of login status
+* **WHEN** the user enters the profile page of a user who does not exist
+* **THEN** The user receives a "non-existent user" message, and the page is redirected to the main page.
+
+
 ## User Interface Requirements
 ...
