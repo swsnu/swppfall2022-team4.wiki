@@ -159,5 +159,39 @@ mm/dd/yyyy, version Major.minor
 * **THEN** The user receives a "non-existent user" message, and the page is redirected to the main page.
 
 
+### #5 - Sign out (Sprint ?)
+
+**Story**
+> _**As a**_ regular user,  
+> _**I want to**_ delete my FITogether account,  
+> _**So that**_ I can erase my account and the data related to my account from the FITogether server.
+
+**Actor**
+* A regular user
+
+**Precondition**
+* The user must be in the login state.
+
+**Scenario**
+1. The actor clicks on the 'sign out' text on his/her profile page.
+2. A pop-up window appears to check the password, and the actor enters the password correctly.
+3. The page is redirected to the sign out page.
+4. After reading the instructions, the actor finally clicks the confirm button.
+5. The FITogether server deletes data about the actor.
+6. The actor becomes a logout state and page is redirected to the main page.
+
+**Exceptions**
+* The password is wrong
+
+**Acceptance Test**
+* **GIVEN** that the user clicks on the sign out text and looks at the pop-up window
+* **WHEN** the user enters the wrong password
+* **THEN** A warning message alerts for the wrong input, the pop-up window disappears, and the user sees the profile page
+* **GIVEN** that the user has written a number of posts and comments and belongs to groups and chat rooms
+* **WHEN** the user finally clicks the sign out button
+* **THEN** posts and comments written by the user are deleted, processed as leaving the group or chat room to which the user belongs, and if the user was the group leader, it is delegated to any user
+* **THEN** the page is redirected to the main page, and the user becomes a logout state
+
+
 ## User Interface Requirements
 ...
