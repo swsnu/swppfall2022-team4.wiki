@@ -188,5 +188,65 @@ mm/dd/yyyy, version Major.minor
 * **THEN** the page is redirected to the main page, and the user becomes a logout state
 
 
+### #6 - Chatting (Sprint ?)
+
+**Story**
+> _**As a**_ regular user,  
+> _**I want to**_ chat with other users,  
+> _**So that**_ I can share useful information about exercise.
+
+**Actor**
+* A regular user X, Y
+
+**Precondition**
+* X and Y are both FITogether users.
+
+**Scenario**
+1. Actor X is on actor Y's profile page.
+2. Actor X clicks 'send message' button.
+3. The page is redirected to the chat page.
+4. Actor X sends a question message about exercise to actor Y.
+5. Actor Y receives a notification about the message.
+6. Actor Y checks the message on the chat page and replies to it.
+7. Actor X checks reply message and continues the conversation.
+
+**Exceptions**
+* ???
+* ???
+
+**Acceptance Test**
+* **GIVEN** ???
+* **WHEN** ???
+* **THEN** ???
+
+
+### #7 - Notification (Sprint ?)
+
+**Story**
+> _**As a**_ ???,  
+> _**I want to**_ ???,  
+> _**So that**_ ???.
+
+**Actor**
+* ???
+
+**Precondition**
+* ???
+* ???
+
+**Scenario**
+1. ???
+2. ???
+3. ???
+
+**Exceptions**
+* ???
+
+**Acceptance Test**
+* **GIVEN** ???
+* **WHEN** ???
+* **THEN** ???
+
+
 ## User Interface Requirements
 ...
