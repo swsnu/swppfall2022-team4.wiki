@@ -247,7 +247,7 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Scenario**
 1. The actor logs in.
-2. The actor confirms that a new notification has arrived from notification icon at the top of the web.
+2. The actor reads that a new notification has arrived from notification icon at the top of the web.
 3. The actor clicks notification icon and then clicks 'more notifications' to go to notification page.
 4. The actor sees several new comments posted on actor's recent post.
 5. The actor clicks on the notification to go to post page, reads the comments, and leaves a reply.
