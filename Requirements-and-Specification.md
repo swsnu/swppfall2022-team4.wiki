@@ -247,9 +247,9 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Scenario**
 1. The actor logs in.
-2. The actor reads that a new notification has arrived from notification icon at the top of the web.
+2. The actor sees that a new notification has arrived from notification icon at the top of the web.
 3. The actor clicks notification icon and then clicks 'more notifications' to go to notification page.
-4. The actor sees several new comments posted on actor's recent post.
+4. The actor finds out that there are several new comments posted on actor's recent post.
 5. The actor clicks on the notification to go to post page, reads the comments, and leaves a reply.
 
 **Exceptions**
@@ -262,7 +262,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the page is redirected to a page of content related to the notification
 * **GIVEN** that the user has not yet checked the notification, and the content indicated by the notification has already been deleted
 * **WHEN** the user clicks on one of the notifications
-* **THEN** An alarm is alerted that the corresponding content has been deleted, and the page is redirected back to the notification page
+* **THEN** An alarm message is alerted that the corresponding content has been deleted, and the page is redirected back to the notification page
 
 
 ## User Interface Requirements
