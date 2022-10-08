@@ -8,15 +8,22 @@ mm/dd/yyyy, version Major.minor
 
 
 ## Project Abstract
-... (~200 words)
+FITogether is a web service that helps individuals exercise in various ways. Users can create or participate in a group challenge. In the group challenge, they can perform and certify certain exercises with the members over a period of time. Users can record individual exercise logs on the web service, and when they register physical information and exercise records, they will see visualized exercise logs. Users can share exercise logs, exercise routines, questions, and information, and access exercise-related news, videos, and more from the web service. All posts are automatically tagged by AI and can retrieve classified information. Users can chat freely with each other and video call if necessary.
 
 
 ## Customer
-...
+FITogether's target is anyone interested in fitness and health. As more and more people enjoy exercising day by day, we want to provide various services that can help and motivate them. We expect FITogether to be particularly helpful to the following people.
+- Those who have just started exercising and don't know how to start
+- Those who want to systematically manage their exercise logs and compare them to others
+- Those who want to encourage each other and move forward with common goals
+- Those who want information ranging from exercise routines to exercise place reviews or helpful fitness tips
 
 
 ## Competitive Landscape
-...
+As interest about health and fitness increased so far, there were many fitness-related web services or applications which include '_Planfit_', '_SoundGym_', '_Fleek_', '_BodyCalendar_', '_DaGym_', '_MonsterZym_', '_Challengers_', etc. These services provide some information for exercise types and fitness centers, recommend routine based on user's information, or include community systems. However, those features are distributed over the different services, heavily focused on only the mobile devices, and provide somewhat different information depending on the service the user uses. The following figure and table summarize the features of those services. As those services are selected based on their special features or the number of users, the figure can be regarded as a brief summary of related business.
+![image](https://user-images.githubusercontent.com/79067549/194710644-d2a814ff-0b5d-4286-a60a-e6ac71c29066.png)
+![image](https://user-images.githubusercontent.com/79067549/194710646-891d4651-b4ea-4e3a-844d-c6a2086d34c3.png)  
+Distributed information about fitness might confuse beginners since there is no exclusive service where they can get the most useful information. Moreover, strong motivation is required to persist their challenge, and especially, this is the case for fitness. For these reasons, FITogether will provide strong motivation through **the group system and the challenge system**. Also, we will provide **well-organized information** for each exercise type and build **a versatile community** through which lots of information can be shared.
 
 
 ## User Stories
