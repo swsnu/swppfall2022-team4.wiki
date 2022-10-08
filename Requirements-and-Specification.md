@@ -218,41 +218,51 @@ Distributed information about fitness might confuse beginners since there is no 
 7. Actor X checks reply message and continues the conversation.
 
 **Exceptions**
-* ???
-* ???
+* Send an empty message
+* Access chat room with user who has signed out
 
 **Acceptance Test**
-* **GIVEN** ???
-* **WHEN** ???
-* **THEN** ???
+* **GIVEN** that user X is on user Y's profile page
+* **WHEN** user X clicks 'send message' button and sends a message to user Y
+* **THEN** user Y can see that a message has arrived from a notification icon or a notification page
+* **THEN** user Y can see that a chat room with user X has newly appeared in the chat room list
+* **THEN** user Y can send a message and continue the conversation as user X did
+* **GIVEN** that the user is in one of the chat rooms
+* **WHEN** the user doesn't enter anything in the message input
+* **THEN** the send message button is disabled and appears in a non-clickable
 
 
 ### #7 - Notification (Sprint ?)
 
 **Story**
-> _**As a**_ ???,  
-> _**I want to**_ ???,  
-> _**So that**_ ???.
+> _**As a**_ regular user,  
+> _**I want to**_ know if there's a new notification,  
+> _**So that**_ I can interact with other users and check their responses.
 
 **Actor**
-* ???
+* A regular user
 
 **Precondition**
-* ???
-* ???
+* The user must be in the login state.
 
 **Scenario**
-1. ???
-2. ???
-3. ???
+1. The actor logs in.
+2. The actor confirms that a new notification has arrived from notification icon at the top of the web.
+3. The actor clicks notification icon and then clicks 'more notifications' to go to notification page.
+4. The actor sees several new comments posted on actor's recent post.
+5. The actor clicks on the notification to go to post page, reads the comments, and leaves a reply.
 
 **Exceptions**
-* ???
+* Notifications related to deleted content
 
 **Acceptance Test**
-* **GIVEN** ???
-* **WHEN** ???
-* **THEN** ???
+* **GIVEN** that the user is on notification page and is viewing various types of notifications
+* **WHEN** the user clicks on one of the notifications
+* **THEN** clicked notification is deleted from the notification list
+* **THEN** the page is redirected to a page of content related to the notification
+* **GIVEN** that the user has not yet checked the notification, and the content indicated by the notification has already been deleted
+* **WHEN** the user clicks on one of the notifications
+* **THEN** An alarm is alerted that the corresponding content has been deleted, and the page is redirected back to the notification page
 
 
 ## User Interface Requirements
