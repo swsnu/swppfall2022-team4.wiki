@@ -61,7 +61,7 @@ Distributed information about fitness might confuse beginners since there is no 
 ### #2 - Sign up
 
 **Meta Specs**
-* **Feature**: Create account for FITogether service
+* **Feature**: Create an account for FITogether service
 * **Actor**: User without an account
 * **Precondition**: The user must not be in the login state.
 
@@ -480,6 +480,137 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks 'Delete Group' button
 * **THEN** pop-up is showed up, and if the user clicks 'ok', then the page is redirected to 'my page'
 
+### #19 - Posts list page   
 
+**Meta Specs**
+* **Feature**: See the paginated posts of our community.
+* **Actor**: Users who want to see posts of our community.
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user gets into this page through the header, can see recent posts. 
+2. If the user clicks ‘post’, then the page is redirected to the post detail page.
+3. If the user clicks 'tag', then the posts are filtered based on those active tags. And the active tags will be saved into user information for the default tags setting.
+4. If the user clicks ‘Search button’, then search results will appear based on keyword and the active tags.   
+
+**Exceptions**
+* No posts in specified condition.   
+* Search with empty keyword.   
+
+**Acceptance Test**
+* **GIVEN** that the user is logged in
+* **WHEN** the user clicks 'Community' tab
+* **THEN** recent posts with default tags listed on the page
+* **WHEN** the user clicks 'Search' button
+* **THEN** recent posts with active tags and the keyword listed on the page
+* **WHEN** the user clicks each post
+* **THEN** the user enters the detail page of the post
+
+### #20 - Posts creation page   
+
+**Meta Specs**
+* **Feature**: Create a post.
+* **Actor**: Users who want to create a post.
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user is on the posts list page. 
+2. If the user clicks ‘create’ button, then the page is redirected to the post creation page.
+3. The user fills information needed to create a post. Title and Content(plain text) are required. Image, workout log, and tags are optional.
+4. The user can link existing tags or create new tag.
+4. The user clicks 'create confirmation' button.
+5. If the creation is successful, the post would be registered in DB and the page is redirected to the post detail page.
+
+**Exceptions**
+* Empty or too long title and contents.   
+* Inappropriate(ex. Too big) image.   
+
+**Acceptance Test**
+* **GIVEN** that the user is logged in and enters the creation page
+* **WHEN** the user clicks 'more tag' button to link tags for the post
+* **THEN** the dialog for the tag registration would appear
+* **WHEN** the user links or creates a tag for the post and clicks 'confirmation' button to finish the tag task
+* **THEN** the dialog would disappear and the tags would successfully linked to the post
+* **WHEN** the user fills valid title and contents for the post, and clicks 'create confirmation' button
+* **THEN** the post is created on the server and the page is redirected to the post detail page
+
+# Proceeding...
+### #21 - Post detail page(post read, delete, comment CRUD, author profile, toggle not, like, scrap, dislike (also for comments))   
+
+**Meta Specs**
+* **Feature**: Create a post.
+* **Actor**: Users who want to create a post.
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user is on the posts list page. 
+2. 
+
+**Exceptions**
+* 
+
+**Acceptance Test**
+* **GIVEN** 
+* **WHEN** 
+* **THEN** 
+
+### #22 - Post edit page   
+
+**Meta Specs**
+* **Feature**: Create a post.
+* **Actor**: Users who want to create a post.
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user is on the posts list page. 
+2. 
+
+**Exceptions**
+* 
+
+**Acceptance Test**
+* **GIVEN** 
+* **WHEN** 
+* **THEN** 
+
+### #23 - Place lobby page   
+
+**Meta Specs**
+* **Feature**: Create a post.
+* **Actor**: Users who want to create a post.
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user is on the posts list page. 
+2. 
+
+**Exceptions**
+* 
+
+**Acceptance Test**
+* **GIVEN** 
+* **WHEN** 
+* **THEN** 
+
+### #24 - Workout information lobby page   
+
+**Meta Specs**
+* **Feature**: Create a post.
+* **Actor**: Users who want to create a post.
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user is on the posts list page. 
+2. 
+
+**Exceptions**
+* 
+
+**Acceptance Test**
+* **GIVEN** 
+* **WHEN** 
+* **THEN** 
+
+TODO: my page favlist, scrap list.
 ## User Interface Requirements
 ...
