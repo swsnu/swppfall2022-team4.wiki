@@ -344,7 +344,7 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Meta Specs**
 * **Feature**: Create a new group
-* **Actor**: Who want to make public or private group
+* **Actor**: Those who want to make public or private group
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
