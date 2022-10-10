@@ -591,26 +591,65 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Meta Specs**
 * **Feature**: Edit the comment. Delete the comment.
-* **Actor**: Users who want to read the post.
-* **Precondition**: The user must be in the login state.
+* **Actor**: Users who want to edit or delete the post.
+* **Precondition**: The user must be in the login state and the user wrote the comment.
 
 **Scenario**
-1. The user is on the posts list page. 
-2. 
+1. The user is on the post detail page. 
+2. If the user clicks 'edit' button for the comment that the user wrote, then the form for the edit would appear.
+3. The user can finish the edition through 'edit confirmation' button and a notification is triggered.
+4. The user can cancel the edition through 'edit cancel' button.
+5. If the user clicks 'delete' button for the comment that the user wrote, then the alert for the deletion would appear.
+6. The user can confirm the deletion through 'delete confirmation' button, then the comment would be deleted from the server and a notification is triggered.
 
 **Exceptions**
-* 
+* Empty comment.
+* Already deleted comment.
 
 **Acceptance Test**
-* **GIVEN** 
-* **WHEN** 
-* **THEN** 
+* **GIVEN** that the user is logged in and wrote the comment
+* **GIVEN** the user is in the post detail page
+* **WHEN** the user clicks 'edit' button of the comment
+* **THEN** the edit form should appear and the user can finish or cancel the edition
+* **WHEN** the user confirms the edition
+* **THEN** the comment is edited in the server and a notification is triggered
+* **WHEN** the user clicks 'delete' button of the comment
+* **THEN** the delete alert should appear and the user can confirm or cancel the deletion
+* **WHEN** the user confirms the deletion
+* **THEN** the comment is deleted from the server and a notification is triggered
 
 ### #24 - Post edit page   
 
 **Meta Specs**
-* **Feature**: Create a post.
-* **Actor**: Users who want to create a post.
+* **Feature**: Edit a post.
+* **Actor**: Users who want to edit a post.
+* **Precondition**: The user must be in the login state and the user created the post.
+
+**Scenario**
+1. The user is on the post detail page. 
+2. The user clicks the 'edit' button.
+3. The page is redirected to the post edit page.
+4. The user edits the title and the contents.
+5. The user clicks 'edit confirmation' button.
+5. The FITogether server edits data about the post.
+6. The page is redirected to the post detail page and the notification is triggered.
+
+**Exceptions**
+* Empty or too long title and contents.   
+* Inappropriate(ex. Too big) image.   
+
+**Acceptance Test**
+* **GIVEN** that the user clicks 'edit' button and the page is redirected to the post edit page
+* **GIVEN** the user edit the data related to the post
+* **WHEN** the user clicks confirmation button
+* **THEN** the post are edited in the server
+* **THEN** the page is redirected to the post detail page and the notification is triggered.
+
+### #25 - Place lobby page1   
+
+**Meta Specs**
+* **Feature**: Map for places. Search places. Read about a place.
+* **Actor**: Users who want to look through places.
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
@@ -625,38 +664,39 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** 
 * **THEN** 
 
-### #25 - Place lobby page   
+### #26 - Place lobby page2
 
 **Meta Specs**
-* **Feature**: Create a post.
-* **Actor**: Users who want to create a post.
+* **Feature**: Create a place.
+* **Actor**: Users who want to look through places.
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The user is on the posts list page. 
+1. The user is on the place lobby page. 
 2. 
 
 **Exceptions**
-* 
+* Invalid location(ex. out of South Korea).
+* Empty fields.
 
 **Acceptance Test**
 * **GIVEN** 
 * **WHEN** 
 * **THEN** 
 
-### #26 - Workout information lobby page   
+### #27 - Workout information lobby page   
 
 **Meta Specs**
-* **Feature**: Create a post.
-* **Actor**: Users who want to create a post.
+* **Feature**: Crawl and Organize information about the workout.
+* **Actor**: Users who want to get information about the workout.
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The user is on the posts list page. 
+1. The user clicks 'information' tab in the header. 
 2. 
 
 **Exceptions**
-* 
+* None.
 
 **Acceptance Test**
 * **GIVEN** 
