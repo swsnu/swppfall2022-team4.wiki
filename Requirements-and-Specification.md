@@ -21,30 +21,23 @@ FITogether's target is anyone interested in fitness and health. As more and more
 
 ## Competitive Landscape
 As interest about health and fitness increased so far, there were many fitness-related web services or applications which include '_Planfit_', '_SoundGym_', '_Fleek_', '_BodyCalendar_', '_DaGym_', '_MonsterZym_', '_Challengers_', etc. These services provide some information for exercise types and fitness centers, recommend routine based on user's information, or include community systems. However, those features are distributed over the different services, heavily focused on only the mobile devices, and provide somewhat different information depending on the service the user uses. The following figure and table summarize the features of those services. As those services are selected based on their special features or the number of users, the figure can be regarded as a brief summary of related business.
-![image](https://user-images.githubusercontent.com/79067549/194710644-d2a814ff-0b5d-4286-a60a-e6ac71c29066.png)
+![image](https://user-images.githubusercontent.com/79067549/194710644-d2a814ff-0b5d-4286-a60a-e6ac71c29066.png)  
 ![image](https://user-images.githubusercontent.com/79067549/194710646-891d4651-b4ea-4e3a-844d-c6a2086d34c3.png)  
 Distributed information about fitness might confuse beginners since there is no exclusive service where they can get the most useful information. Moreover, strong motivation is required to persist their challenge, and especially, this is the case for fitness. For these reasons, FITogether will provide strong motivation through **the group system and the challenge system**. Also, we will provide **well-organized information** for each exercise type and build **a versatile community** through which lots of information can be shared.
 
 
 ## User Stories
 
-### #1 - Log in (Sprint ?)
+### #1 - Log in
 
-**Story**
-> _**As a**_ FITogether user,  
-> _**I want to**_ log in with my account,  
-> _**So that**_ I can do various actions that require account information, such as looking at my profile or writing a post.
-
-**Actor**
-* A regular user
-
-**Precondition**
-* The user should have already signed up and created his/her own account.
-* The user should not be in the login state.
+**Meta Specs**
+* **Feature**: Log in for FITogether service
+* **Actor**: A regular user
+* **Precondition**: The user should have already signed up and created his/her own account, and not be in the login state.
 
 **Scenario**
-1. The actor is on the main page, or tries to enter a page that only login users can access. In the latter case, the page is redirected to the login page.
-2. The actor enters the username and password, and clicks login button.
+1. The user is on the main page, or tries to enter a page that only login users can access. In the latter case, the page is redirected to the login page.
+2. The user enters the username and password, and clicks login button.
 3. Upon successful login, page is redirected to the main page. Unlike before login, the main page displays various elements such as posts and group recruitment.
 
 **Exceptions**
@@ -62,26 +55,20 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the user stays on the page without redirecting, and error message for blank or incorrect input is alerted
 
 
-### #2 - Sign up (Sprint ?)
+### #2 - Sign up
 
-**Story**
-> _**As a**_ user who is new to FITogether,  
-> _**I want to**_ create my own account,  
-> _**So that**_ I can log in with my account and use various functions of FITogether.
-
-**Actor**
-* User without an account
-
-**Precondition**
-* The user must not be in the login state.
+**Meta Specs**
+* **Feature**: Create account for FITogether service
+* **Actor**: User without an account
+* **Precondition**: The user must not be in the login state.
 
 **Scenario**
-1. The actor is on the main page or the login page.
-2. The actor clicks 'create new account' text at the bottom of the page.
+1. The user is on the main page or the login page.
+2. The user clicks 'create new account' text at the bottom of the page.
 3. The page is redirected to the signup page.
-4. The actor enters information needed to create an account. Inputs required are username, nickname, password, and simple physical information such as height and weight.
-5. The actor clicks signup button.
-6. If the sign up is successful, the actor becomes a login state and page is redirected to the main page.
+4. The user enters information needed to create an account. Inputs required are username, nickname, password, and simple physical information such as height and weight.
+5. The user clicks signup button.
+6. If the sign up is successful, the user becomes a login state and page is redirected to the main page.
 
 **Exceptions**
 * Duplicate username/nickname, or invalid input exists.
@@ -96,24 +83,18 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the user stays on the page without redirecting, and error message is alerted. The message appears appropriate for each situation, such as duplicate values with already existing accounts, incorrect password verification, empty or unselected values, or abnormal body information figures
 
 
-### #3 - Log out (Sprint ?)
+### #3 - Log out
 
-**Story**
-> _**As a**_ regular user,  
-> _**I want to**_ log out,  
-> _**So that**_ I can get out of the login state after using the service.
-
-**Actor**
-* A regular user
-
-**Precondition**
-* The user must be in the login state.
+**Meta Specs**
+* **Feature**: Become logged-off state
+* **Actor**: A regular user
+* **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. Regardless of which page the actor is on, the actor clicks logout button.
+1. Regardless of which page the user is on, the user clicks logout button.
 2. A confirmation message appears stating, "Are you sure you want to log out?"
-3. The actor clicks confirm button.
-4. The actor becomes a logout state and page is redirected to the main page.
+3. The user clicks confirm button.
+4. The user becomes a logout state and page is redirected to the main page.
 
 **Exceptions**
 * None
@@ -125,27 +106,21 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the page is redirected to the main page without any errors or alerts.
 
 
-### #4 - Check profile (Sprint ?)
+### #4 - Check profile
 
-**Story**
-> _**As a**_ regular user,  
-> _**I want to**_ check the profile of myself or other users,  
-> _**So that**_ I can see basic information or a list of posts written, and send messages to others.
-
-**Actor**
-* A regular user
-
-**Precondition**
-* The user must be in the login state.
+**Meta Specs**
+* **Feature**: View user's information
+* **Actor**: A regular user
+* **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The actor enters his/her profile page. 
-2. The actor checks related information such as profile picture, nickname, and list of writing.
-3. The actor clicks 'edit profile' button, changes nickname and profile picture, and then clicks confirm button.
+1. The user enters his/her profile page. 
+2. The user checks related information such as profile picture, nickname, and list of writing.
+3. The user clicks 'edit profile' button, changes nickname and profile picture, and then clicks confirm button.
 4. The information appears with changes.
-5. The actor enters another person's profile page.
-6. The actor clicks 'send message' button on the profile page and sends a message related to the exercise question.
-7. The actor looks up the post about the exercise routine in the list of posts written on the profile page.
+5. The user enters another person's profile page.
+6. The user clicks 'send message' button on the profile page and sends a message related to the exercise question.
+7. The user looks up the post about the exercise routine in the list of posts written on the profile page.
 
 **Exceptions**
 * Access the profile page of a non-existent user
@@ -161,26 +136,20 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** The user receives a "non-existent user" alert, and the page is redirected to the main page.
 
 
-### #5 - Sign out (Sprint ?)
+### #5 - Sign out
 
-**Story**
-> _**As a**_ regular user,  
-> _**I want to**_ delete my FITogether account,  
-> _**So that**_ I can erase my account and the data related to my account from the FITogether server.
-
-**Actor**
-* A regular user
-
-**Precondition**
-* The user must be in the login state.
+**Meta Specs**
+* **Feature**: Delete FITogether account
+* **Actor**: A regular user
+* **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The actor clicks 'sign out' button on his/her profile page.
-2. A pop-up window appears to check the password, and the actor enters the password correctly.
+1. The user clicks 'sign out' button on his/her profile page.
+2. A pop-up window appears to check the password, and the user enters the password correctly.
 3. The page is redirected to the sign out page.
-4. After reading the instructions, the actor finally clicks the confirm button.
-5. The FITogether server deletes data about the actor.
-6. The actor becomes a logout state and page is redirected to the main page.
+4. After reading the instructions, the user finally clicks the confirm button.
+5. The FITogether server deletes data about the user.
+6. The user becomes a logout state and page is redirected to the main page.
 
 **Exceptions**
 * The password is wrong
@@ -195,27 +164,21 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the page is redirected to the main page, and the user becomes a logout state
 
 
-### #6 - Chatting (Sprint ?)
+### #6 - Chatting
 
-**Story**
-> _**As a**_ regular user,  
-> _**I want to**_ chat with other users,  
-> _**So that**_ I can share useful information about exercise.
-
-**Actor**
-* A regular user X, Y
-
-**Precondition**
-* X and Y are both FITogether users.
+**Meta Specs**
+* **Feature**: Communicate by sending messages with other users
+* **Actor**: A regular user X, Y
+* **Precondition**: X and Y are both FITogether users.
 
 **Scenario**
-1. Actor X is on actor Y's profile page.
-2. Actor X clicks 'send message' button.
+1. User X is on user Y's profile page.
+2. User X clicks 'send message' button.
 3. The page is redirected to the chat page.
-4. Actor X sends a question message about exercise to actor Y.
-5. Actor Y receives a notification about the message.
-6. Actor Y checks the message on the chat page and replies to it.
-7. Actor X checks reply message and continues the conversation.
+4. User X sends a question message about exercise to user Y.
+5. User Y receives a notification about the message.
+6. User Y checks the message on the chat page and replies to it.
+7. User X checks reply message and continues the conversation.
 
 **Exceptions**
 * Send an empty message
@@ -232,25 +195,19 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the send message button is disabled and appears in a non-clickable
 
 
-### #7 - Notification (Sprint ?)
+### #7 - Notification
 
-**Story**
-> _**As a**_ regular user,  
-> _**I want to**_ know if there's a new notification,  
-> _**So that**_ I can interact with other users and check their responses.
-
-**Actor**
-* A regular user
-
-**Precondition**
-* The user must be in the login state.
+**Meta Specs**
+* **Feature**: Check for new notifications received
+* **Actor**: A regular user
+* **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The actor logs in.
-2. The actor sees that a new notification has arrived from notification icon at the top of the web.
-3. The actor clicks notification icon and then clicks 'more notifications' to go to notification page.
-4. The actor finds out that there are several new comments posted on actor's recent post.
-5. The actor clicks on the notification to go to post page, reads the comments, and leaves a reply.
+1. The user logs in.
+2. The user sees that a new notification has arrived from notification icon at the top of the web.
+3. The user clicks notification icon and then clicks 'more notifications' to go to notification page.
+4. The user finds out that there are several new comments posted on user's recent post.
+5. The user clicks on the notification to go to post page, reads the comments, and leaves a reply.
 
 **Exceptions**
 * Notifications related to deleted content
@@ -263,6 +220,262 @@ Distributed information about fitness might confuse beginners since there is no 
 * **GIVEN** that the user has not yet checked the notification, and the content indicated by the notification has already been deleted
 * **WHEN** the user clicks on one of the notifications
 * **THEN** An alarm message is alerted that the corresponding content has been deleted, and the page is redirected back to the notification page
+
+
+### #8 - Record the work out logs
+
+**Meta Specs**
+* **Feature**: Record the work out logs about type, weight, reps, and sets
+* **Actor**: Those who want to take notes in a workout
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user clicks “Record Category”. The user can see the personal goal.
+2. The user clicks the specific date on the calendar.
+3. The user chooses the work out type on the drop down. / chooses direct input and enter it manually.
+4. The user inputs weight, rep, and set columns about the work out type. And can duplicate the row.
+5. If the user clicks the completed button, it show the line below and total number of sets.
+6. If the user clicks the END button, it will be saved.
+
+**Exceptions**
+* Attempt to input non-integer or negative-integer on weight, rep, and set columns.
+  * A confirmation message appears, “Wrong information format”.
+
+**Acceptance Test**
+* **GIVEN** that the user is editing the work out logs
+* **WHEN** before clicking the completed button, the user goes to another page
+* **THEN** the changes will be canceled
+* **WHEN** the user clicks the completed button
+* **THEN** the name of the routine is expressed on the calendar
+
+
+### #9 - Duplicate the work out log (whole)
+
+**Meta Specs**
+* **Feature**: Copy and paste the work out log
+* **Actor**: Those who want to record the same log in another day
+* **Precondition**: The user must be in the login state and have more than one work out log.
+
+**Scenario**
+1. The user clicks the duplicate button next to the END button.
+2. The user clicks the paste button next to the duplicate button.
+3. If the log already exists on the date, a confirmation message appears. “Do you really want to overwrite the logs?”
+4. If not or click okay button, the logs will be duplicated on the selected date.
+
+**Exceptions**
+* None
+
+**Acceptance Test**
+* **GIVEN** that the user is editing the work out logs
+* **WHEN** the user clicks the duplicate button
+* **THEN** confirmation message appears, “You have to save first”
+
+
+### #10 - Organize the work out logs in the routines
+
+**Meta Specs**
+* **Feature**: Itemize the work out logs with the routines
+* **Actor**: Those who want to arrange the logs by the routines
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user clicks 'Record Category'. Then, clicks the routine button.
+2. The user clicks (+) button. And enter the name of the new routine.
+3. The user can add the logs to the routine by drag&drop. Or, in the editing part of the log, the user can add the log to the routine by clicking add button.
+4. The user can see the logs for each routines.
+
+**Exceptions**
+* None
+
+**Acceptance Test**
+* **WHEN** the user add the log to the routine by clicking add button
+* **THEN** the user can see the log on that routine
+* **WHEN** the user clicks (+) button and add new routine
+* **THEN** new empty routine appears
+
+
+### #11 - Get group List
+
+**Meta Specs**
+* **Feature**: GET group List
+* **Actor**: Who want to get list of groups
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The actor get into GET group list page.
+2. The actor see list of public groups.
+
+**Exceptions**
+* None
+
+**Acceptance Test**
+* **GIVEN** that the user is logged in
+* **WHEN** the user get into group list page
+* **THEN** group list is showed
+
+
+### #12 - Group specification
+
+**Meta Specs**
+* **Feature**: Group specification
+* **Actor**: Who want to see group specification
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user can get group specification through click 'get started' from Group list page.
+2. The user can see summary, description, specification of the group.
+3. If the user was already joined this group, the user can see 'Already joined' button below which is deactivated.
+4. If the user was not joined this group, the user can see 'Join' button below which is activated.
+5. If the user clicks ‘Join’ button, then the user is joined to that group. And the button is converted to 'Already joined' which is deactivated.
+
+**Exceptions**
+* None
+
+**Acceptance Test**
+* **GIVEN** that the user is logged in and in group list page
+* **WHEN** the user clicks 'get started' button
+* **THEN** the page is redirected to group specification page
+* **GIVEN** that the user is not in that group
+* **WHEN** the user clicks 'join' button
+* **THEN** the user is joined and button is converted to 'already joined'
+
+
+### #13 - Create group
+
+**Meta Specs**
+* **Feature**: Create group
+* **Actor**: Who want to make public or private group
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user can create group through Group List page > Create Group button.
+2. The user should write in Group Challenge Name, Period, Exercise type(at least 1), Exercise Intensity(corresponding to exercise type), Description.
+3. The user can make group public or private. Default is public.
+4. The user can send invitation to anyone. The user search username and add usernames who will be get invitation.
+5. Click 'Create' then group is created. The page is redirected to that group’s specification page.
+6. Click 'Cancel' then the page is redirected to group list page, and everything is not saved.
+
+**Exceptions**
+* The user clicks 'Cancel' button
+* The user clicks 'Create' before write in every required blank
+
+**Acceptance Test**
+* **GIVEN** that the user is logged in and in group creation page
+* **WHEN** the user clicks 'Create' button
+* **THEN** new group is created and the page is redirected to that group’s specification page
+
+
+### #14 - Group Main page
+
+**Meta Specs**
+* **Feature**: Group > Main
+* **Actor**: Users who want to see joined group page.
+* **Precondition**: The user must be in the login state and joined in group.
+
+**Scenario**
+1. The user can see calendar to the left, and specification to the right.
+2. At first or if there is no clicked date, then specification is blank.
+3. If the user clicks date on calendar, then show members challenges on the left.
+
+**Exceptions**
+* None
+
+**Acceptance Test**
+* **GIVEN** that the user is logged in and joined group
+* **WHEN** the user clicks date of calender
+* **THEN** history of that day is showed up left
+
+
+### #15 - Group Chatting Page
+
+**Meta Specs**
+* **Feature**: Group > Chatting
+* **Actor**: Users who want to chat with others in that group
+* **Precondition**: The user must be in the login state and joined in that group.
+
+**Scenario**
+1. The user can see other member’s every previous chatting
+2. The user can write chatting
+3. The user can delete actor’s own chatting
+
+**Exceptions**
+* Bad network
+* Delete twice or more
+
+**Acceptance Test**
+* **GIVEN** that the user is logged in and joined group
+* **WHEN** the user writes comment on chatting page
+* **THEN** that comment is written to chatting page
+* **WHEN** the user clicks delete button of user's own chatting
+* **THEN** pop-up showed up and if user clicks ‘ok’, chatting is deleted.
+
+
+### #16 - Group Members Page
+
+**Meta Specs**
+* **Feature**: Group > Members
+* **Actor**: Users who want to get list of members of group
+* **Precondition**: The user must be in the login state and joined in that group.
+
+**Scenario**
+1. The user can get list of group members
+2. The user can search group members by username
+3. If the user clicks group member’s icon, then user profile pop-up showed up.
+4. If the user clicks ‘video call’, video call page is opened.
+
+**Exceptions**
+* Bad network when click video call
+
+**Acceptance Test**
+* **GIVEN** that the user is logged in and joined group
+* **WHEN** the user clicks member
+* **THEN** member’s user profile pop-up is showed up
+* **WHEN** the user clicks 'video call'
+* **THEN** video call page is opened
+
+
+### #17 - Group About Page (for member)
+
+**Meta Specs**
+* **Feature**: Group > About
+* **Actor**: Users who are joined that group and want to see specification of group
+* **Precondition**: The user must be in the login state and joined in that group. The user should not be who created the group.
+
+**Scenario**
+1. The user get into this page, can see description and specification of group.
+2. The user can click ‘Exit group’ button.
+3. If the user clicks ‘Exit group’, then pop up showed up.
+4. If the user clicks ‘OK’, then exit group. If the user clicks ‘cancel’ then pop-up is down.
+
+**Exceptions**
+* Click 'cancel' button
+
+**Acceptance Test**
+* **GIVEN** that the user is logged in and joined group
+* **WHEN** the user clicks 'Exit group' button
+* **THEN** pop-up is showed up, and if the user clicks 'ok', then the page is redirected to 'my page'
+
+
+### #18 - Group About Page (for creator)
+
+**Meta Specs**
+* **Feature**:  Group > About
+* **Actor**: Users who want to see specification of group
+* **Precondition**: The user must be in the login state and created that group.
+
+**Scenario**
+1. The user get into this page, can see description and specification of group.
+2. If the user clicks ‘Delete Group’, then pop up showed up.
+3. If the user clicks ‘OK’, then group is deleted. If the user click ‘cancel’ then pop-up is down.
+
+
+**Exceptions**
+* None
+
+**Acceptance Test**
+* **GIVEN** that the user is logged in and created group
+* **WHEN** the user clicks 'Delete Group' button
+* **THEN** pop-up is showed up, and if the user clicks 'ok', then the page is redirected to 'my page'
 
 
 ## User Interface Requirements
