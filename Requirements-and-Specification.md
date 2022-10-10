@@ -124,6 +124,8 @@ Distributed information about fitness might confuse beginners since there is no 
 5. The user enters another person's profile page.
 6. The user clicks 'send message' button on the profile page and sends a message related to the exercise question.
 7. The user looks up the post about the exercise routine in the list of posts written on the profile page.
+8. Also, the user can see the scrap-list of posts and fav-list of places in the profile page.
+9. If the user is the owner of the profile, then the user can modify the scrap-lists and fav-lists.
 
 **Exceptions**
 * Access the profile page of a non-existent user
@@ -582,7 +584,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * Already deleted post.
 
 **Acceptance Test**
-* **GIVEN** that the user clicks 'delete' button and looks at the pop-up window
+* **GIVEN**  that the user is logged in and clicks 'delete' button and looks at the pop-up window
 * **WHEN** the user clicks confirmation button
 * **THEN** the post and comments about the post are deleted
 * **THEN** the page is redirected to the posts list page and the notification is triggered.
@@ -639,7 +641,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * Inappropriate(ex. Too big) image.   
 
 **Acceptance Test**
-* **GIVEN** that the user clicks 'edit' button and the page is redirected to the post edit page
+* **GIVEN** that the user is logged in and clicks 'edit' button and the page is redirected to the post edit page
 * **GIVEN** the user edit the data related to the post
 * **WHEN** the user clicks confirmation button
 * **THEN** the post are edited in the server
@@ -648,21 +650,24 @@ Distributed information about fitness might confuse beginners since there is no 
 ### #25 - Place lobby page1   
 
 **Meta Specs**
-* **Feature**: Map for places. Search places. Read about a place.
+* **Feature**: A map for places. Search places. Read about a place.
 * **Actor**: Users who want to look through places.
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The user is on the posts list page. 
-2. 
+1. If the user clicks 'places' tab in the header, then the page is redirected to the place lobby page.
+2. In the place robby page, the user can type the place keyword to search places.
+3. Among the search results, the user can select one of them, then the detailed information would appear in the right side.
 
 **Exceptions**
-* 
+* Invalid place keyword.
 
 **Acceptance Test**
-* **GIVEN** 
-* **WHEN** 
-* **THEN** 
+* **GIVEN** that the user is logged in and clicks the places tab to be redirected to the place lobby page
+* **WHEN** the user searches places 
+* **THEN** the appropriate places are appeared
+* **WHEN** the user selects a place to see its detailed information
+* **THEN** the detailed information for the place should be appear
 
 ### #26 - Place lobby page2
 
@@ -673,16 +678,19 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Scenario**
 1. The user is on the place lobby page. 
-2. 
+2. If the user clicks 'create' button, then the creation form for the place is appeared.
+3. The user enters the appropriate information for new place.
+4. If the user clicks 'create confirmation' button, then the place would be registered in the server and the page is redirected to the places lobby page(the created place would be automatically selected)
 
 **Exceptions**
 * Invalid location(ex. out of South Korea).
 * Empty fields.
 
 **Acceptance Test**
-* **GIVEN** 
-* **WHEN** 
-* **THEN** 
+* **GIVEN** that the user is logged in and enters the creation page
+* **WHEN** the user fills valid information for the place, and clicks 'create confirmation' button
+* **THEN** the place is created on the server and the page is redirected to the places lobby page(the created place would be automatically selected)
+* **THEN** the tag correspond to the place should be automatically created
 
 ### #27 - Workout information lobby page   
 
@@ -693,16 +701,23 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Scenario**
 1. The user clicks 'information' tab in the header. 
-2. 
+2. The page is redirected to the workout information page.
+3. The user can search workout type.
+4. If the user searches the workout type, then the page is redirected to the information page of that workout type.
+5. In each workout type's information page, the user can look through the information(including brief information, tagged posts, places with the machines for the workout type, related Youtube videos, and related research articles).
 
 **Exceptions**
-* None.
+* Empty information.
+* Crawling exception.
 
 **Acceptance Test**
-* **GIVEN** 
-* **WHEN** 
-* **THEN** 
+* **GIVEN** that the user is logged in
+* **WHEN** the user clicks 'information' tab
+* **THEN** the workout type would be randomly selected
+* **WHEN** the user searches certain workout type
+* **THEN** the page is redirected to the workout type
+* **WHEN** the user clicks the link included in the workout information page
+* **THEN** the page is redirected to the linked page 
 
-TODO: my page favlist, scrap list.
 ## User Interface Requirements
 ...
