@@ -509,7 +509,7 @@ Distributed information about fitness might confuse beginners since there is no 
 ### #20 - Posts creation page   
 
 **Meta Specs**
-* **Feature**: Create a post.
+* **Feature**: Create a post. Upload images. Link elements to the post. Create a tag.
 * **Actor**: Users who want to create a post.
 * **Precondition**: The user must be in the login state.
 
@@ -534,8 +534,79 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user fills valid title and contents for the post, and clicks 'create confirmation' button
 * **THEN** the post is created on the server and the page is redirected to the post detail page
 
-# Proceeding...
-### #21 - Post detail page(post read, delete, comment CRUD, author profile, toggle not, like, scrap, dislike (also for comments))   
+### #21 - Post detail page1 (for anyone)
+
+**Meta Specs**
+* **Feature**: Create a comment. Toggle notification. Like(Dislike) the post(comment). Scrap the post. 
+* **Actor**: Users who want to read the post.
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user clicks the post in posts list page. 
+2. The page is redirected to the post detail page.
+3. The user can create a comment through 'create comment' button after filling the comment content.
+4. The user can toggle the notification about the post through 'toggle notification' button.
+5. The user can like or dislike the post through 'like' or 'dislike' button.
+6. The user can toggle the scrap state of the post through 'scrap' button.
+
+**Exceptions**
+* Empty comment.
+
+**Acceptance Test**
+* **GIVEN** that the user is logged in
+* **WHEN** the user clicks 'like' button
+* **THEN** the number of like of the post will be changed
+* **WHEN** the user clicks 'dislike' button
+* **THEN** the number of dislike of the post will be changed
+* **WHEN** the user clicks 'scrap' button
+* **THEN** the number of scrap of the post will be changed and the scrap state for the user should be changed.
+* **WHEN** the user clicks 'create comment' button after entering the comment content
+* **THEN** the comment should be registered in our server and should appear immediately
+
+### #22 - Post detail page2 (only for the author of the post)
+
+**Meta Specs**
+* **Feature**: Delete the post.
+* **Actor**: Users who want to delete the post.
+* **Precondition**: The user must be in the login state and the user created the post.
+
+**Scenario**
+1. The user is on the post detail page. 
+2. The user clicks the 'delete' button.
+3. The alert for the deletion appears.
+4. The user clicks the confirmation button.
+5. The FITogether server deletes data about the post(including comments).
+6. The page is redirected to the posts list page and the notification is triggered.
+
+**Exceptions**
+* Already deleted post.
+
+**Acceptance Test**
+* **GIVEN** that the user clicks 'delete' button and looks at the pop-up window
+* **WHEN** the user clicks confirmation button
+* **THEN** the post and comments about the post are deleted
+* **THEN** the page is redirected to the posts list page and the notification is triggered.
+
+### #23 - Post detail page3 (only for the writer of the comment)
+
+**Meta Specs**
+* **Feature**: Edit the comment. Delete the comment.
+* **Actor**: Users who want to read the post.
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user is on the posts list page. 
+2. 
+
+**Exceptions**
+* 
+
+**Acceptance Test**
+* **GIVEN** 
+* **WHEN** 
+* **THEN** 
+
+### #24 - Post edit page   
 
 **Meta Specs**
 * **Feature**: Create a post.
@@ -554,7 +625,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** 
 * **THEN** 
 
-### #22 - Post edit page   
+### #25 - Place lobby page   
 
 **Meta Specs**
 * **Feature**: Create a post.
@@ -573,26 +644,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** 
 * **THEN** 
 
-### #23 - Place lobby page   
-
-**Meta Specs**
-* **Feature**: Create a post.
-* **Actor**: Users who want to create a post.
-* **Precondition**: The user must be in the login state.
-
-**Scenario**
-1. The user is on the posts list page. 
-2. 
-
-**Exceptions**
-* 
-
-**Acceptance Test**
-* **GIVEN** 
-* **WHEN** 
-* **THEN** 
-
-### #24 - Workout information lobby page   
+### #26 - Workout information lobby page   
 
 **Meta Specs**
 * **Feature**: Create a post.
