@@ -33,16 +33,16 @@ Distributed information about fitness might confuse beginners since there is no 
 **Meta Specs**
 * **Feature**: Log in for FITogether service
 * **Actor**: A regular user
-* **Precondition**: The user should have already signed up and created his/her own account, and not be in the login state.
+* **Precondition**: The user should have already signed up and created his/her own account. The user should not be in the login state.
 
 **Scenario**
 1. The user is on the main page, or tries to enter a page that only login users can access. In the latter case, the page is redirected to the login page.
-2. The user enters the username and password, and clicks login button.
+2. The user enters username and password, and clicks login button.
 3. Upon successful login, page is redirected to the main page. Unlike before login, the main page displays various elements such as posts and group recruitment.
 
 **Exceptions**
-* The username and password entered are blank
-* The account corresponding to username and password does not exist
+* Username and password entered are blank
+* Account corresponding to username and password does not exist
 
 **Acceptance Test**
 * **WHEN** the user clicks social login button (Google, Kakao, Facebook)
@@ -64,7 +64,7 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Scenario**
 1. The user is on the main page or the login page.
-2. The user clicks 'create new account' text at the bottom of the page.
+2. The user clicks 'create new account' at the bottom of the page.
 3. The page is redirected to the signup page.
 4. The user enters information needed to create an account. Inputs required are username, nickname, password, and simple physical information such as height and weight.
 5. The user clicks signup button.
@@ -94,7 +94,7 @@ Distributed information about fitness might confuse beginners since there is no 
 1. Regardless of which page the user is on, the user clicks logout button.
 2. A confirmation message appears stating, "Are you sure you want to log out?"
 3. The user clicks confirm button.
-4. The user becomes a logout state and page is redirected to the main page.
+4. The user becomes logged-off state and page is redirected to the main page.
 
 **Exceptions**
 * None
@@ -102,7 +102,7 @@ Distributed information about fitness might confuse beginners since there is no 
 **Acceptance Test**
 * **GIVEN** that the user is working on tasks that require account information, such as modifying profiles
 * **WHEN** the user clicks logout button
-* **THEN** the user state becomes a logout state
+* **THEN** the user state becomes logged-off state
 * **THEN** the page is redirected to the main page without any errors or alerts.
 
 
@@ -149,7 +149,7 @@ Distributed information about fitness might confuse beginners since there is no 
 3. The page is redirected to the sign out page.
 4. After reading the instructions, the user finally clicks the confirm button.
 5. The FITogether server deletes data about the user.
-6. The user becomes a logout state and page is redirected to the main page.
+6. The user becomes a logged-off state and page is redirected to the main page.
 
 **Exceptions**
 * The password is wrong
@@ -232,9 +232,9 @@ Distributed information about fitness might confuse beginners since there is no 
 **Scenario**
 1. The user clicks “Record Category”. The user can see the personal goal.
 2. The user clicks the specific date on the calendar.
-3. The user chooses the work out type on the drop down. / chooses direct input and enter it manually.
+3. The user chooses the work out type on the drop down, or direct input and enter it manually.
 4. The user inputs weight, rep, and set columns about the work out type. And can duplicate the row.
-5. If the user clicks the completed button, it show the line below and total number of sets.
+5. If the user clicks the completed button, it shows the line below and total number of sets.
 6. If the user clicks the END button, it will be saved.
 
 **Exceptions**
@@ -268,7 +268,7 @@ Distributed information about fitness might confuse beginners since there is no 
 **Acceptance Test**
 * **GIVEN** that the user is editing the work out logs
 * **WHEN** the user clicks the duplicate button
-* **THEN** confirmation message appears, “You have to save first”
+* **THEN** confirmation message appears, “You have to save first.”
 
 
 ### #10 - Organize the work out logs in the routines
@@ -288,44 +288,44 @@ Distributed information about fitness might confuse beginners since there is no 
 * None
 
 **Acceptance Test**
-* **WHEN** the user add the log to the routine by clicking add button
+* **WHEN** the user adds the log to the routine by clicking add button
 * **THEN** the user can see the log on that routine
 * **WHEN** the user clicks (+) button and add new routine
 * **THEN** new empty routine appears
 
 
-### #11 - Get group List
+### #11 - GET group List
 
 **Meta Specs**
-* **Feature**: GET group List
-* **Actor**: Who want to get list of groups
+* **Feature**: Get a list of what groups are currently in place
+* **Actor**: Those who want to get list of groups
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The actor get into GET group list page.
-2. The actor see list of public groups.
+1. The user gets into GET group list page.
+2. The user sees list of public groups.
 
 **Exceptions**
 * None
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in
-* **WHEN** the user get into group list page
+* **WHEN** the user gets into group list page
 * **THEN** group list is showed
 
 
 ### #12 - Group specification
 
 **Meta Specs**
-* **Feature**: Group specification
-* **Actor**: Who want to see group specification
+* **Feature**: See the detail specifications of the group
+* **Actor**: Those who want to see group specification
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The user can get group specification through click 'get started' from Group list page.
+1. The user can get group specification through click 'get started' from group list page.
 2. The user can see summary, description, specification of the group.
-3. If the user was already joined this group, the user can see 'Already joined' button below which is deactivated.
-4. If the user was not joined this group, the user can see 'Join' button below which is activated.
+3. If the user is already joined this group, the user can see 'Already joined' button below which is deactivated.
+4. If the user is not joined this group, the user can see 'Join' button below which is activated.
 5. If the user clicks ‘Join’ button, then the user is joined to that group. And the button is converted to 'Already joined' which is deactivated.
 
 **Exceptions**
@@ -343,21 +343,21 @@ Distributed information about fitness might confuse beginners since there is no 
 ### #13 - Create group
 
 **Meta Specs**
-* **Feature**: Create group
+* **Feature**: Create a new group
 * **Actor**: Who want to make public or private group
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The user can create group through Group List page > Create Group button.
-2. The user should write in Group Challenge Name, Period, Exercise type(at least 1), Exercise Intensity(corresponding to exercise type), Description.
+1. The user can create group through 'Group List' page > 'Create Group' button.
+2. The user should write in group challenge name, period, exercise type(at least 1), exercise Intensity(corresponding to exercise type), description.
 3. The user can make group public or private. Default is public.
 4. The user can send invitation to anyone. The user search username and add usernames who will be get invitation.
 5. Click 'Create' then group is created. The page is redirected to that group’s specification page.
 6. Click 'Cancel' then the page is redirected to group list page, and everything is not saved.
 
 **Exceptions**
-* The user clicks 'Cancel' button
-* The user clicks 'Create' before write in every required blank
+* Click 'Cancel' button
+* Click 'Create' button before write in every required blank
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in and in group creation page
@@ -365,11 +365,11 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** new group is created and the page is redirected to that group’s specification page
 
 
-### #14 - Group Main page
+### #14 - Group main
 
 **Meta Specs**
-* **Feature**: Group > Main
-* **Actor**: Users who want to see joined group page.
+* **Feature**: See the main page of a particular group
+* **Actor**: Those who want to see joined group page.
 * **Precondition**: The user must be in the login state and joined in group.
 
 **Scenario**
@@ -386,17 +386,17 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** history of that day is showed up left
 
 
-### #15 - Group Chatting Page
+### #15 - Group chatting
 
 **Meta Specs**
-* **Feature**: Group > Chatting
-* **Actor**: Users who want to chat with others in that group
+* **Feature**: Chatting with other users in the group
+* **Actor**: Those who want to chat with others in that group
 * **Precondition**: The user must be in the login state and joined in that group.
 
 **Scenario**
-1. The user can see other member’s every previous chatting
-2. The user can write chatting
-3. The user can delete actor’s own chatting
+1. The user can see other member’s every previous chatting.
+2. The user can write message.
+3. The user can delete user’s own message.
 
 **Exceptions**
 * Bad network
@@ -405,21 +405,21 @@ Distributed information about fitness might confuse beginners since there is no 
 **Acceptance Test**
 * **GIVEN** that the user is logged in and joined group
 * **WHEN** the user writes comment on chatting page
-* **THEN** that comment is written to chatting page
+* **THEN** the comment is written to chatting page
 * **WHEN** the user clicks delete button of user's own chatting
-* **THEN** pop-up showed up and if user clicks ‘ok’, chatting is deleted.
+* **THEN** pop-up showed up and if user clicks 'ok', chatting is deleted.
 
 
-### #16 - Group Members Page
+### #16 - Group members
 
 **Meta Specs**
-* **Feature**: Group > Members
-* **Actor**: Users who want to get list of members of group
+* **Feature**: Look at the list of members of the group and start video call
+* **Actor**: Those who want to get list of members of group
 * **Precondition**: The user must be in the login state and joined in that group.
 
 **Scenario**
-1. The user can get list of group members
-2. The user can search group members by username
+1. The user can get list of group members.
+2. The user can search group members by username.
 3. If the user clicks group member’s icon, then user profile pop-up showed up.
 4. If the user clicks ‘video call’, video call page is opened.
 
@@ -428,24 +428,24 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in and joined group
-* **WHEN** the user clicks member
+* **WHEN** the user clicks on one of the members
 * **THEN** member’s user profile pop-up is showed up
 * **WHEN** the user clicks 'video call'
 * **THEN** video call page is opened
 
 
-### #17 - Group About Page (for member)
+### #17 - Group about page (for member)
 
 **Meta Specs**
-* **Feature**: Group > About
+* **Feature**: See the detail specifications of the group
 * **Actor**: Users who are joined that group and want to see specification of group
 * **Precondition**: The user must be in the login state and joined in that group. The user should not be who created the group.
 
 **Scenario**
-1. The user get into this page, can see description and specification of group.
-2. The user can click ‘Exit group’ button.
-3. If the user clicks ‘Exit group’, then pop up showed up.
-4. If the user clicks ‘OK’, then exit group. If the user clicks ‘cancel’ then pop-up is down.
+1. The user gets into this page, can see description and specification of group.
+2. The user can click 'Exit group' button.
+3. If the user clicks 'Exit group', then pop-up showed up.
+4. If the user clicks 'OK', then exit group. If the user clicks 'cancel' then pop-up is down.
 
 **Exceptions**
 * Click 'cancel' button
@@ -456,17 +456,17 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** pop-up is showed up, and if the user clicks 'ok', then the page is redirected to 'my page'
 
 
-### #18 - Group About Page (for creator)
+### #18 - Group about page (for creator)
 
 **Meta Specs**
-* **Feature**:  Group > About
+* **Feature**: See the detail specifications of the group
 * **Actor**: Users who want to see specification of group
-* **Precondition**: The user must be in the login state and created that group.
+* **Precondition**: The user must be in the login state and is who created that group.
 
 **Scenario**
-1. The user get into this page, can see description and specification of group.
-2. If the user clicks ‘Delete Group’, then pop up showed up.
-3. If the user clicks ‘OK’, then group is deleted. If the user click ‘cancel’ then pop-up is down.
+1. The user gets into this page, can see description and specification of group.
+2. If the user clicks ‘Delete Group’, then pop-up showed up.
+3. If the user clicks ‘OK’, then group is deleted. If the user clicks ‘cancel’ then pop-up is down.
 
 
 **Exceptions**
