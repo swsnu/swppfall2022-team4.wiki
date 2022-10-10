@@ -21,8 +21,11 @@ FITogether's target is anyone interested in fitness and health. As more and more
 
 ## Competitive Landscape
 As interest about health and fitness increased so far, there were many fitness-related web services or applications which include '_Planfit_', '_SoundGym_', '_Fleek_', '_BodyCalendar_', '_DaGym_', '_MonsterZym_', '_Challengers_', etc. These services provide some information for exercise types and fitness centers, recommend routine based on user's information, or include community systems. However, those features are distributed over the different services, heavily focused on only the mobile devices, and provide somewhat different information depending on the service the user uses. The following figure and table summarize the features of those services. As those services are selected based on their special features or the number of users, the figure can be regarded as a brief summary of related business.
-![image](https://user-images.githubusercontent.com/79067549/194710644-d2a814ff-0b5d-4286-a60a-e6ac71c29066.png)  
-![image](https://user-images.githubusercontent.com/79067549/194710646-891d4651-b4ea-4e3a-844d-c6a2086d34c3.png)  
+
+<p align="center">
+ <img width="600" alt="CompetitiveVisualization3" src="https://user-images.githubusercontent.com/10249736/194891126-34d16650-158f-4f9d-84db-022c1ad1ce32.png"> 
+ <img width="1300" alt="CompetitiveTable2" src="https://user-images.githubusercontent.com/10249736/194891081-17dc4fd2-f24f-4cdc-9a08-ed6fe3475af4.png">   
+</p>
 Distributed information about fitness might confuse beginners since there is no exclusive service where they can get the most useful information. Moreover, strong motivation is required to persist their challenge, and especially, this is the case for fitness. For these reasons, FITogether will provide strong motivation through **the group system and the challenge system**. Also, we will provide **well-organized information** for each exercise type and build **a versatile community** through which lots of information can be shared.
 
 
