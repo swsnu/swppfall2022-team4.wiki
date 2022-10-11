@@ -723,20 +723,23 @@ Distributed information about fitness might confuse beginners since there is no 
 ### Main
 ![Main](https://user-images.githubusercontent.com/10249736/194912597-9e710e9e-a648-4316-a849-9a791ca232db.png)
 
-* Description:
+* Description: The main pages of FITogether.
+
 ### User
 ![User](https://user-images.githubusercontent.com/10249736/194912795-ba4cd76a-27d2-4fac-8e4f-a19bc10eeeee.png)
 
-* Description:
-### Post
+* Description: User-related pages of FITogether.
+
+### Post & Place
 ![Posts](https://user-images.githubusercontent.com/10249736/194912853-5c9d9553-e112-4425-a804-8f1142a1a6ed.png)
 
-* Description:
+* Description: Community-related pages of FITogether. In the community tabs, the user can explore our community. And, there are three sub-tabs in the community tabs: posts, places, and information.
+
 ### Workout Log
 ![WorkoutLog](https://user-images.githubusercontent.com/10249736/194912898-d66d2c4f-75e6-4038-bc2d-41c259ca2e37.png)
 
-* Description:
+* Description: Workout log-related pages of FITogether.
 ### Group
 ![Group](https://user-images.githubusercontent.com/10249736/194912930-e0a1458f-e625-4e63-98d8-d5f329495a47.png)
 
-* Description:
+* Description: Group-related pages of FITogether.
