@@ -31,7 +31,7 @@ Distributed information about fitness might confuse beginners since there is no 
 
 ## User Stories
 
-### #1 - Log in
+### #1 - Log in <Sprint 2>
 
 **Meta Specs**
 * **Feature**: Log in for FITogether service
@@ -58,7 +58,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the user stays on the page without redirecting, and error message for blank or incorrect input is alerted
 
 
-### #2 - Sign up
+### #2 - Sign up <Sprint 2>
 
 **Meta Specs**
 * **Feature**: Create an account for FITogether service
@@ -86,7 +86,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the user stays on the page without redirecting, and error message is alerted. The message appears appropriate for each situation, such as duplicate values with already existing accounts, incorrect password verification, empty or unselected values, or abnormal body information figures
 
 
-### #3 - Log out
+### #3 - Log out <Sprint 2>
 
 **Meta Specs**
 * **Feature**: Become logged-off state
@@ -109,7 +109,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the page is redirected to the main page without any errors or alerts.
 
 
-### #4 - Check profile
+### #4 - Check profile <Sprint 3>
 
 **Meta Specs**
 * **Feature**: View user's information
@@ -141,7 +141,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** The user receives a "non-existent user" alert, and the page is redirected to the main page.
 
 
-### #5 - Sign out
+### #5 - Sign out <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Delete FITogether account
@@ -169,7 +169,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the page is redirected to the main page, and the user becomes a logout state
 
 
-### #6 - Chatting
+### #6 - Chatting <Sprint 4>
 
 **Meta Specs**
 * **Feature**: Communicate by sending messages with other users
@@ -200,7 +200,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the send message button is disabled and appears in a non-clickable
 
 
-### #7 - Notification
+### #7 - Notification <Sprint 4>
 
 **Meta Specs**
 * **Feature**: Check for new notifications received
@@ -227,7 +227,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** An alarm message is alerted that the corresponding content has been deleted, and the page is redirected back to the notification page
 
 
-### #8 - Record the work out logs
+### #8 - Record the work out logs <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Record the work out logs about type, weight, reps, and sets
@@ -254,7 +254,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the name of the routine is expressed on the calendar
 
 
-### #9 - Duplicate the work out log (whole)
+### #9 - Duplicate the work out log (whole) <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Copy and paste the work out log
@@ -276,7 +276,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** confirmation message appears, “You have to save first.”
 
 
-### #10 - Organize the work out logs in the routines
+### #10 - Organize the work out logs in the routines <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Itemize the work out logs with the routines
@@ -299,7 +299,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** new empty routine appears
 
 
-### #11 - GET group List
+### #11 - GET group List <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Get a list of what groups are currently in place
@@ -319,7 +319,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** group list is showed
 
 
-### #12 - Group specification
+### #12 - Group specification <Sprint ?>
 
 **Meta Specs**
 * **Feature**: See the detail specifications of the group
@@ -345,7 +345,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the user is joined and button is converted to 'already joined'
 
 
-### #13 - Create group
+### #13 - Create group <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Create a new group
@@ -370,7 +370,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** new group is created and the page is redirected to that group’s specification page
 
 
-### #14 - Group main
+### #14 - Group main <Sprint ?>
 
 **Meta Specs**
 * **Feature**: See the main page of a particular group
@@ -391,7 +391,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** history of that day is showed up left
 
 
-### #15 - Group chatting
+### #15 - Group chatting <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Chatting with other users in the group
@@ -415,7 +415,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** pop-up showed up and if user clicks 'ok', chatting is deleted.
 
 
-### #16 - Group members
+### #16 - Group members <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Look at the list of members of the group and start video call
@@ -439,7 +439,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** video call page is opened
 
 
-### #17 - Group about page (for member)
+### #17 - Group about page (for member) <Sprint ?>
 
 **Meta Specs**
 * **Feature**: See the detail specifications of the group
@@ -461,7 +461,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** pop-up is showed up, and if the user clicks 'ok', then the page is redirected to 'my page'
 
 
-### #18 - Group about page (for creator)
+### #18 - Group about page (for creator) <Sprint ?>
 
 **Meta Specs**
 * **Feature**: See the detail specifications of the group
@@ -482,7 +482,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks 'Delete Group' button
 * **THEN** pop-up is showed up, and if the user clicks 'ok', then the page is redirected to 'my page'
 
-### #19 - Posts list
+### #19 - Posts list <Sprint ?>
 
 **Meta Specs**
 * **Feature**: See the paginated posts of our community
@@ -508,7 +508,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks each post
 * **THEN** the user enters the detail page of the post
 
-### #20 - Posts creation
+### #20 - Posts creation <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Create a post, Upload images, Link elements to the post, Create a tag
@@ -536,7 +536,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user fills valid title and contents for the post, and clicks 'create confirmation' button
 * **THEN** the post is created on the server and the page is redirected to the post detail page
 
-### #21 - Post detail 1 (for anyone)
+### #21 - Post detail 1 (for anyone) <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Create a comment, Toggle notification, Like(Dislike) the post(comment), Scrap the post 
@@ -565,7 +565,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks 'create comment' button after entering the comment content
 * **THEN** the comment should be registered in our server and should appear immediately
 
-### #22 - Post detail 2 (only for the author of the post)
+### #22 - Post detail 2 (only for the author of the post) <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Delete the post
@@ -589,7 +589,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the post and comments about the post are deleted
 * **THEN** the page is redirected to the posts list page and the notification is triggered.
 
-### #23 - Post detail 3 (only for the writer of the comment)
+### #23 - Post detail 3 (only for the writer of the comment) <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Edit the comment, Delete the comment
@@ -620,7 +620,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user confirms the deletion
 * **THEN** the comment is deleted from the server and a notification is triggered
 
-### #24 - Post edit   
+### #24 - Post edit <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Edit a post
@@ -647,7 +647,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the post are edited in the server
 * **THEN** the page is redirected to the post detail page and the notification is triggered.
 
-### #25 - Place lobby 1   
+### #25 - Place lobby 1 <Sprint ?> 
 
 **Meta Specs**
 * **Feature**: A map for places, Search places, Read about a place
@@ -669,7 +669,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user selects a place to see its detailed information
 * **THEN** the detailed information for the place should be appear
 
-### #26 - Place lobby 2
+### #26 - Place lobby 2 <Sprint ?>
 
 **Meta Specs**
 * **Feature**: Create a place
@@ -692,7 +692,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the place is created on the server and the page is redirected to the places lobby page(the created place would be automatically selected)
 * **THEN** the tag correspond to the place should be automatically created
 
-### #27 - Workout information lobby page   
+### #27 - Workout information lobby page <Sprint ?>  
 
 **Meta Specs**
 * **Feature**: Crawl and Organize information about the workout
@@ -718,6 +718,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the page is redirected to the workout type
 * **WHEN** the user clicks the link included in the workout information page
 * **THEN** the page is redirected to the linked page 
+
 
 ## User Interface Requirements
 ![Overview](https://user-images.githubusercontent.com/79067549/194985298-8406a5ee-87b0-4745-8610-de624a2d26ce.png)
