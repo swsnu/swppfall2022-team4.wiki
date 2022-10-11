@@ -720,6 +720,8 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the page is redirected to the linked page 
 
 ## User Interface Requirements
+![Overview](https://user-images.githubusercontent.com/79067549/194985298-8406a5ee-87b0-4745-8610-de624a2d26ce.png)
+
 ### Main
 ![Main](https://user-images.githubusercontent.com/10249736/194912597-9e710e9e-a648-4316-a849-9a791ca232db.png)
 
