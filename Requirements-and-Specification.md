@@ -1,10 +1,10 @@
 # FITogether
 Requirements and Specification Document  
-mm/dd/yyyy, version Major.minor
+10/11/2022, version 1.0
 
 
 ## Document Revision History
-* Rev. 1.0 yyyy-mm-dd - initial version
+* **Rev. 1.0** 2022-10-11 - initial version
 
 
 ## Project Abstract
@@ -482,22 +482,22 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks 'Delete Group' button
 * **THEN** pop-up is showed up, and if the user clicks 'ok', then the page is redirected to 'my page'
 
-### #19 - Posts list page   
+### #19 - Posts list
 
 **Meta Specs**
-* **Feature**: See the paginated posts of our community.
-* **Actor**: Users who want to see posts of our community.
+* **Feature**: See the paginated posts of our community
+* **Actor**: Users who want to see posts of our community
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
 1. The user gets into this page through the header, can see recent posts. 
-2. If the user clicks ‘post’, then the page is redirected to the post detail page.
+2. If the user clicks 'post', then the page is redirected to the post detail page.
 3. If the user clicks 'tag', then the posts are filtered based on those active tags. And the active tags will be saved into user information for the default tags setting.
-4. If the user clicks ‘Search button’, then search results will appear based on keyword and the active tags.   
+4. If the user clicks 'Search button', then search results will appear based on keyword and the active tags.   
 
 **Exceptions**
-* No posts in specified condition.   
-* Search with empty keyword.   
+* No posts in specified condition 
+* Search with empty keyword
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in
@@ -508,24 +508,24 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks each post
 * **THEN** the user enters the detail page of the post
 
-### #20 - Posts creation page   
+### #20 - Posts creation
 
 **Meta Specs**
-* **Feature**: Create a post. Upload images. Link elements to the post. Create a tag.
-* **Actor**: Users who want to create a post.
+* **Feature**: Create a post, Upload images, Link elements to the post, Create a tag
+* **Actor**: Users who want to create a post
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
 1. The user is on the posts list page. 
-2. If the user clicks ‘create’ button, then the page is redirected to the post creation page.
+2. If the user clicks 'create' button, then the page is redirected to the post creation page.
 3. The user fills information needed to create a post. Title and Content(plain text) are required. Image, workout log, and tags are optional.
 4. The user can link existing tags or create new tag.
 4. The user clicks 'create confirmation' button.
 5. If the creation is successful, the post would be registered in DB and the page is redirected to the post detail page.
 
 **Exceptions**
-* Empty or too long title and contents.   
-* Inappropriate(ex. Too big) image.   
+* Empty or too long title and contents
+* Inappropriate(ex. Too big) image
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in and enters the creation page
@@ -536,11 +536,11 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user fills valid title and contents for the post, and clicks 'create confirmation' button
 * **THEN** the post is created on the server and the page is redirected to the post detail page
 
-### #21 - Post detail page1 (for anyone)
+### #21 - Post detail 1 (for anyone)
 
 **Meta Specs**
-* **Feature**: Create a comment. Toggle notification. Like(Dislike) the post(comment). Scrap the post. 
-* **Actor**: Users who want to read the post.
+* **Feature**: Create a comment, Toggle notification, Like(Dislike) the post(comment), Scrap the post 
+* **Actor**: Users who want to read the post
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
@@ -552,7 +552,7 @@ Distributed information about fitness might confuse beginners since there is no 
 6. The user can toggle the scrap state of the post through 'scrap' button.
 
 **Exceptions**
-* Empty comment.
+* Empty comment
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in
@@ -565,11 +565,11 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks 'create comment' button after entering the comment content
 * **THEN** the comment should be registered in our server and should appear immediately
 
-### #22 - Post detail page2 (only for the author of the post)
+### #22 - Post detail 2 (only for the author of the post)
 
 **Meta Specs**
-* **Feature**: Delete the post.
-* **Actor**: Users who want to delete the post.
+* **Feature**: Delete the post
+* **Actor**: Users who want to delete the post
 * **Precondition**: The user must be in the login state and the user created the post.
 
 **Scenario**
@@ -581,7 +581,7 @@ Distributed information about fitness might confuse beginners since there is no 
 6. The page is redirected to the posts list page and the notification is triggered.
 
 **Exceptions**
-* Already deleted post.
+* Already deleted post
 
 **Acceptance Test**
 * **GIVEN**  that the user is logged in and clicks 'delete' button and looks at the pop-up window
@@ -589,11 +589,11 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the post and comments about the post are deleted
 * **THEN** the page is redirected to the posts list page and the notification is triggered.
 
-### #23 - Post detail page3 (only for the writer of the comment)
+### #23 - Post detail 3 (only for the writer of the comment)
 
 **Meta Specs**
-* **Feature**: Edit the comment. Delete the comment.
-* **Actor**: Users who want to edit or delete the post.
+* **Feature**: Edit the comment, Delete the comment
+* **Actor**: Users who want to edit or delete the post
 * **Precondition**: The user must be in the login state and the user wrote the comment.
 
 **Scenario**
@@ -605,8 +605,8 @@ Distributed information about fitness might confuse beginners since there is no 
 6. The user can confirm the deletion through 'delete confirmation' button, then the comment would be deleted from the server and a notification is triggered.
 
 **Exceptions**
-* Empty comment.
-* Already deleted comment.
+* Empty comment
+* Already deleted comment
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in and wrote the comment
@@ -620,11 +620,11 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user confirms the deletion
 * **THEN** the comment is deleted from the server and a notification is triggered
 
-### #24 - Post edit page   
+### #24 - Post edit   
 
 **Meta Specs**
-* **Feature**: Edit a post.
-* **Actor**: Users who want to edit a post.
+* **Feature**: Edit a post
+* **Actor**: Users who want to edit a post
 * **Precondition**: The user must be in the login state and the user created the post.
 
 **Scenario**
@@ -637,8 +637,8 @@ Distributed information about fitness might confuse beginners since there is no 
 6. The page is redirected to the post detail page and the notification is triggered.
 
 **Exceptions**
-* Empty or too long title and contents.   
-* Inappropriate(ex. Too big) image.   
+* Empty or too long title and contents
+* Inappropriate(ex. Too big) image
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in and clicks 'edit' button and the page is redirected to the post edit page
@@ -647,11 +647,11 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the post are edited in the server
 * **THEN** the page is redirected to the post detail page and the notification is triggered.
 
-### #25 - Place lobby page1   
+### #25 - Place lobby 1   
 
 **Meta Specs**
-* **Feature**: A map for places. Search places. Read about a place.
-* **Actor**: Users who want to look through places.
+* **Feature**: A map for places, Search places, Read about a place
+* **Actor**: Users who want to look through places
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
@@ -660,7 +660,7 @@ Distributed information about fitness might confuse beginners since there is no 
 3. Among the search results, the user can select one of them, then the detailed information would appear in the right side.
 
 **Exceptions**
-* Invalid place keyword.
+* Invalid place keyword
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in and clicks the places tab to be redirected to the place lobby page
@@ -669,11 +669,11 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user selects a place to see its detailed information
 * **THEN** the detailed information for the place should be appear
 
-### #26 - Place lobby page2
+### #26 - Place lobby 2
 
 **Meta Specs**
-* **Feature**: Create a place.
-* **Actor**: Users who want to look through places.
+* **Feature**: Create a place
+* **Actor**: Users who want to look through places
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
@@ -683,8 +683,8 @@ Distributed information about fitness might confuse beginners since there is no 
 4. If the user clicks 'create confirmation' button, then the place would be registered in the server and the page is redirected to the places lobby page(the created place would be automatically selected)
 
 **Exceptions**
-* Invalid location(ex. out of South Korea).
-* Empty fields.
+* Invalid location(ex. out of South Korea)
+* Empty fields
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in and enters the creation page
@@ -695,8 +695,8 @@ Distributed information about fitness might confuse beginners since there is no 
 ### #27 - Workout information lobby page   
 
 **Meta Specs**
-* **Feature**: Crawl and Organize information about the workout.
-* **Actor**: Users who want to get information about the workout.
+* **Feature**: Crawl and Organize information about the workout
+* **Actor**: Users who want to get information about the workout
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
@@ -707,8 +707,8 @@ Distributed information about fitness might confuse beginners since there is no 
 5. In each workout type's information page, the user can look through the information(including brief information, tagged posts, places with the machines for the workout type, related Youtube videos, and related research articles).
 
 **Exceptions**
-* Empty information.
-* Crawling exception.
+* Empty information
+* Crawling exception
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in
