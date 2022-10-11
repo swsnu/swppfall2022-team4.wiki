@@ -227,7 +227,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** An alarm message is alerted that the corresponding content has been deleted, and the page is redirected back to the notification page
 
 
-### #8 - Record the work out logs <Sprint ?>
+### #8 - Record the work out logs <Sprint 2>
 
 **Meta Specs**
 * **Feature**: Record the work out logs about type, weight, reps, and sets
@@ -254,7 +254,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the name of the routine is expressed on the calendar
 
 
-### #9 - Duplicate the work out log (whole) <Sprint ?>
+### #9 - Duplicate the work out log (whole) <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Copy and paste the work out log
@@ -276,7 +276,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** confirmation message appears, “You have to save first.”
 
 
-### #10 - Organize the work out logs in the routines <Sprint ?>
+### #10 - Organize the work out logs in the routines <Sprint 2>
 
 **Meta Specs**
 * **Feature**: Itemize the work out logs with the routines
