@@ -482,7 +482,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks 'Delete Group' button
 * **THEN** pop-up is showed up, and if the user clicks 'ok', then the page is redirected to 'my page'
 
-### #19 - Posts list <Sprint ?>
+### #19 - Posts list <Sprint 2>
 
 **Meta Specs**
 * **Feature**: See the paginated posts of our community
@@ -508,7 +508,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks each post
 * **THEN** the user enters the detail page of the post
 
-### #20 - Posts creation <Sprint ?>
+### #20 - Posts creation <Sprint 2>
 
 **Meta Specs**
 * **Feature**: Create a post, Upload images, Link elements to the post, Create a tag
@@ -536,7 +536,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user fills valid title and contents for the post, and clicks 'create confirmation' button
 * **THEN** the post is created on the server and the page is redirected to the post detail page
 
-### #21 - Post detail 1 (for anyone) <Sprint ?>
+### #21 - Post detail 1 (for anyone) <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Create a comment, Toggle notification, Like(Dislike) the post(comment), Scrap the post 
@@ -565,7 +565,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks 'create comment' button after entering the comment content
 * **THEN** the comment should be registered in our server and should appear immediately
 
-### #22 - Post detail 2 (only for the author of the post) <Sprint ?>
+### #22 - Post detail 2 (only for the author of the post) <Sprint 2>
 
 **Meta Specs**
 * **Feature**: Delete the post
@@ -589,7 +589,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the post and comments about the post are deleted
 * **THEN** the page is redirected to the posts list page and the notification is triggered.
 
-### #23 - Post detail 3 (only for the writer of the comment) <Sprint ?>
+### #23 - Post detail 3 (only for the writer of the comment) <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Edit the comment, Delete the comment
@@ -620,7 +620,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user confirms the deletion
 * **THEN** the comment is deleted from the server and a notification is triggered
 
-### #24 - Post edit <Sprint ?>
+### #24 - Post edit <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Edit a post
@@ -647,7 +647,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the post are edited in the server
 * **THEN** the page is redirected to the post detail page and the notification is triggered.
 
-### #25 - Place lobby 1 <Sprint ?> 
+### #25 - Place lobby 1 <Sprint 3> 
 
 **Meta Specs**
 * **Feature**: A map for places, Search places, Read about a place
@@ -669,7 +669,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user selects a place to see its detailed information
 * **THEN** the detailed information for the place should be appear
 
-### #26 - Place lobby 2 <Sprint ?>
+### #26 - Place lobby 2 <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Create a place
@@ -692,7 +692,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the place is created on the server and the page is redirected to the places lobby page(the created place would be automatically selected)
 * **THEN** the tag correspond to the place should be automatically created
 
-### #27 - Workout information lobby page <Sprint ?>  
+### #27 - Workout information lobby page <Sprint 4>  
 
 **Meta Specs**
 * **Feature**: Crawl and Organize information about the workout
