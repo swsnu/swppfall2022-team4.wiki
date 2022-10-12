@@ -66,12 +66,10 @@ Distributed information about fitness might confuse beginners since there is no 
 * **Precondition**: The user must not be in the login state.
 
 **Scenario**
-1. The user is on the main page or the login page.
-2. The user clicks 'create new account' at the bottom of the page.
-3. The page is redirected to the signup page.
-4. The user enters information needed to create an account. Inputs required are username, nickname, password, and simple physical information such as height and weight.
-5. The user clicks signup button.
-6. If the sign up is successful, the user becomes a login state and page is redirected to the main page.
+1. The user clicks 'create new account' at the bottom of the main page or login page.
+2. The page is redirected to the signup page.
+3. The user enters information needed to create an account. Inputs required are username, nickname, password, and simple physical information such as height and weight.
+4. If the sign up is successful, the user becomes a login state and page is redirected to the main page.
 
 **Exceptions**
 * Duplicate username/nickname, or invalid input exists.
@@ -96,8 +94,7 @@ Distributed information about fitness might confuse beginners since there is no 
 **Scenario**
 1. Regardless of which page the user is on, the user clicks logout button.
 2. A confirmation message appears stating, "Are you sure you want to log out?"
-3. The user clicks confirm button.
-4. The user becomes logged-off state and page is redirected to the main page.
+3. The user clicks confirm button, and the user becomes logged-off state and page is redirected to the main page.
 
 **Exceptions**
 * None
@@ -178,12 +175,11 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Scenario**
 1. User X is on user Y's profile page.
-2. User X clicks 'send message' button.
-3. The page is redirected to the chat page.
-4. User X sends a question message about exercise to user Y.
-5. User Y receives a notification about the message.
-6. User Y checks the message on the chat page and replies to it.
-7. User X checks reply message and continues the conversation.
+2. User X clicks 'send message' button, and the page is redirected to the chat page.
+3. User X sends a question message about exercise to user Y.
+4. User Y receives a notification about the message.
+5. User Y checks the message on the chat page and replies to it.
+6. User X checks reply message and continues the conversation.
 
 **Exceptions**
 * Send an empty message
@@ -208,11 +204,10 @@ Distributed information about fitness might confuse beginners since there is no 
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The user logs in.
-2. The user sees that a new notification has arrived from notification icon at the top of the web.
-3. The user clicks notification icon and then clicks 'more notifications' to go to notification page.
-4. The user finds out that there are several new comments posted on user's recent post.
-5. The user clicks on the notification to go to post page, reads the comments, and leaves a reply.
+1. The user sees that a new notification has arrived from notification icon at the top of the web.
+2. The user clicks notification icon and then clicks 'more notifications' to go to notification page.
+3. The user finds out that there are several new comments posted on user's recent post.
+4. The user clicks on the notification to go to post page, reads the comments, and leaves a reply.
 
 **Exceptions**
 * Notifications related to deleted content
