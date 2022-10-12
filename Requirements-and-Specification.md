@@ -299,7 +299,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** new empty routine appears
 
 
-### #11 - GET group List <Sprint ?>
+### #11 - GET group List <Sprint 2>
 
 **Meta Specs**
 * **Feature**: Get a list of what groups are currently in place
@@ -319,7 +319,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** group list is showed
 
 
-### #12 - Group specification <Sprint ?>
+### #12 - Group specification <Sprint 2>
 
 **Meta Specs**
 * **Feature**: See the detail specifications of the group
@@ -345,7 +345,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the user is joined and button is converted to 'already joined'
 
 
-### #13 - Create group <Sprint ?>
+### #13 - Create group <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Create a new group
@@ -370,7 +370,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** new group is created and the page is redirected to that group’s specification page
 
 
-### #14 - Group main <Sprint ?>
+### #14 - Group main <Sprint 3>
 
 **Meta Specs**
 * **Feature**: See the main page of a particular group
@@ -391,7 +391,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** history of that day is showed up left
 
 
-### #15 - Group chatting <Sprint ?>
+### #15 - Group chatting <Sprint 4>
 
 **Meta Specs**
 * **Feature**: Chatting with other users in the group
@@ -415,7 +415,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** pop-up showed up and if user clicks 'ok', chatting is deleted.
 
 
-### #16 - Group members <Sprint ?>
+### #16 - Group members <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Look at the list of members of the group and start video call
@@ -439,7 +439,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** video call page is opened
 
 
-### #17 - Group about page (for member) <Sprint ?>
+### #17 - Group about page (for member) <Sprint 4>
 
 **Meta Specs**
 * **Feature**: See the detail specifications of the group
@@ -461,7 +461,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** pop-up is showed up, and if the user clicks 'ok', then the page is redirected to 'my page'
 
 
-### #18 - Group about page (for creator) <Sprint ?>
+### #18 - Group about page (for creator) <Sprint 4>
 
 **Meta Specs**
 * **Feature**: See the detail specifications of the group
