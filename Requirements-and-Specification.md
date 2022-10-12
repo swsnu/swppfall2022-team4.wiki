@@ -520,8 +520,7 @@ Distributed information about fitness might confuse beginners since there is no 
 2. If the user clicks 'create' button, then the page is redirected to the post creation page.
 3. The user fills information needed to create a post. Title and Content(plain text) are required. Image, workout log, and tags are optional.
 4. The user can link existing tags or create new tag.
-4. The user clicks 'create confirmation' button.
-5. If the creation is successful, the post would be registered in DB and the page is redirected to the post detail page.
+5. If the user clicks 'create confirmation' button, the post would be registered in the server and the page would be redirected to the post detail page.
 
 **Exceptions**
 * Empty or too long title and contents
@@ -556,12 +555,8 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in
-* **WHEN** the user clicks 'like' button
-* **THEN** the number of like of the post will be changed
-* **WHEN** the user clicks 'dislike' button
-* **THEN** the number of dislike of the post will be changed
-* **WHEN** the user clicks 'scrap' button
-* **THEN** the number of scrap of the post will be changed and the scrap state for the user should be changed.
+* **WHEN** the user can click 'like', 'dislike', 'notification', and 'scrap' button for each corresponding tasks.
+* **THEN** the corresponding indicator will be changed appropriately
 * **WHEN** the user clicks 'create comment' button after entering the comment content
 * **THEN** the comment should be registered in our server and should appear immediately
 
@@ -574,11 +569,9 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Scenario**
 1. The user is on the post detail page. 
-2. The user clicks the 'delete' button.
-3. The alert for the deletion appears.
-4. The user clicks the confirmation button.
-5. The FITogether server deletes data about the post(including comments).
-6. The page is redirected to the posts list page and the notification is triggered.
+2. If the user clicks the 'delete' button, an alert for the deletion would appear.
+3. If, the user clicks the confirmation button, the server would delete data about the post(including comments).
+4. The page is redirected to the posts list page and the notification is triggered.
 
 **Exceptions**
 * Already deleted post
@@ -601,7 +594,7 @@ Distributed information about fitness might confuse beginners since there is no 
 2. If the user clicks 'edit' button for the comment that the user wrote, then the form for the edit would appear.
 3. The user can finish the edition through 'edit confirmation' button and a notification is triggered.
 4. The user can cancel the edition through 'edit cancel' button.
-5. If the user clicks 'delete' button for the comment that the user wrote, then the alert for the deletion would appear.
+5. If the user clicks 'delete' button for the comment, then the alert for the deletion would appear.
 6. The user can confirm the deletion through 'delete confirmation' button, then the comment would be deleted from the server and a notification is triggered.
 
 **Exceptions**
@@ -631,10 +624,8 @@ Distributed information about fitness might confuse beginners since there is no 
 1. The user is on the post detail page. 
 2. The user clicks the 'edit' button.
 3. The page is redirected to the post edit page.
-4. The user edits the title and the contents.
-5. The user clicks 'edit confirmation' button.
-5. The FITogether server edits data about the post.
-6. The page is redirected to the post detail page and the notification is triggered.
+4. The user edits and clicks 'edit confirmation' button.
+5. The FITogether server updates data about the post, the page is redirected to the post detail page and the notification is triggered.
 
 **Exceptions**
 * Empty or too long title and contents
@@ -656,8 +647,8 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Scenario**
 1. If the user clicks 'places' tab in the header, then the page is redirected to the place lobby page.
-2. In the place robby page, the user can type the place keyword to search places.
-3. Among the search results, the user can select one of them, then the detailed information would appear in the right side.
+2. In the place robby page, the user can search places by the keyword.
+3. Among the search results, the user can select one of them, then the detailed information will appear in the right side.
 
 **Exceptions**
 * Invalid place keyword
@@ -679,8 +670,7 @@ Distributed information about fitness might confuse beginners since there is no 
 **Scenario**
 1. The user is on the place lobby page. 
 2. If the user clicks 'create' button, then the creation form for the place is appeared.
-3. The user enters the appropriate information for new place.
-4. If the user clicks 'create confirmation' button, then the place would be registered in the server and the page is redirected to the places lobby page(the created place would be automatically selected)
+3. If the user clicks 'create confirmation' button, then the place would be registered in the server and the page is redirected to the places lobby page(the created place would be automatically selected)
 
 **Exceptions**
 * Invalid location(ex. out of South Korea)
