@@ -40,8 +40,8 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Scenario**
 1. The user is on the main page, or tries to enter a page that only login users can access. In the latter case, the page is redirected to the login page.
-2. The user enters username and password, and clicks login button.
-3. Upon successful login, page is redirected to the main page. Unlike before login, the main page displays various elements such as posts and group recruitment.
+2. The user enters username and password, and clicks the login button.
+3. Upon successful login, the page is redirected to the main page. Unlike before login, the main page displays various elements such as posts and group recruitment.
 
 **Exceptions**
 * Username and password entered are blank
@@ -69,7 +69,7 @@ Distributed information about fitness might confuse beginners since there is no 
 1. The user clicks 'create new account' at the bottom of the main page or login page.
 2. The page is redirected to the signup page.
 3. The user enters information needed to create an account. Inputs required are username, nickname, password, and simple physical information such as height and weight.
-4. If the sign up is successful, the user becomes a login state and page is redirected to the main page.
+4. If the sign-up is successful, the user becomes a login state and page is redirected to the main page.
 
 **Exceptions**
 * Duplicate username/nickname, or invalid input exists.
@@ -92,9 +92,9 @@ Distributed information about fitness might confuse beginners since there is no 
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. Regardless of which page the user is on, the user clicks logout button.
+1. Regardless of which page the user is on, the user clicks the logout button.
 2. A confirmation message appears stating, "Are you sure you want to log out?"
-3. The user clicks confirm button, and the user becomes logged-off state and page is redirected to the main page.
+3. The user clicks confirm button, and the user becomes logged-off state and the page is redirected to the main page.
 
 **Exceptions**
 * None
@@ -148,10 +148,10 @@ Distributed information about fitness might confuse beginners since there is no 
 **Scenario**
 1. The user clicks 'sign out' button on his/her profile page.
 2. A pop-up window appears to check the password, and the user enters the password correctly.
-3. The page is redirected to the sign out page.
+3. The page is redirected to the sign-out page.
 4. After reading the instructions, the user finally clicks the confirm button.
 5. The FITogether server deletes data about the user.
-6. The user becomes a logged-off state and page is redirected to the main page.
+6. The user becomes in a logged-off state and the page is redirected to the main page.
 
 **Exceptions**
 * The password is wrong
@@ -161,7 +161,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user enters the wrong password
 * **THEN** A warning message alerts for the wrong input, the pop-up window disappears, and the user sees the profile page
 * **GIVEN** that the user has written a number of posts and comments and belongs to groups and chat rooms
-* **WHEN** the user finally clicks the sign out button
+* **WHEN** the user finally clicks the sign-out button
 * **THEN** posts and comments written by the user are deleted, processed as leaving the group or chat room to which the user belongs, and if the user was the group leader, it is delegated to any user
 * **THEN** the page is redirected to the main page, and the user becomes a logout state
 
@@ -179,7 +179,7 @@ Distributed information about fitness might confuse beginners since there is no 
 3. User X sends a question message about exercise to user Y.
 4. User Y receives a notification about the message.
 5. User Y checks the message on the chat page and replies to it.
-6. User X checks reply message and continues the conversation.
+6. User X checks the reply message and continues the conversation.
 
 **Exceptions**
 * Send an empty message
@@ -204,10 +204,10 @@ Distributed information about fitness might confuse beginners since there is no 
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The user sees that a new notification has arrived from notification icon at the top of the web.
-2. The user clicks notification icon and then clicks 'more notifications' to go to notification page.
+1. The user sees that a new notification has arrived from the notification icon at the top of the web.
+2. The user clicks the notification icon and then clicks 'more notifications' to go to the notification page.
 3. The user finds out that there are several new comments posted on user's recent post.
-4. The user clicks on the notification to go to post page, reads the comments, and leaves a reply.
+4. The user clicks on the notification to go to the post page, reads the comments, and leaves a reply.
 
 **Exceptions**
 * Notifications related to deleted content
@@ -219,7 +219,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the page is redirected to a page of content related to the notification
 * **GIVEN** that the user has not yet checked the notification, and the content indicated by the notification has already been deleted
 * **WHEN** the user clicks on one of the notifications
-* **THEN** An alarm message is alerted that the corresponding content has been deleted, and the page is redirected back to the notification page
+* **THEN** An alarm message is alerted that the corresponding content has been deleted, and the page is redirected to the notification page
 
 
 ### #8 - Record the work out logs <Sprint 2>
