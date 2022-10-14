@@ -159,7 +159,7 @@ Distributed information about fitness might confuse beginners since there is no 
 **Acceptance Test**
 * **GIVEN** that the user clicks sign out button and looks at the pop-up window
 * **WHEN** the user enters the wrong password
-* **THEN** A warning message alerts for the wrong input, the pop-up window disappears, and the user sees the profile page
+* **THEN** a warning message alerts for the wrong input, the pop-up window disappears, and the user sees the profile page
 * **GIVEN** that the user has written a number of posts and comments and belongs to groups and chat rooms
 * **WHEN** the user finally clicks the sign-out button
 * **THEN** posts and comments written by the user are deleted, processed as leaving the group or chat room to which the user belongs, and if the user was the group leader, it is delegated to any user
