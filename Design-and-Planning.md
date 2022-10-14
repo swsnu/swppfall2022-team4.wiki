@@ -18,6 +18,3 @@ Design and Planning Document
 
 ## Testing Plan
 
-
-## Registering Issues
-
