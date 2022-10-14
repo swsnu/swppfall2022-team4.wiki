@@ -72,7 +72,7 @@ Distributed information about fitness might confuse beginners since there is no 
 4. If the sign-up is successful, the user becomes a login state and page is redirected to the main page.
 
 **Exceptions**
-* Duplicate username/nickname, or invalid input exists.
+* Duplicate username/nickname, or invalid input exists
 
 **Acceptance Test**
 * **GIVEN** that the user enters valid inputs
