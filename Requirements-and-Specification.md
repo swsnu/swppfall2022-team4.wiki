@@ -5,11 +5,12 @@ Requirements and Specification Document
 
 ## Document Revision History
 * **Rev. 1.0** 2022-10-14 - initial version
-
+* **Rev. 1.1** 2022-10-19 - project abstract, some user stories, and UI requirements modified(In progress)
 
 ## Project Abstract
-FITogether is a web service that helps individuals exercise in various ways. Users can create or participate in a group challenge. In the group challenge, they can perform and certify certain exercises with the members over a period of time. Users can record individual exercise logs on the web service, and when they register physical information and exercise records, they will see visualized exercise logs. Users can share exercise logs, exercise routines, questions, and information, and access exercise-related news, videos, and more from the web service. All posts are automatically tagged by AI and can retrieve classified information. Users can chat freely with each other and video call if necessary.
-
+FITogether is a web service that helps individuals exercise in various ways. For those who have just started exercising, there is a problem with motivation and difficulty finding information for themselves. Therefore, FITogether tries to solve their problem through two main themes: gathering the people through a group challenge system and a more informative community.   
+   
+In FITogether, users can create or participate in a group challenge. In each group, they can achieve and share their group goals and can be motivated through their communication. Users can also record their exercise logs, and they will see visualized summarization. FITogether has a community in which users can share various kinds of information such as exercise logs, routines, talks, images, and reviews about places. This communication would be strengthened with an AI-tag system, and in-group communities. Moreover, each user can chat or video-call freely with each other. Lastly, FITogether provides exercise-related articles, and videos from the Internet to support our community and have a wide connection to other fitness-related web services.
 
 ## Customer
 FITogether's target is anyone interested in fitness and health. As more and more people enjoy exercising day by day, we want to provide various services that can help and motivate them. We expect FITogether to be particularly helpful to the following people.
