@@ -707,28 +707,23 @@ Distributed information about fitness might confuse beginners since there is no 
 
 
 ## User Interface Requirements
-![Overview](https://user-images.githubusercontent.com/79067549/194985298-8406a5ee-87b0-4745-8610-de624a2d26ce.png)
+![Overview](https://user-images.githubusercontent.com/10249736/196857242-59344e50-788e-43bc-aee9-7d77db7597fb.png)
 
-### Main
-![Main](https://user-images.githubusercontent.com/10249736/194912597-9e710e9e-a648-4316-a849-9a791ca232db.png)
+### User&Main
+![UserMain](https://user-images.githubusercontent.com/10249736/196857350-8161e004-0aff-470a-8f0b-21ce14e4aa8a.png)
 
-* Description: The main pages of FITogether.
+* Description: User-related pages of FITogether and the main page of FITogether.
 
-### User
-![User](https://user-images.githubusercontent.com/10249736/194912795-ba4cd76a-27d2-4fac-8e4f-a19bc10eeeee.png)
+### Community
+![Community](https://user-images.githubusercontent.com/10249736/196857565-03383921-4485-4aaa-a30a-470ad6b57fc4.png)
 
-* Description: User-related pages of FITogether.
-
-### Post & Place
-![Posts](https://user-images.githubusercontent.com/10249736/194912853-5c9d9553-e112-4425-a804-8f1142a1a6ed.png)
-
-* Description: Community-related pages of FITogether. In the community tabs, the user can explore our community. And, there are three sub-tabs in the community tabs: posts, places, and information.
+* Description: Community-related pages of FITogether. In the community tabs, there are three sub-tabs: posts, places, and information sub-tab. Chats and video calls are also included in this Community section.
 
 ### Workout Log
-![WorkoutLog](https://user-images.githubusercontent.com/10249736/194912898-d66d2c4f-75e6-4038-bc2d-41c259ca2e37.png)
+![WorkoutLog](https://user-images.githubusercontent.com/10249736/196857579-8817b7ee-e0f5-4c06-a9fe-96da3e0d33df.png)
 
-* Description: Workout log-related pages of FITogether.
+* Description: Workout log registration pages of FITogether. Users can easily upload their workout logs with our routine system. 
 ### Group
-![Group](https://user-images.githubusercontent.com/10249736/194912930-e0a1458f-e625-4e63-98d8-d5f329495a47.png)
+![Group](https://user-images.githubusercontent.com/10249736/196857686-c0ad50f2-4c57-41f3-8e9f-b6a21c77d635.png)
 
-* Description: Group-related pages of FITogether.
+* Description: Group-related pages of FITogether. Each group has their own goals to achieve. They can also communicate with other group members in private manner.
