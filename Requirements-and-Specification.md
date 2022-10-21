@@ -50,6 +50,7 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Acceptance Test**
 * **WHEN** the user clicks social login button (Google, Kakao, Facebook)
+* **THEN** if there is no account corresponding to social login information, an account is created and additional basic information is input from the user
 * **THEN** the user state becomes a login state and page is redirected to the main page
 * **GIVEN** that the user enters a valid username and password
 * **WHEN** the user clicks login button
