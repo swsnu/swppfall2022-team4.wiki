@@ -20,10 +20,28 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 
 
 ## Design Details
+### Frontend View
 
+
+### E-R Diagram
+
+
+### Backend API
+|Model|API|GET|POST|PUT|DELETE|
+|---|---|---|---|---|---|
+|**User**|/api/user/login/|X|내용 4|X|X|
+||/api/user/signup/|X|내용 8|X|X|
+||/api/user/check/|내용 11|X|X|X|
 
 ## Implementation Plan
+|Page|Feature|Difficulty|Sprint|Assignee|
+|---|---|---|---|---|
+|**Main**|login|2|2|???|
+||social login|4|3|???|
 
 
 ## Testing Plan
+### Unit Testing
+### Functional Testing
+### Integration Testing
 
