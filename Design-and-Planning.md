@@ -29,15 +29,28 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 ### Backend API
 |Model|API|GET|POST|PUT|DELETE|
 |---|---|---|---|---|---|
-|**User**|/api/user/login/|X|내용 4|X|X|
-||/api/user/signup/|X|내용 8|X|X|
-||/api/user/check/|내용 11|X|X|X|
+|**User**|/api/user/login/|X|Log in|X|X|
+||/api/user/social_login/|X|Social Log in|X|X|
+||/api/user/signup/|X|Create account|X|X|
+||/api/user/check/|Check token for automate login|X|X|X|
+||/api/user/logout/|Log out|X|X|X|
+||/api/user/:id/|Get information of a particular user|X|Edit information of a particular user|Delete account|
 
 ## Implementation Plan
 |Page|Feature|Difficulty|Sprint|Assignee|
 |---|---|---|---|---|
-|**Main**|login|2|2|???|
-||social login|4|3|???|
+|**Main**|login|2|2|Seungha Jeon|
+||social login|3|3|Seungha Jeon|
+|**Signup**|sign up|2|2|Seungha Jeon|
+|**Mypage**|get profile|2|3|Seungha Jeon|
+||edit profile|2|3|Seungha Jeon|
+||delete account|2|3|Seungha Jeon|
+|**Chatting**|get chatroom list|3|4|Seungha Jeon|
+||send message|4|4|Seungha Jeon|
+||exit chatroom|3|4|Seungha Jeon|
+|**Notification**|get notification list|3|5|Seungha Jeon|
+||check notification|3|5|Seungha Jeon|
+||delete notification|3|5|Seungha Jeon|
 
 
 ## Testing Plan
