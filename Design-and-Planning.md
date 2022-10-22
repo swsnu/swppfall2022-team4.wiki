@@ -8,6 +8,15 @@ Design and Planning Document
 
 
 ## System Architecture
+### Deployment
+![system_architecture_1](https://user-images.githubusercontent.com/79067549/197315871-7cae3ebe-b1a7-4ad5-a112-655a3b4ff8f5.png)
+Our services will be deployed through virtual environments using **docker** on **AWS EC2** servers. The user communicates with the **NGINX** web server, and https communication will be applied in the process by using the free SSL/TLS certification provided by **let's encrypt** and **certbot**. The web server will be connected to the frontend part and the backend part, respectively. Since the backend is Python-based, we will use the **uWSGI** gateway to enable communication.
+
+### Development
+![system_architecture_2](https://user-images.githubusercontent.com/79067549/197315886-ee37ea9c-c2b1-400e-b649-65b65dc0de00.png)
+The frontend is built through the **React** library in the **Typescript** language. **Redux** will be used for state management, and **Jest** and **reaction-testing-libratry** will be used for testing. **ESLint** and **Prettier** will be used as lint tools for collaboration.  
+The backend is built through the **Django** framework in **Python** language. As a database, **MySQL**, one of the representative RDBMSs, will be used. **Python unittest** will be used for testing, and **Pylint** will be used for Lint tool.  
+We will use Google, Kakao, and Facebook APIs to provide social login services, and kakaomap APIs for map services. In addition, we will use **sonarcloud** for static analysis of code, **Travis CI** for continuous integrated testing, and **Coveralls** to improve code reliability by increasing code coverage.
 
 
 ## Design Details
