@@ -34,7 +34,7 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 ||/api/user/signup/|X|Create account|X|X|
 ||/api/user/check/|Check token for automate login|X|X|X|
 ||/api/user/logout/|Log out|X|X|X|
-||/api/user/:user_id/|Get information of a particular user|X|Edit information of a particular user|Delete account|
+||/api/user/:user_id/|Get specified user|X|Edit specified user|Delete specified user|
 |**Post**|/api/posts/|Get post list|Create post|X|X|
 ||/api/posts/:post_id/|Get specified post|X|Edit specified post|Delete specified post|
 ||/api/posts/contents/|X|Upload image for post content|X|X|
