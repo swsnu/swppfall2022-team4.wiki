@@ -38,12 +38,25 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 |**Post**|/api/posts/|Get post list|Create post|X|X|
 ||/api/posts/:post_id/|Get specified post|X|Edit specified post|Delete specified post|
 ||/api/posts/contents/|X|Upload image for post content|X|X|
-||/api/posts/:post_id/like/|X|Update a metric|X|X|
-||/api/posts/:post_id/dislike/|||||
-||/api/posts/:post_id/|||||
-||/api/posts/:post_id/|||||
-||/api/posts/:post_id/|||||
-||/api/posts/:post_id/|||||
+||/api/posts/:post_id/like/|X|Update a like state|X|X|
+||/api/posts/:post_id/dislike/|X|Update a dislike state|X|X|
+||/api/posts/:post_id/scrap/|X|Update a scrap state|X|X|
+||/api/posts/:post_id/follow/|X|Update a follow state|X|X|
+|**Comment**|/api/comments/|Get comment list|Create comment|X|X|
+||/api/comments/:comment_id/|Get specified comment|X|Edit specified comment|Delete specified comment|
+||/api/comments/:comment_id/like/|X|Update a like state|X|X|
+||/api/comments/:comment_id/dislike/|X|Update a dislike state|X|X|
+|**Place**|/api/places/|Get place list|Create place|X|X|
+||/api/places/:place_id/|Get specified place|X|Edit specified place|Delete specified place|
+||/api/places/contents/|X|Upload image for a place|X|X|
+||/api/places/:place_id/like/|X|Update a like state|X|X|
+||/api/places/:place_id/dislike/|X|Update a dislike state|X|X|
+||/api/places/:place_id/follow/|X|Update a follow state|X|X|
+|**Review**|/api/reviews/|Get review list|Create review|X|X|
+||/api/reviews/:review_id|Get specified review|X|Edit specified review|Delete specified review|
+||/api/reviews/:review_id/like/|X|Update a like state|X|X|
+||/api/reviews/:review_id/dislike|X|Update a dislike state|X|X|
+
 ## Implementation Plan
 |Page|Feature|Difficulty|Sprint|Assignee|
 |---|---|---|---|---|
