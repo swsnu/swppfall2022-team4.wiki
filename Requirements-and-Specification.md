@@ -32,7 +32,7 @@ Distributed information about fitness might confuse beginners since there is no 
 
 ## User Stories
 
-### #1 - Log in <Sprint 2>
+### #1 - Log in <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Log in for FITogether service
@@ -60,7 +60,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the user stays on the page without redirecting, and error message for blank or incorrect input is alerted
 
 
-### #2 - Sign up <Sprint 2>
+### #2 - Sign up <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Create an account for FITogether service
@@ -86,7 +86,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the user stays on the page without redirecting, and error message is alerted. The message appears appropriate for each situation, such as duplicate values with already existing accounts, incorrect password verification, empty or unselected values, or abnormal body information figures
 
 
-### #3 - Log out <Sprint 2>
+### #3 - Log out <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Become logged-off state
@@ -224,7 +224,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** An alarm message is alerted that the corresponding content has been deleted, and the page is redirected to the notification page
 
 
-### #8 - Record the work out logs <Sprint 2>
+### #8 - Record the work out logs <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Record the work out logs about type, weight, reps, and sets
@@ -273,7 +273,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** confirmation message appears, “You have to save first.”
 
 
-### #10 - Organize the work out logs in the routines <Sprint 2>
+### #10 - Organize the work out logs in the routines <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Itemize the work out logs with the routines
@@ -296,7 +296,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** new empty routine appears
 
 
-### #11 - GET group List <Sprint 2>
+### #11 - GET group List <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Get a list of what groups are currently in place
@@ -316,7 +316,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** group list is showed
 
 
-### #12 - Group specification <Sprint 2>
+### #12 - Group specification <Sprint 3>
 
 **Meta Specs**
 * **Feature**: See the detail specifications of the group
@@ -479,7 +479,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks 'Delete Group' button
 * **THEN** pop-up is showed up, and if the user clicks 'ok', then the page is redirected to 'my page'
 
-### #19 - Posts list <Sprint 2>
+### #19 - Posts list <Sprint 3>
 
 **Meta Specs**
 * **Feature**: See the paginated posts of our community
@@ -505,7 +505,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks each post
 * **THEN** the user enters the detail page of the post
 
-### #20 - Posts creation <Sprint 2>
+### #20 - Posts creation <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Create a post, Upload images, Link elements to the post, Create a tag
@@ -557,7 +557,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks 'create comment' button after entering the comment content
 * **THEN** the comment should be registered in our server and should appear immediately
 
-### #22 - Post detail 2 (only for the author of the post) <Sprint 2>
+### #22 - Post detail 2 (only for the author of the post) <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Delete the post
