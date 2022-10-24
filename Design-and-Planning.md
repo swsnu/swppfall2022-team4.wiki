@@ -21,7 +21,16 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 
 ## Design Details
 ### Frontend View
-
+<p align="center">
+<img width="1370" alt="01_User" src="https://user-images.githubusercontent.com/10249736/197466357-50411e5b-85f1-4cdc-b5ac-31905d28d564.png">
+<img width="1408" alt="02_Overview" src="https://user-images.githubusercontent.com/10249736/197466371-eb7a9b4c-758f-4d81-aecc-fce4396dfb42.png">
+<img width="1398" alt="03_WorkoutLog" src="https://user-images.githubusercontent.com/10249736/197466378-a035e118-ceec-418b-a883-b4e0541fd796.png">
+<img width="1314" alt="04_Group" src="https://user-images.githubusercontent.com/10249736/197466395-cdf0594c-a340-402a-8952-844e2cab612d.png">
+<img width="1385" alt="05_InGroup" src="https://user-images.githubusercontent.com/10249736/197466408-a9079fac-0b6f-4f3d-83ed-e5db29ec57c5.png">
+<img width="1254" alt="06_Community_posts" src="https://user-images.githubusercontent.com/10249736/197466420-a20441ec-caf5-42d3-ae33-a8879aa1cde2.png">
+<img width="1158" alt="07_Community_places, info" src="https://user-images.githubusercontent.com/10249736/197466460-d2e6569a-df52-4dc7-b1a6-2876bf534f07.png">
+<img width="600" alt="08_Communication" src="https://user-images.githubusercontent.com/10249736/197466480-5c9286f2-3997-47f9-976d-415b3c0e2b60.png">
+</p>
 
 ### E-R Diagram
 
@@ -72,7 +81,6 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 |**Notification**|get notification list|3|5|Seungha Jeon|
 ||check notification|3|5|Seungha Jeon|
 ||delete notification|3|5|Seungha Jeon|
-
 
 ## Testing Plan
 ### Unit Testing
