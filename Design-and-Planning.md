@@ -16,7 +16,7 @@ Our services will be deployed through virtual environments using _docker_ on _AW
 ![system_architecture_2](https://user-images.githubusercontent.com/79067549/197315886-ee37ea9c-c2b1-400e-b649-65b65dc0de00.png)
 The frontend is built through the _React_ library in the _Typescript_ language. _Redux_ will be used for state management, and _Jest_ and _reaction-testing-libratry_ will be used for testing. _ESLint_ and _Prettier_ will be used as lint tools for collaboration.  
 The backend is built through the _Django_ framework in _Python_ language. As a database, _MySQL_, one of the representative RDBMSs, will be used. _Python unittest_ will be used for testing, and _Pylint_ will be used for Lint tool.  
-We will use Google, Kakao, and Facebook APIs to provide social login services, and kakaomap APIs for map services. In addition, we will use _sonarcloud_ for static analysis of code, _Travis CI_ for continuous integrated testing, and _Coveralls_ to improve code reliability by increasing code coverage.
+We will use Google, Kakao, and Facebook OAuth APIs to provide social login services, and kakaomap APIs for map services. In addition, we will use _sonarcloud_ for static analysis of code, _Travis CI_ for continuous integrated testing, and _Coveralls_ to improve code reliability by increasing code coverage.
 
 
 ## Design Details
@@ -106,6 +106,12 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 |**Notification**|get notification list|3|5|Seungha Jeon|
 ||check notification|3|5|Seungha Jeon|
 ||delete notification|3|5|Seungha Jeon|
+|**Post**|get post|2|3|Junyoung Kim|
+||create&edit post|2|3|Junyoung Kim|
+||link contents to post|2|4|Junyoung Kim|
+||implement comment system|3|3|Junyoung Kim|
+||place system|4|4|Junyoung Kim|
+||information system|4|5|Junyoung Kim|
 |**Workout Log**|create&get fitelements|3|3|Jihyung Ko|
 ||edit fitelement|2|3|Jihyung Ko|
 ||delete fitelement|2|3|Jihyug Ko|
