@@ -115,7 +115,13 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 ||delete routine|2|3|Jihyug Ko|
 
 ## Testing Plan
-### Unit Testing
-### Functional Testing
-### Integration Testing
+For each sprint, we will conduct a unit/functional test for all functions implemented in the sprint. Once one integration function is completed, integration testing will be carried out on the sprint. We plan to use Coveralls for all testing so that code coverage is more than 80%.
 
+### Unit Testing
+For Unit Test, we will use React-testing-library, Jest, Enzyme to test Frontend. We will use python default unit test to test Backend.
+
+### Functional Testing
+For Functional Test, we will use React-testing-library, Jest, Enzyme, and python default unit test mapped to API. We will use mock we have learned in lectures & practices.
+
+### Integration Testing
+For Integration Test, we will use Travis CI and Sonarcloud for code static analysis.
