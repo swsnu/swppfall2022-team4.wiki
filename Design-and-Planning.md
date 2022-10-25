@@ -43,11 +43,11 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 ### E-R Diagram
 <p align="center">
 <br/><b>Overview</b><br/>
-<img alt="01_Overview" src="https://user-images.githubusercontent.com/79067549/197696395-8fad2ae2-a6b4-4142-b738-8a45400bae95.PNG">
+<img alt="01_Overview" src="https://user-images.githubusercontent.com/79067549/197698792-dedc68d0-cc48-4f73-8db2-2af59bc18e5c.PNG">
 <br/><br/><br/><b>User</b><br/>
 <img alt="02_User" src="https://user-images.githubusercontent.com/79067549/197696416-629cbf8c-bf68-42da-87d2-b8af2b02b1f2.PNG">
 <br/><br/><br/><b>Group / Place</b><br/>
-<img alt="03_Group,Place" src="https://user-images.githubusercontent.com/79067549/197696428-66a172b7-8f78-4c94-b58f-556aa52eecc7.PNG">
+<img alt="03_Group,Place" src="https://user-images.githubusercontent.com/79067549/197698786-ead3cb56-90c1-443d-a2aa-16884bf88f49.PNG">
 <br/><br/><br/><b>Workout Log</b><br/>
 <img alt="04_WorkoutLog" src="https://user-images.githubusercontent.com/79067549/197696456-6d6fdf4e-aa60-4ebc-915c-d371c0416e45.PNG">
 <br/><br/><br/><b>Post</b><br/>
