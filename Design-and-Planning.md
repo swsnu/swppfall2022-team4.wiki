@@ -43,7 +43,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ### E-R Diagram
 <p align="center">
 <br/><b>Overview</b><br/>
-<img alt="01_Overview" src="https://user-images.githubusercontent.com/79067549/197717606-b7d0c6d4-d2f6-467e-b497-4047d78d0079.PNG">
+<img alt="01_Overview" src="https://user-images.githubusercontent.com/112922554/197892100-f35ad112-a7f9-4fe8-83de-18303857422a.png">
 <br/><br/><br/><b>User</b><br/>
 <img alt="02_User" src="https://user-images.githubusercontent.com/79067549/197717617-d9d9b950-1226-4ba7-acca-0839efce3f98.PNG">
 <br/><br/><br/><b>Group / Place</b><br/>
@@ -51,7 +51,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 <br/><br/><br/><b>Workout Log</b><br/>
 <img alt="04_WorkoutLog" src="https://user-images.githubusercontent.com/79067549/197717628-ead8fa92-198a-478e-8bc3-6ed2040c53c0.PNG">
 <br/><br/><br/><b>Post</b><br/>
-<img alt="05_Post" src="https://user-images.githubusercontent.com/79067549/197717645-5ba6e613-df79-4210-a5a8-3dfa214f379f.PNG">
+<img alt="05_Post" src="https://user-images.githubusercontent.com/112922554/197892255-48469835-afd5-4947-9825-cf56be5d703f.png">
 </p>
 
 ### Backend API
@@ -90,6 +90,20 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 |**Routine**|/api/routine/|Get routine lists|Create routine|X|X|
 ||/api/routine/:routine_id/|Get a routine|X|Edit routine name or update fitelement lists|Delete a routine|
 |**Daily Log**|/api/dailylog/:year/:month/:date/|Get a daily log|Post memo or add a fitelement|X|X|
+|**Group**|/api/group|Get group list|Create Group|X|X|
+||/api/group/:group_id|Get a group|X|X|Delete a group|
+||/api/group/places|Get place|X|X|X|
+||/api/group/:group_id/cert/:month|Get monthly cert list|X|X|X|
+||/api/group/:group_id/cert/:date|Get daily cert list|X|X|X|
+||/api/group/:group_id/cert/:user|X|Create user cert|X|X|
+||/api/group/:group_id/member|Get group’s members|X|X|X|
+||/api/group/:group_id/member/:user_id|Get member info|Join group|X|Exit group|
+||/api/group/:group_id/post|Get group’s posts|Create group post|X|X|
+||/api/group/:group_id/post/:post_id|Get group’s post|X|Edit group’s post|Delete group’s post|
+||/api/group/:group_id/chatroom|Get group’s chatroom|Create message|X|X|
+||/api/group/:group_id/chatroom/:message_id|X|X|X|Delete message|
+
+
 
 ## Implementation Plan
 |Page|Feature|Difficulty|Sprint|Lead Assignee|
@@ -120,6 +134,20 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||copy&paste fitelement|2|4|Jihyung Ko|
 |**Routine**|routine|2|3|Jihyung Ko|
 ||delete routine|2|3|Jihyung Ko|
+|**Group**|create&get groups|2|3|Junho Choi|
+||delete group|2|3|Junho Choi|
+||exit group|2|3|Junho Choi|
+||get group members|2|3|Junho Choi|
+||get member profile|2|4|Junho Choi|
+||create challenge certification|3|4|Junho Choi|
+||get challenges certification|3|4|Junho Choi|
+||show certification in calender|3|4|Junho Choi|
+||create group chat|3|4|Junho Choi|
+||create video chat|4|4|Junho Choi|
+||group place|2|5|Junho Choi|
+||create invitation|3|5|Junho Choi|
+||create group posts|2|5|Junho Choi|
+
 
 ## Testing Plan
 For each sprint, we will conduct a unit/functional test for all functions implemented in the sprint. Once one integration function is completed, integration testing will be carried out on the sprint. We plan to use Coveralls for all testing so that code coverage is more than 80%.
