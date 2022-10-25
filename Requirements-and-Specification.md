@@ -306,6 +306,7 @@ Distributed information about fitness might confuse beginners since there is no 
 **Scenario**
 1. The user gets into GET group list page.
 2. The user sees list of public groups.
+3. The user can get list of group places.
 
 **Exceptions**
 * None
@@ -325,7 +326,7 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Scenario**
 1. The user can get group specification through click 'get started' from group list page.
-2. The user can see summary, description, specification of the group.
+2. The user can see summary, description, place, specification of the group.
 3. If the user is already joined this group, the user can see 'Already joined' button below which is deactivated.
 4. If the user is not joined this group, the user can see 'Join' button below which is activated.
 5. If the user clicks ‘Join’ button, then the user is joined to that group. And the button is converted to 'Already joined' which is deactivated.
@@ -353,9 +354,10 @@ Distributed information about fitness might confuse beginners since there is no 
 1. The user can create group through 'Group List' page > 'Create Group' button.
 2. The user should write in group challenge name, period, exercise type(at least 1), exercise Intensity(corresponding to exercise type), description.
 3. The user can make group public or private. Default is public.
-4. The user can send invitation to anyone. The user search username and add usernames who will be get invitation.
-5. Click 'Create' then group is created. The page is redirected to that group’s specification page.
-6. Click 'Cancel' then the page is redirected to group list page, and everything is not saved.
+4. Optionally group places can be registered.
+5. The user can send invitation to anyone. The user search username and add usernames who will be get invitation.
+6. Click 'Create' then group is created. The page is redirected to that group’s specification page.
+7. Click 'Cancel' then the page is redirected to group list page, and everything is not saved.
 
 **Exceptions**
 * Click 'Cancel' button
@@ -435,51 +437,29 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks 'video call'
 * **THEN** video call page is opened
 
-
-### #17 - Group about page (for member) <Sprint 4>
-
-**Meta Specs**
-* **Feature**: See the detail specifications of the group
-* **Actor**: Users who are joined that group and want to see specification of group
-* **Precondition**: The user must be in the login state and joined in that group. The user should not be who created the group.
-
-**Scenario**
-1. The user gets into this page, can see description and specification of group.
-2. The user can click 'Exit group' button.
-3. If the user clicks 'Exit group', then pop-up showed up.
-4. If the user clicks 'OK', then exit group. If the user clicks 'cancel' then pop-up is down.
-
-**Exceptions**
-* Click 'cancel' button
-
-**Acceptance Test**
-* **GIVEN** that the user is logged in and joined group
-* **WHEN** the user clicks 'Exit group' button
-* **THEN** pop-up is showed up, and if the user clicks 'ok', then the page is redirected to 'my page'
-
-
-### #18 - Group about page (for creator) <Sprint 4>
+### #17 - Group posts <Sprint 5>
 
 **Meta Specs**
-* **Feature**: See the detail specifications of the group
-* **Actor**: Users who want to see specification of group
-* **Precondition**: The user must be in the login state and is who created that group.
+* **Feature**: Look at the posts of group's posts
+* **Actor**: Those who want to get list of group posts
+* **Precondition**: The user must be in the login state and joined in that group.
 
 **Scenario**
-1. The user gets into this page, can see description and specification of group.
-2. If the user clicks ‘Delete Group’, then pop-up showed up.
-3. If the user clicks ‘OK’, then group is deleted. If the user clicks ‘cancel’ then pop-up is down.
-
+1. The user can get group's post list.
+2. The user can create group's post.
+3. The user can comment on group's post.
+4. The user can delete user's own group post.
 
 **Exceptions**
 * None
 
 **Acceptance Test**
-* **GIVEN** that the user is logged in and created group
-* **WHEN** the user clicks 'Delete Group' button
-* **THEN** pop-up is showed up, and if the user clicks 'ok', then the page is redirected to 'my page'
+* **GIVEN** that the user is logged in and joined group
+* **WHEN** the user get group's posts
+* **THEN** group's posts are listed on page
 
-### #19 - Posts list <Sprint 3>
+
+### #18 - Posts list <Sprint 3>
 
 **Meta Specs**
 * **Feature**: See the paginated posts of our community
@@ -505,7 +485,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks each post
 * **THEN** the user enters the detail page of the post
 
-### #20 - Posts creation <Sprint 3>
+### #19 - Posts creation <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Create a post, Upload images, Link elements to the post, Create a tag
@@ -532,7 +512,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user fills valid title and contents for the post, and clicks 'create confirmation' button
 * **THEN** the post is created on the server and the page is redirected to the post detail page
 
-### #21 - Post detail 1 (for anyone) <Sprint 3>
+### #20 - Post detail 1 (for anyone) <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Create a comment, Toggle notification, Like(Dislike) the post(comment), Scrap the post 
@@ -557,7 +537,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks 'create comment' button after entering the comment content
 * **THEN** the comment should be registered in our server and should appear immediately
 
-### #22 - Post detail 2 (only for the author of the post) <Sprint 3>
+### #21 - Post detail 2 (only for the author of the post) <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Delete the post
@@ -579,7 +559,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the post and comments about the post are deleted
 * **THEN** the page is redirected to the posts list page and the notification is triggered.
 
-### #23 - Post detail 3 (only for the writer of the comment) <Sprint 3>
+### #22 - Post detail 3 (only for the writer of the comment) <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Edit the comment, Delete the comment
@@ -610,7 +590,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user confirms the deletion
 * **THEN** the comment is deleted from the server and a notification is triggered
 
-### #24 - Post edit <Sprint 3>
+### #23 - Post edit <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Edit a post
@@ -635,7 +615,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the post are edited in the server
 * **THEN** the page is redirected to the post detail page and the notification is triggered.
 
-### #25 - Place lobby 1 <Sprint 3> 
+### #24 - Place lobby 1 <Sprint 3> 
 
 **Meta Specs**
 * **Feature**: A map for places, Search places, Read about a place
@@ -657,7 +637,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user selects a place to see its detailed information
 * **THEN** the detailed information for the place should be appear
 
-### #26 - Place lobby 2 <Sprint 3>
+### #25 - Place lobby 2 <Sprint 3>
 
 **Meta Specs**
 * **Feature**: Create a place
@@ -679,7 +659,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the place is created on the server and the page is redirected to the places lobby page(the created place would be automatically selected)
 * **THEN** the tag correspond to the place should be automatically created
 
-### #27 - Workout information lobby page <Sprint 4>  
+### #26 - Workout information lobby page <Sprint 4>  
 
 **Meta Specs**
 * **Feature**: Crawl and Organize information about the workout
