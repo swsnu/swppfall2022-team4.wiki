@@ -112,7 +112,7 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 ||show in monthly calendar|3|4|Jihyung Ko|
 ||copy&paste fitelement|2|4|Jihyung Ko|
 |**Routine**|routine|2|3|Jihyung Ko|
-|delete routine|2|3|Jihyug Ko|
+||delete routine|2|3|Jihyug Ko|
 
 ## Testing Plan
 ### Unit Testing
