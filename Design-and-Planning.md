@@ -92,7 +92,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 |**Daily Log**|/api/dailylog/:year/:month/:date/|Get a daily log|Post memo or add a fitelement|X|X|
 
 ## Implementation Plan
-|Page|Feature|Difficulty|Sprint|Assignee|
+|Page|Feature|Difficulty|Sprint|Lead Assignee|
 |---|---|---|---|---|
 |**Main**|login|2|3|Seungha Jeon|
 ||social login|3|3|Seungha Jeon|
