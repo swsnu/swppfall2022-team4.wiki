@@ -110,8 +110,9 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||create&edit post|2|3|Junyoung Kim|
 ||link contents to post|2|4|Junyoung Kim|
 ||implement comment system|3|3|Junyoung Kim|
-||place system|4|4|Junyoung Kim|
-||information system|4|5|Junyoung Kim|
+|**Place**|get place|3|4|Junyoung Kim|
+||create place|4|4|Junyoung Kim|
+|**Information**|information system|4|5|Junyoung Kim|
 |**Workout Log**|create&get fitelements|3|3|Jihyung Ko|
 ||edit fitelement|2|3|Jihyung Ko|
 ||delete fitelement|2|3|Jihyug Ko|
