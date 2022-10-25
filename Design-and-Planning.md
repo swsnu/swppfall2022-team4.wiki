@@ -106,6 +106,13 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 |**Notification**|get notification list|3|5|Seungha Jeon|
 ||check notification|3|5|Seungha Jeon|
 ||delete notification|3|5|Seungha Jeon|
+|**Workout Log**|create&get fitelements|3|3|Jihyung Ko|
+||edit fitelement|2|3|Jihyung Ko|
+||delete fitelement|2|3|Jihyug Ko|
+||show in monthly calendar|3|4|Jihyung Ko|
+||copy&paste fitelement|2|4|Jihyung Ko|
+|**Routine**|routine|2|3|Jihyung Ko|
+|delete routine|2|3|Jihyug Ko|
 
 ## Testing Plan
 ### Unit Testing
