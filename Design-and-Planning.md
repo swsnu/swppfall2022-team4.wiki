@@ -43,15 +43,15 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 ### E-R Diagram
 <p align="center">
 <br/><b>Overview</b><br/>
-<img alt="01_Overview" src="https://user-images.githubusercontent.com/79067549/197698792-dedc68d0-cc48-4f73-8db2-2af59bc18e5c.PNG">
+<img alt="01_Overview" src="https://user-images.githubusercontent.com/79067549/197717606-b7d0c6d4-d2f6-467e-b497-4047d78d0079.PNG">
 <br/><br/><br/><b>User</b><br/>
-<img alt="02_User" src="https://user-images.githubusercontent.com/79067549/197696416-629cbf8c-bf68-42da-87d2-b8af2b02b1f2.PNG">
+<img alt="02_User" src="https://user-images.githubusercontent.com/79067549/197717617-d9d9b950-1226-4ba7-acca-0839efce3f98.PNG">
 <br/><br/><br/><b>Group / Place</b><br/>
-<img alt="03_Group,Place" src="https://user-images.githubusercontent.com/79067549/197698786-ead3cb56-90c1-443d-a2aa-16884bf88f49.PNG">
+<img alt="03_Group,Place" src="https://user-images.githubusercontent.com/79067549/197717624-f67309a9-b606-4f34-94ef-39259cc3da5a.PNG">
 <br/><br/><br/><b>Workout Log</b><br/>
-<img alt="04_WorkoutLog" src="https://user-images.githubusercontent.com/79067549/197696456-6d6fdf4e-aa60-4ebc-915c-d371c0416e45.PNG">
+<img alt="04_WorkoutLog" src="https://user-images.githubusercontent.com/79067549/197717628-ead8fa92-198a-478e-8bc3-6ed2040c53c0.PNG">
 <br/><br/><br/><b>Post</b><br/>
-<img alt="05_Post" src="https://user-images.githubusercontent.com/79067549/197696438-12a8dcc1-857e-454f-af10-fee460d50318.PNG">
+<img alt="05_Post" src="https://user-images.githubusercontent.com/79067549/197717645-5ba6e613-df79-4210-a5a8-3dfa214f379f.PNG">
 </p>
 
 ### Backend API
