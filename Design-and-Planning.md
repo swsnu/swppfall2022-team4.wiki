@@ -77,9 +77,9 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 ## Implementation Plan
 |Page|Feature|Difficulty|Sprint|Assignee|
 |---|---|---|---|---|
-|**Main**|login|2|2|Seungha Jeon|
+|**Main**|login|2|3|Seungha Jeon|
 ||social login|3|3|Seungha Jeon|
-|**Signup**|sign up|2|2|Seungha Jeon|
+|**Signup**|sign up|2|3|Seungha Jeon|
 |**Mypage**|get profile|2|3|Seungha Jeon|
 ||edit profile|2|3|Seungha Jeon|
 ||delete account|2|3|Seungha Jeon|
