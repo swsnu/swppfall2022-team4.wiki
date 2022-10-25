@@ -63,27 +63,33 @@ We will use Google, Kakao, and Facebook APIs to provide social login services, a
 ||/api/user/check/|Check token for automate login|X|X|X|
 ||/api/user/logout/|Log out|X|X|X|
 ||/api/user/:user_id/|Get specified user|X|Edit specified user|Delete specified user|
-|**Post**|/api/posts/|Get post list|Create post|X|X|
-||/api/posts/:post_id/|Get specified post|X|Edit specified post|Delete specified post|
-||/api/posts/contents/|X|Upload image for post content|X|X|
-||/api/posts/:post_id/like/|X|Update a like state|X|X|
-||/api/posts/:post_id/dislike/|X|Update a dislike state|X|X|
-||/api/posts/:post_id/scrap/|X|Update a scrap state|X|X|
-||/api/posts/:post_id/follow/|X|Update a follow state|X|X|
-|**Comment**|/api/comments/|Get comment list|Create comment|X|X|
-||/api/comments/:comment_id/|Get specified comment|X|Edit specified comment|Delete specified comment|
-||/api/comments/:comment_id/like/|X|Update a like state|X|X|
-||/api/comments/:comment_id/dislike/|X|Update a dislike state|X|X|
-|**Place**|/api/places/|Get place list|Create place|X|X|
-||/api/places/:place_id/|Get specified place|X|Edit specified place|Delete specified place|
-||/api/places/contents/|X|Upload image for a place|X|X|
-||/api/places/:place_id/like/|X|Update a like state|X|X|
-||/api/places/:place_id/dislike/|X|Update a dislike state|X|X|
-||/api/places/:place_id/follow/|X|Update a follow state|X|X|
-|**Review**|/api/reviews/|Get review list|Create review|X|X|
-||/api/reviews/:review_id|Get specified review|X|Edit specified review|Delete specified review|
-||/api/reviews/:review_id/like/|X|Update a like state|X|X|
-||/api/reviews/:review_id/dislike|X|Update a dislike state|X|X|
+|**Post**|/api/post/|Get post list|Create post|X|X|
+||/api/post/:post_id/|Get specified post|X|Edit specified post|Delete specified post|
+||/api/post/contents/|X|Upload image for post content|X|X|
+||/api/post/:post_id/like/|X|Update a like state|X|X|
+||/api/post/:post_id/dislike/|X|Update a dislike state|X|X|
+||/api/post/:post_id/scrap/|X|Update a scrap state|X|X|
+||/api/post/:post_id/follow/|X|Update a follow state|X|X|
+|**Comment**|/api/comment/|Get comment list|Create comment|X|X|
+||/api/comment/:comment_id/|Get specified comment|X|Edit specified comment|Delete specified comment|
+||/api/comment/:comment_id/like/|X|Update a like state|X|X|
+||/api/comment/:comment_id/dislike/|X|Update a dislike state|X|X|
+|**Place**|/api/place/|Get place list|Create place|X|X|
+||/api/place/:place_id/|Get specified place|X|Edit specified place|Delete specified place|
+||/api/place/contents/|X|Upload image for a place|X|X|
+||/api/place/:place_id/like/|X|Update a like state|X|X|
+||/api/place/:place_id/dislike/|X|Update a dislike state|X|X|
+||/api/place/:place_id/follow/|X|Update a follow state|X|X|
+|**Review**|/api/review/|Get review list|Create review|X|X|
+||/api/review/:review_id|Get specified review|X|Edit specified review|Delete specified review|
+||/api/review/:review_id/like/|X|Update a like state|X|X|
+||/api/review/:review_id/dislike|X|Update a dislike state|X|X|
+|**Workout Log**|/api/fitelement/|X|Create fitelement|X|X|
+||/api/fitelement/:fitelement_id/|Get a fitelement|X|Edit a fitelement|Delete fitelement|
+||/api/fitelement/:year/:month/|Get fitelement list for a month|X|X|X|
+|**Routine**|/api/routine/|Get routine lists|Create routine|X|X|
+||/api/routine/:routine_id/|Get a routine|X|Edit routine name or update fitelement lists|Delete a routine|
+|**Daily Log**|/api/dailylog/:year/:month/:date/|Get a daily log|Post memo or add a fitelement|X|X|
 
 ## Implementation Plan
 |Page|Feature|Difficulty|Sprint|Assignee|
