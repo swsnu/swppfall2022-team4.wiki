@@ -1,11 +1,11 @@
 # FITogether
 Requirements and Specification Document  
-10/14/2022, version 1.0
+10/26/2022, version 1.1
 
 
 ## Document Revision History
 * **Rev. 1.0** 2022-10-14 - initial version
-* **Rev. 1.1** 2022-10-19 - project abstract, some user stories, and UI requirements modified(In progress)
+* **Rev. 1.1** 2022-10-26 - project abstract, some user stories, and UI requirements modified   
 
 ## Project Abstract
 FITogether is a web service that helps individuals exercise in various ways. For those who have just started exercising, there is a problem with motivation and difficulty finding information for themselves. Therefore, FITogether tries to solve their problem through two main themes: gathering the people through a group challenge system and a more informative community.   
