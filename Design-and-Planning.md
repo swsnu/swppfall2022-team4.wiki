@@ -81,9 +81,9 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||/api/place/:place_id/dislike/|X|Update a dislike state|X|X|
 ||/api/place/:place_id/follow/|X|Update a follow state|X|X|
 |**Review**|/api/review/|Get review list|Create review|X|X|
-||/api/review/:review_id|Get specified review|X|Edit specified review|Delete specified review|
+||/api/review/:review_id/|Get specified review|X|Edit specified review|Delete specified review|
 ||/api/review/:review_id/like/|X|Update a like state|X|X|
-||/api/review/:review_id/dislike|X|Update a dislike state|X|X|
+||/api/review/:review_id/dislike/|X|Update a dislike state|X|X|
 |**Workout Log**|/api/fitelement/|X|Create fitelement|X|X|
 ||/api/fitelement/:fitelement_id/|Get a fitelement|X|Edit a fitelement|Delete fitelement|
 ||/api/fitelement/:year/:month/|Get fitelement list for a month|X|X|X|
@@ -153,10 +153,10 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 For each sprint, we will conduct a unit/functional test for all functions implemented in the sprint. Once one integration function is completed, integration testing will be carried out on the sprint. We plan to use Coveralls for all testing so that code coverage is more than 80%.
 
 ### Unit Testing
-For Unit Test, we will use React-testing-library, Jest, Enzyme to test Frontend. We will use python default unit test to test Backend.
+For Unit Test, we will use _React-testing-library_, _Jest_, _Enzyme_ to test Frontend. We will use python default _unit test_ to test Backend.
 
 ### Functional Testing
-For Functional Test, we will use React-testing-library, Jest, Enzyme, and python default unit test mapped to API. We will use mock we have learned in lectures & practices.
+For Functional Test, we will use _React-testing-library_, _Jest_, _Enzyme_, and python default _unit test_ mapped to API. We will use mock we have learned in lectures & practices.
 
 ### Integration Testing
-For Integration Test, we will use Travis CI and Sonarcloud for code static analysis.
+For Integration Test, we will use _Travis CI_ and _Sonarcloud_ for code static analysis.
