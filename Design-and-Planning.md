@@ -1,10 +1,10 @@
 # FITogether
 Design and Planning Document  
-??/??/2022, version major.minor
+26/10/2022, version 1.0
 
 
 ## Document Revision History
-* **Rev. 1.0** 2022-??-?? - initial version
+* **Rev. 1.0** 2022-10-26 - initial version
 
 
 ## System Architecture
