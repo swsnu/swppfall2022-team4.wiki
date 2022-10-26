@@ -27,6 +27,7 @@ As interest about health and fitness increased so far, there were many fitness-r
  <img width="600" alt="CompetitiveVisualization3" src="https://user-images.githubusercontent.com/10249736/194891126-34d16650-158f-4f9d-84db-022c1ad1ce32.png"> 
  <img width="1300" alt="CompetitiveTable2" src="https://user-images.githubusercontent.com/10249736/194891081-17dc4fd2-f24f-4cdc-9a08-ed6fe3475af4.png">   
 </p>
+
 Distributed information about fitness might confuse beginners since there is no exclusive service where they can get the most useful information. Moreover, strong motivation is required to persist their challenge, and especially, this is the case for fitness. For these reasons, FITogether will provide strong motivation through **the group system and the challenge system**. Also, we will provide **well-organized information** for each exercise type and build **a versatile community** through which lots of information can be shared.
 
 
