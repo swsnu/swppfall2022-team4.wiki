@@ -106,47 +106,47 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 
 
 ## Implementation Plan
-|Page|Feature|Difficulty|Sprint|Lead Assignee|
-|---|---|---|---|---|
-|**Main**|login|2|3|Seungha Jeon|
-||social login|3|3|Seungha Jeon|
-|**Signup**|sign up|2|3|Seungha Jeon|
-|**Mypage**|get profile|2|3|Seungha Jeon|
-||edit profile|2|3|Seungha Jeon|
-||delete account|2|3|Seungha Jeon|
-|**Chatting**|get chatroom list|3|4|Seungha Jeon|
-||send message|4|4|Seungha Jeon|
-||exit chatroom|3|4|Seungha Jeon|
-|**Notification**|get notification list|3|5|Seungha Jeon|
-||check notification|3|5|Seungha Jeon|
-||delete notification|3|5|Seungha Jeon|
-|**Post**|get post|2|3|Junyoung Kim|
-||create&edit post|2|3|Junyoung Kim|
-||link contents to post|2|4|Junyoung Kim|
-||implement comment system|3|3|Junyoung Kim|
-|**Place**|get place|3|4|Junyoung Kim|
-||create place|4|4|Junyoung Kim|
-|**Information**|information system|4|5|Junyoung Kim|
-|**Workout Log**|create&get fitelements|3|3|Jihyung Ko|
-||edit fitelement|2|3|Jihyung Ko|
-||delete fitelement|2|3|Jihyug Ko|
-||show in monthly calendar|3|4|Jihyung Ko|
-||copy&paste fitelement|2|4|Jihyung Ko|
-|**Routine**|routine|2|3|Jihyung Ko|
-||delete routine|2|3|Jihyung Ko|
-|**Group**|create&get groups|2|3|Junho Choi|
-||delete group|2|3|Junho Choi|
-||exit group|2|3|Junho Choi|
-||get group members|2|3|Junho Choi|
-||get member profile|2|4|Junho Choi|
-||create challenge certification|3|4|Junho Choi|
-||get challenges certification|3|4|Junho Choi|
-||show certification in calender|3|4|Junho Choi|
-||create group chat|3|4|Junho Choi|
-||create video chat|4|4|Junho Choi|
-||group place|2|5|Junho Choi|
-||create invitation|3|5|Junho Choi|
-||create group posts|2|5|Junho Choi|
+|Page|Feature|Difficulty|Sprint|Lead Assignee|Prerequisite|Done|
+|---|---|---|---|---|---|---|
+|**Main**|login|2|3|Seungha Jeon||X|
+||social login|3|3|Seungha Jeon||X|
+|**Signup**|sign up|2|3|Seungha Jeon||X|
+|**Mypage**|get profile|2|3|Seungha Jeon||X|
+||edit profile|2|3|Seungha Jeon||X|
+||delete account|2|3|Seungha Jeon||X|
+|**Chatting**|get chatroom list|3|4|Seungha Jeon||X|
+||send message|4|4|Seungha Jeon||X|
+||exit chatroom|3|4|Seungha Jeon||X|
+|**Notification**|get notification list|3|5|Seungha Jeon|All the other parts|X|
+||check notification|3|5|Seungha Jeon|All the other parts|X|
+||delete notification|3|5|Seungha Jeon|All the other parts|X|
+|**Post**|get post|2|3|Junyoung Kim||X|
+||create&edit post|2|3|Junyoung Kim||X|
+||link contents to post|2|4|Junyoung Kim||X|
+||implement comment system|3|3|Junyoung Kim||X|
+|**Place**|get place|3|4|Junyoung Kim||X|
+||create place|4|4|Junyoung Kim||X|
+|**Information**|information system|4|5|Junyoung Kim||X|
+|**Workout Log**|create&get fitelements|3|3|Jihyung Ko||X|
+||edit fitelement|2|3|Jihyung Ko||X|
+||delete fitelement|2|3|Jihyug Ko||X|
+||show in monthly calendar|3|4|Jihyung Ko||X|
+||copy&paste fitelement|2|4|Jihyung Ko||X|
+|**Routine**|routine|2|3|Jihyung Ko||X|
+||delete routine|2|3|Jihyung Ko||X|
+|**Group**|create&get groups|2|3|Junho Choi||X|
+||delete group|2|3|Junho Choi||X|
+||exit group|2|3|Junho Choi||X|
+||get group members|2|3|Junho Choi||X|
+||get member profile|2|4|Junho Choi||X|
+||create challenge certification|3|4|Junho Choi||X|
+||get challenges certification|3|4|Junho Choi||X|
+||show certification in calender|3|4|Junho Choi||X|
+||create group chat|3|4|Junho Choi||X|
+||create video chat|4|4|Junho Choi||X|
+||group place|2|5|Junho Choi||X|
+||create invitation|3|5|Junho Choi||X|
+||create group posts|2|5|Junho Choi||X|
 
 
 ## Testing Plan
