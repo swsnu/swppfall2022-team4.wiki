@@ -62,7 +62,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||/api/user/signup/|X|Create account|X|X|
 ||/api/user/check/|Check token for automate login|X|X|X|
 ||/api/user/logout/|Log out|X|X|X|
-||/api/user/:user_id/|Get specified user|X|Edit specified user|Delete specified user|
+||/api/user/profile/:user_id/|Get specified user|X|Edit specified user|Delete specified user|
 |**Post**|/api/post/|Get post list|Create post|X|X|
 ||/api/post/:post_id/|Get specified post|X|Edit specified post|Delete specified post|
 ||/api/post/contents/|X|Upload image for post content|X|X|
