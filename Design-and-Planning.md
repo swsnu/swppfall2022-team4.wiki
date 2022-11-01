@@ -120,10 +120,10 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 |**Notification**|get notification list|3|5|Seungha Jeon|All the other parts|X|
 ||check notification|3|5|Seungha Jeon|All the other parts|X|
 ||delete notification|3|5|Seungha Jeon|All the other parts|X|
-|**Post**|get post|2|3|Junyoung Kim|User|X|
-||create&edit post|2|3|Junyoung Kim|User|X|
+|**Post**|get post|2|3|Junyoung Kim|User|O|
+||create&edit post|2|3|Junyoung Kim|User|O|
 ||link contents to post|2|4|Junyoung Kim|Workout Log|X|
-||implement comment system|3|3|Junyoung Kim|User|X|
+||implement comment system|3|3|Junyoung Kim|User|O|
 |**Place**|get place|3|4|Junyoung Kim|Tag system|X|
 ||create place|4|4|Junyoung Kim|Tag system|X|
 |**Information**|information system|4|5|Junyoung Kim||X|
