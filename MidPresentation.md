@@ -22,7 +22,7 @@ MidPresentation
  - [Future] We will implement social login
 4. Group
  - Join a pre-created group
- - [Future] 
+ - [Future] Group goals, Experience(Leveling) system, etc.
 5. Community
  - Post Main page
    - Write `Fitness newbie's 4th day report` posts
