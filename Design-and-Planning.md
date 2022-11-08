@@ -57,12 +57,17 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ### Backend API
 |Model|API|GET|POST|PUT|DELETE|
 |---|---|---|---|---|---|
-|**User**|/api/user/login/|X|Log in|X|X|
+|**Image**|/api/image/|X|Upload image|X|X|
+|**User**|/api/user/token/|Get csrf token|X|X|X|
+||/api/user/login/|X|Log in|X|X|
 ||/api/user/social_login/|X|Social Log in|X|X|
 ||/api/user/signup/|X|Create account|X|X|
 ||/api/user/check/|Check token for automate login|X|X|X|
 ||/api/user/logout/|Log out|X|X|X|
 ||/api/user/profile/:user_id/|Get specified user|X|Edit specified user|Delete specified user|
+||/api/user/profile/:user_id/content/|Get list of posts, comments, scraps of user|X|X|X|
+|**ChatRoom**|/api/chat/:user_id/|Get chatroom list|X|X|X|
+||/api/chat/message/:room_id/|Get message list|X|X|X|
 |**Post**|/api/post/|Get post list|Create post|X|X|
 ||/api/post/:post_id/|Get specified post|X|Edit specified post|Delete specified post|
 ||/api/post/contents/|X|Upload image for post content|X|X|
@@ -108,14 +113,15 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ## Implementation Plan
 |Page|Feature|Difficulty|Sprint|Lead Assignee|Prerequisite|Done|
 |---|---|---|---|---|---|---|
-|**Main**|login|2|3|Seungha Jeon||X|
-||social login|3|3|Seungha Jeon||X|
-|**Signup**|sign up|2|3|Seungha Jeon||X|
-|**Mypage**|get profile|2|3|Seungha Jeon||X|
-||edit profile|2|3|Seungha Jeon||X|
-||delete account|2|3|Seungha Jeon||X|
-|**Chatting**|get chatroom list|3|4|Seungha Jeon||X|
-||send message|4|4|Seungha Jeon||X|
+|**Main**|login|2|3|Seungha Jeon||O|
+||social login|3|3|Junyoung Kim||X|
+|**Signup**|sign up|2|3|Seungha Jeon||O|
+|**Mypage**|get profile|2|3|Seungha Jeon||O|
+||edit profile|2|3|Seungha Jeon||O|
+||upload image|3|3|Seungha Jeon||O|
+||delete account|2|3|Seungha Jeon||O|
+|**Chatting**|get chatroom list|3|4|Seungha Jeon||O|
+||send message|4|4|Seungha Jeon||O|
 ||exit chatroom|3|4|Seungha Jeon||X|
 |**Notification**|get notification list|3|5|Seungha Jeon|All the other parts|X|
 ||check notification|3|5|Seungha Jeon|All the other parts|X|
