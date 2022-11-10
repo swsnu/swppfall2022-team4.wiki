@@ -120,7 +120,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||edit profile|2|3|Seungha Jeon||O|
 ||upload image|3|3|Seungha Jeon||O|
 ||delete account|2|3|Seungha Jeon||O|
-|**Chatting**|get chatroom list|3|4|Seungha Jeon||O|
+|**Chatting**|get chatroom list|3|3|Seungha Jeon||O|
 ||send message|4|3|Seungha Jeon||O|
 ||create chatroom|3|3|Seungha Jeon||O|
 ||exit chatroom|3|4|Seungha Jeon||X|
@@ -149,7 +149,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||create challenge certification|3|4|Junho Choi||X|
 ||get challenges certification|3|4|Junho Choi||X|
 ||show certification in calender|3|4|Junho Choi||X|
-||create group chat|3|4|Junho Choi|Group|X|
+||create group chat|4|4|Seungha Jeon|Group|X|
 ||create video chat|4|4|Junho Choi|Group|X|
 ||group place|2|5|Junho Choi|Group|X|
 ||create invitation|3|5|Junho Choi|Group|X|
