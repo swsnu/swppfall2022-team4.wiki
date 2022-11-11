@@ -1,10 +1,11 @@
 # FITogether
 Design and Planning Document  
-10/26/2022, version 1.0
+11/11/2022, version 1.1
 
 
 ## Document Revision History
 * **Rev. 1.0** 2022-10-26 - initial version
+* **Rev. 1.1** 2022-11-11 - some APIs modified, implementation plan updated
 
 
 ## System Architecture
