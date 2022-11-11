@@ -2,11 +2,11 @@ Welcome to the swppfall2022-team4 wiki!
 
 ## Backend Commands
 - python manage.py seed_users -n [#Users]
-  - 설명
+  - User를 생성합니다.
 - python manage.py seed_chatrooms
-  - 설명
+  - 현재 있는 User들 사이에서 임의로 채팅방을 생성합니다.
 - python manage.py seed_messages -n [#Messages]
-  - 설명
+  - 현재 있는 채팅방들에 메시지를 생성합니다.
 - python manage.py prepare_tags
   - 사전에 설정된 기본 태그 클래스 및 그 태그들을 생성(준비)합니다.
 - python manage.py delete_tags
