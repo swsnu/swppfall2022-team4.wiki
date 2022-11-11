@@ -284,7 +284,8 @@ Distributed information about fitness might confuse beginners since there is no 
 **Scenario**
 1. The user clicks 'Record Category'. Then, clicks the routine button.
 2. The user clicks (+) button. And enter the name of the new routine.
-3. The user can add the logs to the routine by drag&drop. Or, in the editing part of the log, the user can add the log to the routine by clicking add button.
+3. The user can add logs entering new information.
+3. The user also can add with buttons in workout log page.
 4. The user can see the logs for each routines.
 
 **Exceptions**
