@@ -43,11 +43,11 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ### E-R Diagram
 <p align="center">
 <br/><b>Overview</b><br/>
-<img alt="01_Overview" src="https://user-images.githubusercontent.com/112922554/197892100-f35ad112-a7f9-4fe8-83de-18303857422a.png">
+<img alt="01_Overview" src="https://user-images.githubusercontent.com/112922554/201295203-2d679dfa-88f3-4ec6-8795-6f8594090c5b.png">
 <br/><br/><br/><b>User</b><br/>
 <img alt="02_User" src="https://user-images.githubusercontent.com/79067549/197717617-d9d9b950-1226-4ba7-acca-0839efce3f98.PNG">
 <br/><br/><br/><b>Group / Place</b><br/>
-<img alt="03_Group,Place" src="https://user-images.githubusercontent.com/79067549/197717624-f67309a9-b606-4f34-94ef-39259cc3da5a.PNG">
+<img alt="03_Group/Place" src="https://user-images.githubusercontent.com/112922554/201295211-b70ffb81-54e3-4cdb-8f9d-416b7eee27ea.png">
 <br/><br/><br/><b>Workout Log</b><br/>
 <img alt="04_WorkoutLog" src="https://user-images.githubusercontent.com/79067549/197717628-ead8fa92-198a-478e-8bc3-6ed2040c53c0.PNG">
 <br/><br/><br/><b>Post</b><br/>
@@ -101,8 +101,8 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||/api/group/:group_id/cert/:month/|Get monthly cert list|X|X|X|
 ||/api/group/:group_id/cert/:date/|Get daily cert list|X|X|X|
 ||/api/group/:group_id/cert/:user/|X|Create user cert|X|X|
-||/api/group/:group_id/member/|Get group’s members|X|X|X|
-||/api/group/:group_id/member/:user_id/|Get member info|Join group|X|Exit group|
+||/api/group/:group_id/member/|Get group’s members|Join group|X|Exit group|
+||/api/group/:group_id/mem_check/|Get member's status|X|X|X|
 ||/api/group/:group_id/post/|Get group’s posts|Create group post|X|X|
 ||/api/group/:group_id/post/:post_id/|Get group’s post|X|Edit group’s post|Delete group’s post|
 ||/api/group/:group_id/chatroom/|Get group’s chatroom|Create message|X|X|
@@ -141,10 +141,10 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||copy&paste fitelement|2|4|Jihyung Ko||X|
 |**Routine**|routine|2|3|Jihyung Ko|Workout Log|X|
 ||delete routine|2|3|Jihyung Ko|Workout Log|X|
-|**Group**|create&get groups|2|3|Junho Choi||X|
-||delete group|2|3|Junho Choi||X|
-||exit group|2|3|Junho Choi||X|
-||get group members|2|3|Junho Choi||X|
+|**Group**|create&get groups|2|3|Junho Choi||O|
+||delete group|2|3|Junho Choi||O|
+||exit group|2|3|Junho Choi||O|
+||get group members|2|3|Junho Choi||O|
 ||get member profile|2|4|Junho Choi|User|X|
 ||create challenge certification|3|4|Junho Choi||X|
 ||get challenges certification|3|4|Junho Choi||X|
