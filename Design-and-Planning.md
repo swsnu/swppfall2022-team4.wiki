@@ -45,7 +45,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 <br/><b>Overview</b><br/>
 <img alt="01_Overview" src="https://user-images.githubusercontent.com/112922554/201295203-2d679dfa-88f3-4ec6-8795-6f8594090c5b.png">
 <br/><br/><br/><b>User</b><br/>
-<img alt="02_User" src="https://user-images.githubusercontent.com/79067549/197717617-d9d9b950-1226-4ba7-acca-0839efce3f98.PNG">
+<img alt="02_User" src="https://user-images.githubusercontent.acom/79067549/197717617-d9d9b950-1226-4ba7-acca-0839efce3f98.PNG">
 <br/><br/><br/><b>Group / Place</b><br/>
 <img alt="03_Group/Place" src="https://user-images.githubusercontent.com/112922554/201295211-b70ffb81-54e3-4cdb-8f9d-416b7eee27ea.png">
 <br/><br/><br/><b>Workout Log</b><br/>
@@ -92,9 +92,9 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 |**Workout Log**|/api/fitelement/|X|Create fitelement|X|X|
 ||/api/fitelement/:fitelement_id/|Get a fitelement|X|Edit a fitelement|Delete fitelement|
 ||/api/fitelement/:year/:month/|Get fitelement list for a month|X|X|X|
-|**Routine**|/api/routine/|Get routine lists|Create routine|X|X|
-||/api/routine/:routine_id/|Get a routine|X|Edit routine name or update fitelement lists|Delete a routine|
-|**Daily Log**|/api/dailylog/:year/:month/:date/|Get a daily log|Post memo or add a fitelement|X|X|
+|**Routine**|/api/fitelement/routine/|Get routine lists|Create routine|X|X|
+||/api/fitelement/routine/:routine_id/|Get a routine|X|Edit routine name or update fitelement lists|Delete a routine|
+|**Daily Log**|/api/fitelement/dailylog/:year/:month/:date/|Get a daily log|Post memo or add a fitelement|X|X|
 |**Group**|/api/group/|Get group list|Create Group|X|X|
 ||/api/group/:group_id/|Get a group|X|X|Delete a group|
 ||/api/group/places/|Get place|X|X|X|
