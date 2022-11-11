@@ -132,7 +132,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||create&edit post|2|3|Junyoung Kim|User|O|
 ||general features about post|4|3|Junyoung Kim|User|O|
 ||various contents|2|5|Junyoung Kim|Workout Log, Group, Place, Information|X|
-||implement comment system|3|3|Junyoung Kim|User|O|
+||comment system|3|3|Junyoung Kim|User|O|
 |**Tag**|basic tag system|2|3|Junyoung Kim||O|
 ||create tag class & tag|3|3|Junyoung Kim||O|
 ||filtering by tag|3|4|Junyoung Kim||X|
