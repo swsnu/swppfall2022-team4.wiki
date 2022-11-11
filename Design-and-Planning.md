@@ -5,7 +5,7 @@ Design and Planning Document
 
 ## Document Revision History
 * **Rev. 1.0** 2022-10-26 - initial version
-* **Rev. 1.1** 2022-11-11 - some APIs modified, implementation plan updated
+* **Rev. 1.1** 2022-11-11 - E-R diagram and some APIs modified, implementation plan updated
 
 
 ## System Architecture
@@ -46,7 +46,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 <br/><b>Overview</b><br/>
 <img alt="01_Overview" src="https://user-images.githubusercontent.com/112922554/201295203-2d679dfa-88f3-4ec6-8795-6f8594090c5b.png">
 <br/><br/><br/><b>User</b><br/>
-<img alt="02_User" src="https://user-images.githubusercontent.acom/79067549/197717617-d9d9b950-1226-4ba7-acca-0839efce3f98.PNG">
+<img alt="02_User" src="https://user-images.githubusercontent.com/79067549/201336454-7b319508-69c2-4f9d-ae1d-0a41be9e00a8.png">
 <br/><br/><br/><b>Group / Place</b><br/>
 <img alt="03_Group/Place" src="https://user-images.githubusercontent.com/112922554/201295211-b70ffb81-54e3-4cdb-8f9d-416b7eee27ea.png">
 <br/><br/><br/><b>Workout Log</b><br/>
