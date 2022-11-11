@@ -67,7 +67,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||/api/user/logout/|Log out|X|X|X|
 ||/api/user/profile/:user_id/|Get specified user|X|Edit specified user|Delete specified user|
 ||/api/user/profile/:user_id/content/|Get list of posts, comments, scraps of user|X|X|X|
-|**ChatRoom**|/api/chat/|Get chatroom list|Create chatroom|X|X|
+|**Chatroom**|/api/chat/|Get chatroom list|Create chatroom|X|X|
 ||/api/chat/:room_id/|Get message list|X|X|X|
 |**Post**|/api/post/|Get paginated post list or searched post list|Create post|X|X|
 ||/api/post/:post_id/|Get specified post|X|Edit specified post|Delete specified post|
