@@ -134,12 +134,12 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 |**Place**|get place|3|4|Junyoung Kim|Tag system|X|
 ||create place|4|4|Junyoung Kim|Tag system|X|
 |**Information**|information system|4|5|Junyoung Kim||X|
-|**Workout Log**|create&get fitelements|3|3|Jihyung Ko||X|
+|**Workout Log**|create&get fitelements|3|3|Jihyung Ko||O|
 ||edit fitelement|2|3|Jihyung Ko||X|
 ||delete fitelement|2|3|Jihyug Ko||X|
-||show in monthly calendar|3|4|Jihyung Ko||X|
-||copy&paste fitelement|2|4|Jihyung Ko||X|
-|**Routine**|routine|2|3|Jihyung Ko|Workout Log|X|
+||show in monthly calendar|3|4|Jihyung Ko||O|
+||copy&paste fitelement|2|4|Jihyung Ko||O|
+|**Routine**|routine|2|3|Jihyung Ko|Workout Log|O|
 ||delete routine|2|3|Jihyung Ko|Workout Log|X|
 |**Group**|create&get groups|2|3|Junho Choi||O|
 ||delete group|2|3|Junho Choi||O|
