@@ -499,7 +499,9 @@ Distributed information about fitness might confuse beginners since there is no 
 2. If the user clicks 'create' button, then the page is redirected to the post creation page.
 3. The user fills information needed to create a post. Title and Content(plain text) are required. Image, workout log, and tags are optional.
 4. The user can link existing tags or create new tag.
-5. If the user clicks 'create confirmation' button, the post would be registered in the server and the page would be redirected to the post detail page.
+5. The user can search tags by keywords.
+6. The user can set a prime-tag by clicking already-set tag.
+7. If the user clicks 'create confirmation' button, the post would be registered in the server and the page would be redirected to the post detail page.
 
 **Exceptions**
 * Empty or too long title and contents
@@ -522,12 +524,11 @@ Distributed information about fitness might confuse beginners since there is no 
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The user clicks the post in posts list page. 
-2. The page is redirected to the post detail page.
-3. The user can create a comment through 'create comment' button after filling the comment content.
-4. The user can toggle the notification about the post through 'toggle notification' button.
-5. The user can like or dislike the post through 'like' or 'dislike' button.
-6. The user can toggle the scrap state of the post through 'scrap' button.
+1. The user navigated to the post detail page by clicking the post in posts list page. 
+2. The user can create a comment(or comment reply) through 'create comment' button.
+3. The user can toggle the notification about the post through 'toggle notification' button.
+4. The user can like, dislike, or scrap the post.
+5. The user can like, or dislike the comment.
 
 **Exceptions**
 * Empty comment
