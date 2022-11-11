@@ -68,17 +68,17 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||/api/user/profile/:user_id/content/|Get list of posts, comments, scraps of user|X|X|X|
 |**ChatRoom**|/api/chat/|Get chatroom list|Create chatroom|X|X|
 ||/api/chat/:room_id/|Get message list|X|X|X|
-|**Post**|/api/post/|Get post list|Create post|X|X|
+|**Post**|/api/post/|Get paginated post list or searched post list|Create post|X|X|
 ||/api/post/:post_id/|Get specified post|X|Edit specified post|Delete specified post|
-||/api/post/contents/|X|Upload image for post content|X|X|
-||/api/post/:post_id/like/|X|Update a like state|X|X|
-||/api/post/:post_id/dislike/|X|Update a dislike state|X|X|
-||/api/post/:post_id/scrap/|X|Update a scrap state|X|X|
-||/api/post/:post_id/follow/|X|Update a follow state|X|X|
-|**Comment**|/api/comment/|Get comment list|Create comment|X|X|
-||/api/comment/:comment_id/|Get specified comment|X|Edit specified comment|Delete specified comment|
-||/api/comment/:comment_id/like/|X|Update a like state|X|X|
-||/api/comment/:comment_id/dislike/|X|Update a dislike state|X|X|
+||/api/post/:post_id/comment/|Get comments of specified post|X|X|X|
+||/api/post/:post_id/func/|X|X|Execute given action(like, dislike, scrap, follow) on specified post|X|
+|**Comment**|/api/comment/|X|Create comment|X|X|
+||/api/comment/recent/|Get recent created comments|X|X|X|
+||/api/comment/:comment_id/|X|X|Edit specified comment|Delete specified comment|
+||/api/comment/:comment_id/func/|X|X|Execute given action(like, dislike) on specified comment|X|
+|**Tag**|/api/tag/|Get tag list|Create tag|X|X|
+||/api/tag/class/|X|Create tag class|X|X|
+||/api/tag/search/|Get searched tag list|X|X|X|
 |**Place**|/api/place/|Get place list|Create place|X|X|
 ||/api/place/:place_id/|Get specified place|X|Edit specified place|Delete specified place|
 ||/api/place/contents/|X|Upload image for a place|X|X|
@@ -129,8 +129,14 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||delete notification|3|5|Seungha Jeon|All the other parts|X|
 |**Post**|get post|2|3|Junyoung Kim|User|O|
 ||create&edit post|2|3|Junyoung Kim|User|O|
-||link contents to post|2|4|Junyoung Kim|Workout Log|X|
+||general features about post|4|3|Junyoung Kim|User|O|
+||various contents|2|5|Junyoung Kim|Workout Log, Group, Place, Information|X|
 ||implement comment system|3|3|Junyoung Kim|User|O|
+|**Tag**|basic tag system|2|3|Junyoung Kim||O|
+||create tag class & tag|3|3|Junyoung Kim||O|
+||filtering by tag|3|4|Junyoung Kim||X|
+||delete tag|3|4|Junyoung Kim||X|
+||tag recommendation|5|5|Junyoung Kim||X|
 |**Place**|get place|3|4|Junyoung Kim|Tag system|X|
 ||create place|4|4|Junyoung Kim|Tag system|X|
 |**Information**|information system|4|5|Junyoung Kim||X|
