@@ -9,6 +9,7 @@ Welcome to the swppfall2022-team4 wiki!
   - 현재 있는 채팅방들에 메시지를 생성합니다.
 - python manage.py prepare_tags
   - 사전에 설정된 기본 태그 클래스 및 그 태그들을 생성(준비)합니다.
+  - 운동 태그들의 경우 대응되는 information 객체들도 생성합니다.
 - python manage.py delete_tags
   - 태그, 태그 클래스를 모두 삭제합니다.
 - python manage.py seed_posts -n [#Posts]
