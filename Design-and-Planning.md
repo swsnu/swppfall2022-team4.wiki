@@ -44,9 +44,9 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ### E-R Diagram
 <p align="center">
 <br/><b>Overview</b><br/>
-<img alt="01_Overview" src="https://user-images.githubusercontent.com/112922554/201295203-2d679dfa-88f3-4ec6-8795-6f8594090c5b.png">
+<img alt="01_Overview" src="https://user-images.githubusercontent.com/79067549/203679105-ec27c38d-a60b-4357-9bba-0141dc990473.PNG">
 <br/><br/><br/><b>User</b><br/>
-<img alt="02_User" src="https://user-images.githubusercontent.com/79067549/201336454-7b319508-69c2-4f9d-ae1d-0a41be9e00a8.png">
+<img alt="02_User" src="https://user-images.githubusercontent.com/79067549/203679149-f024faf2-a2f5-4b81-8afc-e3ddc762286c.PNG">
 <br/><br/><br/><b>Group / Place</b><br/>
 <img alt="03_Group/Place" src="https://user-images.githubusercontent.com/112922554/201295211-b70ffb81-54e3-4cdb-8f9d-416b7eee27ea.png">
 <br/><br/><br/><b>Workout Log</b><br/>
@@ -61,14 +61,17 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 |**Image**|/api/image/|X|Upload image|X|X|
 |**User**|/api/user/token/|Get csrf token|X|X|X|
 ||/api/user/login/|X|Log in|X|X|
-||/api/user/social_login/|X|Social Log in|X|X|
 ||/api/user/signup/|X|Create account|X|X|
+||/api/user/login/kakao/callback/|Kakao login callback function|X|X|X|
+||/api/user/signup/social/validate/|X|X|Social login validate|X|
 ||/api/user/check/|Check token for automate login|X|X|X|
 ||/api/user/logout/|Log out|X|X|X|
 ||/api/user/profile/:user_id/|Get specified user|X|Edit specified user|Delete specified user|
 ||/api/user/profile/:user_id/content/|Get list of posts, comments, scraps of user|X|X|X|
 |**Chatroom**|/api/chat/|Get chatroom list|Create chatroom|X|X|
+||/api/chat/read/:room_id/|Update chatroom checked state|X|X|X|
 ||/api/chat/:room_id/|Get message list|X|X|X|
+||/api/chat/group/:group_id/|Get group message list|X|X|X|
 |**Post**|/api/post/|Get paginated post list or searched post list|Create post|X|X|
 ||/api/post/:post_id/|Get specified post|X|Edit specified post|Delete specified post|
 ||/api/post/:post_id/comment/|Get comments of specified post|X|X|X|
@@ -116,7 +119,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 |Page|Feature|Difficulty|Sprint|Lead Assignee|Prerequisite|Done|
 |---|---|---|---|---|---|---|
 |**Main**|login|2|3|Seungha Jeon||O|
-||social login|3|3|Junyoung Kim||X|
+||social login|3|3|Junyoung Kim||O|
 |**Signup**|sign up|2|3|Seungha Jeon||O|
 |**Mypage**|get profile|2|3|Seungha Jeon||O|
 ||edit profile|2|3|Seungha Jeon||O|
@@ -125,10 +128,9 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 |**Chatting**|get chatroom list|3|3|Seungha Jeon||O|
 ||send message|4|3|Seungha Jeon||O|
 ||create chatroom|3|3|Seungha Jeon||O|
-||exit chatroom|3|4|Seungha Jeon||X|
 |**Notification**|get notification list|3|5|Seungha Jeon|All the other parts|X|
-||check notification|3|5|Seungha Jeon|All the other parts|X|
-||delete notification|3|5|Seungha Jeon|All the other parts|X|
+||check notification|3|5|Seungha Jeon|All the other parts|O|
+||delete notification|3|5|Seungha Jeon|All the other parts|O|
 |**Post**|get post|2|3|Junyoung Kim|User|O|
 ||create&edit post|2|3|Junyoung Kim|User|O|
 ||general features about post|4|3|Junyoung Kim|User|O|
@@ -158,7 +160,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||create challenge certification|3|4|Junho Choi||X|
 ||get challenges certification|3|4|Junho Choi||X|
 ||show certification in calender|3|4|Junho Choi||X|
-||create group chat|4|4|Seungha Jeon|Group|X|
+||create group chat|4|4|Seungha Jeon|Group|O|
 ||create video chat|4|4|Junho Choi|Group|X|
 ||group place|2|5|Junho Choi|Group|X|
 ||create invitation|3|5|Junho Choi|Group|X|
