@@ -44,13 +44,13 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ### E-R Diagram
 <p align="center">
 <br/><b>Overview</b><br/>
-<img alt="01_Overview" src="https://user-images.githubusercontent.com/79067549/203679105-ec27c38d-a60b-4357-9bba-0141dc990473.PNG">
+<img alt="01_Overview" src="https://ifh.cc/g/PZH82A.png">
 <br/><br/><br/><b>User</b><br/>
 <img alt="02_User" src="https://user-images.githubusercontent.com/79067549/203679149-f024faf2-a2f5-4b81-8afc-e3ddc762286c.PNG">
 <br/><br/><br/><b>Group / Place</b><br/>
 <img alt="03_Group/Place" src="https://user-images.githubusercontent.com/112922554/201295211-b70ffb81-54e3-4cdb-8f9d-416b7eee27ea.png">
 <br/><br/><br/><b>Workout Log</b><br/>
-<img alt="04_WorkoutLog" src="https://user-images.githubusercontent.com/79067549/197717628-ead8fa92-198a-478e-8bc3-6ed2040c53c0.PNG">
+<img alt="04_WorkoutLog" src="https://ifh.cc/g/hWbP7x.png">
 <br/><br/><br/><b>Post</b><br/>
 <img alt="05_Post" src="https://user-images.githubusercontent.com/112922554/197892255-48469835-afd5-4947-9825-cf56be5d703f.png">
 </p>
