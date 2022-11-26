@@ -666,30 +666,50 @@ Distributed information about fitness might confuse beginners since there is no 
 ### #26 - Workout information lobby page <Sprint 4>  
 
 **Meta Specs**
-* **Feature**: Crawl and Organize information about the workout
+* **Feature**: List all workout related tags
 * **Actor**: Users who want to get information about the workout
 * **Precondition**: The user must be in the login state.
 
 **Scenario**
-1. The user clicks 'information' tab in the header. 
-2. The page is redirected to the workout information page.
-3. The user can search workout type.
-4. If the user searches the workout type, then the page is redirected to the information page of that workout type.
-5. In each workout type's information page, the user can look through the information(including brief information, tagged posts, places with the machines for the workout type, related Youtube videos, and related research articles).
+1. The user is redirected to the workout lobby page by clicking 'information' tab in the header. 
+2. The user can search workout type or just click tag in list to go information detail page.
 
 **Exceptions**
-* Empty information
-* Crawling exception
+* None
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in
 * **WHEN** the user clicks 'information' tab
-* **THEN** the workout type would be randomly selected
+* **THEN** the workout tag list should be showed
 * **WHEN** the user searches certain workout type
 * **THEN** the page is redirected to the workout type
-* **WHEN** the user clicks the link included in the workout information page
+* **WHEN** the user clicks the tag included in the workout tag list
 * **THEN** the page is redirected to the linked page 
 
+### #27 - Workout information detail page <Sprint 4>  
+
+**Meta Specs**
+* **Feature**: Crawl and Organize information about the specified workout
+* **Actor**: Users who want to get information about the workout
+* **Precondition**: The user must be in the login state.
+
+**Scenario**
+1. The user can see workout information(Youtube links, tagged post, etc).
+2. If the user clicks the youtube item, then the page is redirected to the youtube page.
+3. If the user clicks the post item, then the page is redirected to the post detail page.
+
+**Exceptions**
+* Information does not Exist
+* Crawling exception
+
+**Acceptance Test**
+* **GIVEN** that the user is logged in
+* **WHEN** the user redirected to the information detail page
+* **THEN** the proper information should be summarized
+* **WHEN** the user clicks a youtube item
+* **THEN** the page is redirected to the youtube page(external)
+* **WHEN** the user clicks a post item
+* **THEN** the page is redirected to the post detail page 
 
 ## User Interface Requirements
 ![Overview](https://user-images.githubusercontent.com/10249736/196857242-59344e50-788e-43bc-aee9-7d77db7597fb.png)
