@@ -1,6 +1,6 @@
 # FITogether
 Requirements and Specification Document  
-26/11/2022, version 1.2
+26/11/2022, version 1.3
 
 
 ## Document Revision History
