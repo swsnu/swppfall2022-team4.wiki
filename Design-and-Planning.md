@@ -50,7 +50,8 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 <br/><br/><br/><b>Group / Place</b><br/>
 <img alt="03_Group/Place" src="https://user-images.githubusercontent.com/112922554/201295211-b70ffb81-54e3-4cdb-8f9d-416b7eee27ea.png">
 <br/><br/><br/><b>Workout Log</b><br/>
-<img alt="04_WorkoutLog" src="https://ifh.cc/g/hWbP7x.png">
+<img width="966" alt="04_WorkouLog" src="https://user-images.githubusercontent.com/10249736/204076676-8bde3122-9e9a-490a-bcf0-5f28a8f1aec4.png">
+
 <br/><br/><br/><b>Community(& Information, Tag)</b><br/>
 <img width="1616" alt="05_Community" src="https://user-images.githubusercontent.com/10249736/204076240-1ae8f541-3463-4dd2-ad50-c19ca15cea45.png">
 
