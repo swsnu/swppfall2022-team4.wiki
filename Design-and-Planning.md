@@ -145,7 +145,6 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 |**Information**|information system|3|4|Junyoung Kim||O|
 |**Place**|get place|3|5|Junho Choi, Junyoung Kim|Tag system, Map API|X|
 ||create place|4|5|Junho Choi, Junyoung Kim|Tag system, Map API|X|
-|**Information**|information system|4|5|Junyoung Kim||O|
 |**Workout Log**|create&get fitelements|3|3|Jihyung Ko||O|
 ||edit fitelement|2|3|Jihyung Ko||X|
 ||delete fitelement|2|3|Jihyug Ko||O|
