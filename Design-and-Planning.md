@@ -6,7 +6,7 @@ Design and Planning Document
 ## Document Revision History
 * **Rev. 1.0** 2022-10-26 - initial version
 * **Rev. 1.1** 2022-11-11 - E-R diagram and some APIs modified, implementation plan updated
-* **Rev. 1.2** 2022-11-26 - E-R diagram and ...
+* **Rev. 1.2** 2022-11-26 - E-R diagram and some APIs modified, implementation plan updated
 
 ## System Architecture
 ### Deployment
