@@ -138,12 +138,11 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||comment system|3|3|Junyoung Kim|User|O|
 |**Tag**|basic tag system|2|3|Junyoung Kim||O|
 ||create tag class & tag|3|3|Junyoung Kim||O|
-||filtering by tag|3|4|Junyoung Kim||X|
-||delete tag|3|4|Junyoung Kim||X|
-||tag recommendation|5|5|Junyoung Kim||X|
+||filtering by tag|3|4|Junyoung Kim||O|
+||delete tag|3|5|Junyoung Kim||X|
 |**Information**|information system|3|4|Junyoung Kim||O|
-|**Place**|get place|3|4|Junyoung Kim|Tag system|X|
-||create place|4|4|Junyoung Kim|Tag system|X|
+|**Place**|get place|3|5|Junho Choi, Junyoung Kim|Tag system, Map API|X|
+||create place|4|5|Junho Choi, Junyoung Kim|Tag system, Map API|X|
 |**Information**|information system|4|5|Junyoung Kim||O|
 |**Workout Log**|create&get fitelements|3|3|Jihyung Ko||O|
 ||edit fitelement|2|3|Jihyung Ko||X|
