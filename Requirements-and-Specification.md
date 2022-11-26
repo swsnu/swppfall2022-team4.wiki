@@ -7,6 +7,7 @@ Requirements and Specification Document
 * **Rev. 1.0** 2022-10-14 - initial version
 * **Rev. 1.1** 2022-10-26 - project abstract, some user stories, and UI requirements modified  
 * **Rev. 1.2** 2022-11-11 - some user stories modified
+* **Rev. 1.3** 2022-11-26 - 
 
 ## Project Abstract
 FITogether is a web service that helps individuals exercise in various ways. For those who have just started exercising, there is a problem with motivation and difficulty finding information for themselves. Therefore, FITogether tries to solve their problem through two main themes: gathering the people through a group challenge system and a more informative community.   
@@ -619,7 +620,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the post are edited in the server
 * **THEN** the page is redirected to the post detail page and the notification is triggered.
 
-### #24 - Place lobby 1 <Sprint 3> 
+### #24 - Place lobby 1 <Sprint 5> 
 
 **Meta Specs**
 * **Feature**: A map for places, Search places, Read about a place
@@ -641,7 +642,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user selects a place to see its detailed information
 * **THEN** the detailed information for the place should be appear
 
-### #25 - Place lobby 2 <Sprint 3>
+### #25 - Place lobby 2 <Sprint 5>
 
 **Meta Specs**
 * **Feature**: Create a place
