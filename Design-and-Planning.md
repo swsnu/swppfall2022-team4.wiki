@@ -162,7 +162,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||show certification in calender|3|4|Junho Choi||X|
 ||create group chat|4|4|Seungha Jeon|Group|O|
 ||create video chat|4|4|Junho Choi|Group|X|
-||group place|2|5|Junho Choi|Group|X|
+||group place|2|5|Junho Choi|Group|O|
 ||create invitation|3|5|Junho Choi|Group|X|
 ||create group posts|2|5|Junho Choi|Group, Post|X|
 
