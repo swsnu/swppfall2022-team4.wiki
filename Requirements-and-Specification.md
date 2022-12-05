@@ -620,51 +620,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the post are edited in the server
 * **THEN** the page is redirected to the post detail page and the notification is triggered.
 
-### #24 - Place lobby 1 <Sprint 5> 
-
-**Meta Specs**
-* **Feature**: A map for places, Search places, Read about a place
-* **Actor**: Users who want to look through places
-* **Precondition**: The user must be in the login state.
-
-**Scenario**
-1. If the user clicks 'places' tab in the header, then the page is redirected to the place lobby page.
-2. In the place robby page, the user can search places by the keyword.
-3. Among the search results, the user can select one of them, then the detailed information will appear in the right side.
-
-**Exceptions**
-* Invalid place keyword
-
-**Acceptance Test**
-* **GIVEN** that the user is logged in and clicks the places tab to be redirected to the place lobby page
-* **WHEN** the user searches places 
-* **THEN** the appropriate places are appeared
-* **WHEN** the user selects a place to see its detailed information
-* **THEN** the detailed information for the place should be appear
-
-### #25 - Place lobby 2 <Sprint 5>
-
-**Meta Specs**
-* **Feature**: Create a place
-* **Actor**: Users who want to look through places
-* **Precondition**: The user must be in the login state.
-
-**Scenario**
-1. The user is on the place lobby page. 
-2. If the user clicks 'create' button, then the creation form for the place is appeared.
-3. If the user clicks 'create confirmation' button, then the place would be registered in the server and the page is redirected to the places lobby page(the created place would be automatically selected)
-
-**Exceptions**
-* Invalid location(ex. out of South Korea)
-* Empty fields
-
-**Acceptance Test**
-* **GIVEN** that the user is logged in and enters the creation page
-* **WHEN** the user fills valid information for the place, and clicks 'create confirmation' button
-* **THEN** the place is created on the server and the page is redirected to the places lobby page(the created place would be automatically selected)
-* **THEN** the tag correspond to the place should be automatically created
-
-### #26 - Workout information lobby page <Sprint 4>  
+### #24 - Workout information lobby page <Sprint 4>  
 
 **Meta Specs**
 * **Feature**: List all workout related tags
@@ -687,7 +643,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **WHEN** the user clicks the tag included in the workout tag list
 * **THEN** the page is redirected to the linked page 
 
-### #27 - Workout information detail page <Sprint 4>  
+### #25 - Workout information detail page <Sprint 4>  
 
 **Meta Specs**
 * **Feature**: Crawl and Organize information about the specified workout
