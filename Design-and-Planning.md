@@ -69,11 +69,13 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||/api/user/check/|Check token for automate login|X|X|X|
 ||/api/user/logout/|Log out|X|X|X|
 ||/api/user/profile/:user_id/|Get specified user|X|Edit specified user|Delete specified user|
-||/api/user/profile/:user_id/content/|Get list of posts, comments, scraps of user|X|X|X|
+||/api/user/follow/:user_id/|Follow or Unfollow|X|X|X|
 |**Chatroom**|/api/chat/|Get chatroom list|Create chatroom|X|X|
 ||/api/chat/read/:room_id/|Update chatroom checked state|X|X|X|
 ||/api/chat/:room_id/|Get message list|X|X|X|
 ||/api/chat/group/:group_id/|Get group message list|X|X|X|
+|**Notification**|/api/notification/|Get notification list|X|X|Delete all notifications|
+||/api/notification/:notification_id/|X|X|X|Delete a notification|
 |**Post**|/api/post/|Get paginated post list or searched post list|Create post|X|X|
 ||/api/post/:post_id/|Get specified post|X|Edit specified post|Delete specified post|
 ||/api/post/:post_id/comment/|Get comments of specified post|X|X|X|
@@ -120,7 +122,7 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 |**Chatting**|get chatroom list|3|3|Seungha Jeon||O|
 ||send message|4|3|Seungha Jeon||O|
 ||create chatroom|3|3|Seungha Jeon||O|
-|**Notification**|get notification list|3|5|Seungha Jeon|All the other parts|X|
+|**Notification**|get notification list|3|5|Seungha Jeon|All the other parts|O|
 ||check notification|3|5|Seungha Jeon|All the other parts|O|
 ||delete notification|3|5|Seungha Jeon|All the other parts|O|
 |**Post**|get post|2|3|Junyoung Kim|User|O|
