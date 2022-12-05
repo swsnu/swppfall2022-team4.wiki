@@ -86,16 +86,6 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||/api/tag/class/|X|Create tag class|X|X|
 ||/api/tag/search/|Get searched tag list|X|X|X|
 |**Information**|/api/information/:information_name/|Get specified information|X|X|X|
-|**Place**|/api/place/|Get place list|Create place|X|X|
-||/api/place/:place_id/|Get specified place|X|Edit specified place|Delete specified place|
-||/api/place/contents/|X|Upload image for a place|X|X|
-||/api/place/:place_id/like/|X|Update a like state|X|X|
-||/api/place/:place_id/dislike/|X|Update a dislike state|X|X|
-||/api/place/:place_id/follow/|X|Update a follow state|X|X|
-|**Review**|/api/review/|Get review list|Create review|X|X|
-||/api/review/:review_id/|Get specified review|X|Edit specified review|Delete specified review|
-||/api/review/:review_id/like/|X|Update a like state|X|X|
-||/api/review/:review_id/dislike/|X|Update a dislike state|X|X|
 |**Workout Log**|/api/fitelement/|X|Create fitelement|X|X|
 ||/api/fitelement/:fitelement_id/|Get a fitelement|X|Edit a fitelement|Delete fitelement|
 ||/api/fitelement/:year/:month/|Get fitelement list for a month|X|X|X|
