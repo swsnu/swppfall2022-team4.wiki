@@ -24,3 +24,8 @@ Welcome to the swppfall2022-team4 wiki!
   - Group을 생성합니다. 멤버요청과 그룹 인증도 같이 생성됩니다.
 - python manage.py delete_groups
   - 현재 존재하는 모든 Group을 삭제합니다.
+- python manage.py seed_logs -n 50
+  - workout log를 랜덤으로 생성합니다.
+- python manage.py seed_log_oneday -n 10 -i 1 -d 2022-12-03
+  - 특정 일자와 특정 유저에 대해 log를 랜덤으로 생성합니다.
+  - 날짜를 지정하지 않을 경우, 오늘 날짜로 자동 지정됩니다. 유저 또한 1번 유저가 default입니다.
