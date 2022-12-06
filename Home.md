@@ -20,3 +20,7 @@ Welcome to the swppfall2022-team4 wiki!
   - Comment를 생성합니다. 기존에 존재하는 Comment가 있다면 확률적으로 이들을 `parent_comment`로 하는 댓글을 생성합니다.
 - python manage.py delete_comments
   - 현재 존재하는 모든 Comment를 삭제합니다.
+- python manage.py seed_groups -n [#Groups]
+  - Group을 생성합니다. 멤버요청과 그룹 인증도 같이 생성됩니다.
+- python manage.py delete_groups
+  - 현재 존재하는 모든 Group을 삭제합니다.
