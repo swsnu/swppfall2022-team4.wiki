@@ -473,7 +473,7 @@ Distributed information about fitness might confuse beginners since there is no 
 **Scenario**
 1. The user gets into this page through the header, can see recent posts. 
 2. If the user clicks 'post', then the page is redirected to the post detail page.
-3. If the user clicks 'tag', then the posts are filtered based on those active tags. And the active tags will be saved into user information for the default tags setting.
+3. The user can see the tag list by opening tag detail modal. Also, the user can filter posts by tags.
 4. If the user clicks 'Search button', then search results will appear based on keyword and the active tags.   
 
 **Exceptions**
@@ -484,6 +484,8 @@ Distributed information about fitness might confuse beginners since there is no 
 * **GIVEN** that the user is logged in
 * **WHEN** the user clicks 'Community' tab
 * **THEN** recent posts with default tags listed on the page
+* **WHEN** the user clicks 'tag detail' button(tag modal opening button)
+* **THEN** the tag detail modal should be opened
 * **WHEN** the user clicks 'Search' button
 * **THEN** recent posts with active tags and the keyword listed on the page
 * **WHEN** the user clicks each post
@@ -499,10 +501,10 @@ Distributed information about fitness might confuse beginners since there is no 
 **Scenario**
 1. The user is on the posts list page. 
 2. If the user clicks 'create' button, then the page is redirected to the post creation page.
-3. The user fills information needed to create a post. Title and Content(plain text) are required. Image, workout log, and tags are optional.
-4. The user can link existing tags or create new tag.
+3. The user fills information needed to create a post. Title and Content(plain text) are required. Image(up to 5), routine(up to 1), group(up to 1), and tags(unlimited) are optional.
+4. The user can link existing tags or create new tag(only general tags).
 5. The user can search tags by keywords.
-6. The user can set a prime-tag by clicking already-set tag.
+6. The user can set a prime-tag.
 7. If the user clicks 'create confirmation' button, the post would be registered in the server and the page would be redirected to the post detail page.
 
 **Exceptions**
@@ -511,17 +513,19 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in and enters the creation page
-* **WHEN** the user clicks 'more tag' button to link tags for the post
-* **THEN** the dialog for the tag registration would appear
-* **WHEN** the user links or creates a tag for the post and clicks 'confirmation' button to finish the tag task
-* **THEN** the dialog would disappear and the tags would successfully linked to the post
+* **WHEN** the user selects a tag for the post
+* **THEN** the selected tag should be linked to the post content
+* **WHEN** the user selects a routine(or group) for the post
+* **THEN** the selected routine(or group) should be linked to the post content
+* **WHEN** the user uploads an image for the post
+* **THEN** the uploaded image should be linked to the post content
 * **WHEN** the user fills valid title and contents for the post, and clicks 'create confirmation' button
 * **THEN** the post is created on the server and the page is redirected to the post detail page
 
 ### #20 - Post detail 1 (for anyone) <Sprint 3>
 
 **Meta Specs**
-* **Feature**: Create a comment, Toggle notification, Like(Dislike) the post(comment), Scrap the post 
+* **Feature**: Create a comment, Like(Dislike) the post(comment), Scrap the post 
 * **Actor**: Users who want to read the post
 * **Precondition**: The user must be in the login state.
 
@@ -537,7 +541,7 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Acceptance Test**
 * **GIVEN** that the user is logged in
-* **WHEN** the user can click 'like', 'dislike', 'notification', and 'scrap' button for each corresponding tasks.
+* **WHEN** the user can click 'like', 'dislike', and 'scrap' button for each corresponding tasks.
 * **THEN** the corresponding indicator will be changed appropriately
 * **WHEN** the user clicks 'create comment' button after entering the comment content
 * **THEN** the comment should be registered in our server and should appear immediately
@@ -552,7 +556,7 @@ Distributed information about fitness might confuse beginners since there is no 
 **Scenario**
 1. The user is on the post detail page. 
 2. If the user clicks the 'delete' button, an alert for the deletion would appear.
-3. If, the user clicks the confirmation button, the server would delete data about the post(including comments).
+3. If the user clicks the confirmation button, the server would delete data about the post(including comments).
 4. The page is redirected to the posts list page and the notification is triggered.
 
 **Exceptions**
@@ -623,7 +627,7 @@ Distributed information about fitness might confuse beginners since there is no 
 ### #24 - Workout information lobby page <Sprint 4>  
 
 **Meta Specs**
-* **Feature**: List all workout related tags
+* **Feature**: List all workout tags
 * **Actor**: Users who want to get information about the workout
 * **Precondition**: The user must be in the login state.
 
@@ -652,8 +656,9 @@ Distributed information about fitness might confuse beginners since there is no 
 
 **Scenario**
 1. The user can see workout information(Youtube links, tagged post, etc).
-2. If the user clicks the youtube item, then the page is redirected to the youtube page.
+2. If the user clicks the youtube item, then new tab is opened with the youtube video link.
 3. If the user clicks the post item, then the page is redirected to the post detail page.
+4. If the user clicks the group item, then the page is redirected to the group detail page.
 
 **Exceptions**
 * Information does not Exist
@@ -667,6 +672,8 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the page is redirected to the youtube page(external)
 * **WHEN** the user clicks a post item
 * **THEN** the page is redirected to the post detail page 
+* **WHEN** the user clicks a group item
+* **THEN** the page is redirected to the group detail page 
 
 
 ## User Interface Requirements Original
