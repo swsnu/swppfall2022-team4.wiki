@@ -14,7 +14,7 @@ Welcome to the swppfall2022-team4 wiki!
 - python manage.py seed_logs -n [#WorkoutLogs]
   - workout log를 생성합니다.
 - python manage.py seed_log_oneday -n [#WorkoutLogs] -i [#UserId] -d [#Date(ex. 2022-12-03)]
-  - 특정 일자와 특정 유저에 대해 log를 생성합니다.  
+  - 특정 일자와 특정 유저에 대해 workout log를 생성합니다.  
   - 유저 ID를 지정하지 않을 경우, 1로 지정됩니다.  
   - 날짜를 지정하지 않을 경우, 오늘 날짜로 지정됩니다.
 - python manage.py seed_groups -n [#Groups]
