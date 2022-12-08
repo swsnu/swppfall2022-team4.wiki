@@ -148,15 +148,13 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ||delete group|2|3|Junho Choi||O|
 ||exit group|2|3|Junho Choi||O|
 ||get group members|2|3|Junho Choi||O|
-||get member profile|2|4|Junho Choi|User|X|
-||create challenge certification|3|4|Junho Choi||X|
-||get challenges certification|3|4|Junho Choi||X|
-||show certification in calender|3|4|Junho Choi||X|
+||get member profile|2|4|Junho Choi|User|O|
+||create challenge certification|3|4|Junho Choi||O|
+||get challenges certification|3|4|Junho Choi||O|
+||show certification in calender|3|4|Junho Choi||O|
 ||create group chat|4|4|Seungha Jeon|Group|O|
-||create video chat|4|4|Junho Choi|Group|X|
 ||group place|2|5|Junho Choi|Group|O|
-||create invitation|3|5|Junho Choi|Group|X|
-||create group posts|2|5|Junho Choi|Group, Post|X|
+||create group posts|2|5|Junyoung Kim|Group, Post|O|
 
 
 ## Testing Plan
