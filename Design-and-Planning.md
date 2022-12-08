@@ -44,13 +44,13 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 ### E-R Diagram
 <p align="center">
 <br/><b>Overview</b><br/>
-<img alt="01_Overview" src="https://user-images.githubusercontent.com/10249736/204076328-2f5dffd5-9c51-413d-bab3-dbfafa4f1420.png">
+<img alt="01_Overview" src="https://user-images.githubusercontent.com/112922554/206369908-4e863b44-2bdb-4954-96c5-6902f1863d68.png">
 <br/><br/><br/><b>User</b><br/>
 <img alt="02_User" src="https://user-images.githubusercontent.com/79067549/203679149-f024faf2-a2f5-4b81-8afc-e3ddc762286c.PNG">
 <br/><br/><br/><b>Group / Place</b><br/>
-<img alt="03_Group/Place" src="https://user-images.githubusercontent.com/112922554/201295211-b70ffb81-54e3-4cdb-8f9d-416b7eee27ea.png">
+<img alt="03_Group/Place" src="https://user-images.githubusercontent.com/112922554/206370069-30a36edf-3eb4-46b1-8495-7b7dd3e770b2.png">
 <br/><br/><br/><b>Workout Log</b><br/>
-<img width="966" alt="04_WorkouLog" src="https://user-images.githubusercontent.com/10249736/204076676-8bde3122-9e9a-490a-bcf0-5f28a8f1aec4.png">
+<img alt="04_WorkoutLog 2022-12-08 오후 3 02 46" src="https://user-images.githubusercontent.com/112922554/206369982-fdb62f44-d0b5-4169-98e7-abbd8802eb9f.png">
 
 <br/><br/><br/><b>Community(& Information, Tag)</b><br/>
 <img width="1616" alt="05_Community" src="https://user-images.githubusercontent.com/10249736/204076240-1ae8f541-3463-4dd2-ad50-c19ca15cea45.png">
