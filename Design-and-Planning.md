@@ -26,11 +26,11 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 <br/><b>Main / User Profile</b><br/>
 <img width="1370" alt="01_User" src="https://user-images.githubusercontent.com/10249736/197466357-50411e5b-85f1-4cdc-b5ac-31905d28d564.png">
 <br/><br/><br/><b>Feature Overview</b><br/>
-<img width="1408" alt="02_Overview" src="https://user-images.githubusercontent.com/10249736/197466371-eb7a9b4c-758f-4d81-aecc-fce4396dfb42.png">
+<img width="874" alt="overview" src="https://user-images.githubusercontent.com/112922554/206369908-4e863b44-2bdb-4954-96c5-6902f1863d68.png">
 <br/><br/><br/><b>Workout Log</b><br/>
-<img width="1398" alt="03_WorkoutLog" src="https://user-images.githubusercontent.com/10249736/197466378-a035e118-ceec-418b-a883-b4e0541fd796.png">
+<img width="896" alt="WorkoutLog 2022-12-08 오후 3 02 46" src="https://user-images.githubusercontent.com/112922554/206369982-fdb62f44-d0b5-4169-98e7-abbd8802eb9f.png">
 <br/><br/><br/><b>Group</b><br/>
-<img width="1314" alt="04_Group" src="https://user-images.githubusercontent.com/10249736/197466395-cdf0594c-a340-402a-8952-844e2cab612d.png">
+<img width="783" alt="Group" src="https://user-images.githubusercontent.com/112922554/206370069-30a36edf-3eb4-46b1-8495-7b7dd3e770b2.png">
 <br/><br/><br/><b>Group Details</b><br/>
 <img width="1385" alt="05_InGroup" src="https://user-images.githubusercontent.com/10249736/197466408-a9079fac-0b6f-4f3d-83ed-e5db29ec57c5.png">
 <br/><br/><br/><b>Community - Posts</b><br/>
