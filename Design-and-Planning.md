@@ -96,12 +96,11 @@ We will use Google, Kakao, and Facebook OAuth APIs to provide social login servi
 |**Daily Log**|/api/fitelement/dailylog/:year/:month/:date/|Get a daily log|Post memo or add a fitelement|X|X|
 |**Group**|/api/group/|Get group list|Create Group|X|X|
 ||/api/group/:group_id/|Get a group|X|X|Delete a group|
-||/api/group/places/|Get place|X|X|X|
-||/api/group/:group_id/cert/:month/|Get monthly cert list|X|X|X|
-||/api/group/:group_id/cert/:date/|Get daily cert list|X|X|X|
-||/api/group/:group_id/cert/:user/|X|Create user cert|X|X|
+||/api/group/:group_id/cert/:year/:month/:date/|Get cert list|Create cert|X|Delete cert|
 ||/api/group/:group_id/member/|Get group’s members|Join group|X|Exit group|
 ||/api/group/:group_id/mem_check/|Get member's status|X|X|X|
+||/api/group/:group_id/leader_change/|X|Post leader change|X|X|
+||/api/group/:group_id/join_permission/|Get join requests|Approve join requests|X|Delete join requests|
 ||/api/group/:group_id/post/|Get group’s posts|Create group post|X|X|
 ||/api/group/:group_id/post/:post_id/|Get group’s post|X|Edit group’s post|Delete group’s post|
 ||/api/group/:group_id/chatroom/|Get group’s chatroom|Create message|X|X|
