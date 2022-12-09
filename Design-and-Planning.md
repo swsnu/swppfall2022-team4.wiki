@@ -11,14 +11,14 @@ Design and Planning Document
 
 ## System Architecture
 ### Deployment
-![system_architecture_1](https://user-images.githubusercontent.com/79067549/197315871-7cae3ebe-b1a7-4ad5-a112-655a3b4ff8f5.png)
-Our services will be deployed through virtual environments using _docker_ on _AWS EC2_ servers. The user communicates with the _NGINX_ web server, and https communication will be applied in the process by using the free SSL/TLS certification provided by _let's encrypt_ and _certbot_. The web server will be connected to the frontend part and the backend part, respectively. Since the backend is Python-based, we will use the _uWSGI_ gateway to enable communication.
+![system_architecture_1](https://user-images.githubusercontent.com/79067549/206621620-a9d42593-b9de-4223-85ff-d59bfac7e422.png)
+Our services will be deployed through virtual environments using _docker_ on _AWS EC2_ servers. The user communicates with the _NGINX_ web server, and https communication will be applied in the process by using the free SSL/TLS certification provided by _let's encrypt_ and _certbot_. The web server will be connected to the frontend part and the backend part, respectively. Since the backend is Python-based, we will use the _uWSGI_ to enable communication. Features that use websockets are processed by ASGI in _Daphne_, and _redis_ is used as the layer for chatting.
 
 ### Development
-![system_architecture_2](https://user-images.githubusercontent.com/79067549/197315886-ee37ea9c-c2b1-400e-b649-65b65dc0de00.png)
+![system_architecture_2](https://user-images.githubusercontent.com/79067549/206621664-b42fdc2f-1c23-4ab8-8dbc-0cdb0d87dea5.png)
 The frontend is built through the _React_ library in the _Typescript_ language. _Redux_ will be used for state management, and _Jest_ and _reaction-testing-libratry_ will be used for testing. _ESLint_ and _Prettier_ will be used as lint tools for collaboration.  
 The backend is built through the _Django_ framework in _Python_ language. As a database, _MySQL_, one of the representative RDBMSs, will be used. _Python unittest_ will be used for testing, and _Pylint_ will be used for Lint tool.  
-We will use Google, Kakao, and Facebook OAuth APIs to provide social login services, and kakaomap APIs for map services. In addition, we will use _sonarcloud_ for static analysis of code, _Travis CI_ for continuous integrated testing, and _Coveralls_ to improve code reliability by increasing code coverage.
+We will use Kakao OAuth APIs to provide social login services, and kakaomap APIs for map services. YouTube API is used to import youTube videos. In addition, we will use _sonarcloud_ for static analysis of code, _Travis CI_ for continuous integrated testing, and _Coveralls_ to improve code reliability by increasing code coverage.
 
 
 ## Design Details
