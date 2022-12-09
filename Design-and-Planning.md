@@ -1,6 +1,6 @@
 # FITogether
 Design and Planning Document  
-26/11/2022, version 1.2
+10/12/2022, version 1.3
 
 
 ## Document Revision History
