@@ -677,7 +677,7 @@ Distributed information about fitness might confuse beginners since there is no 
 * **THEN** the page is redirected to the group detail page 
 
 
-## User Interface Requirements Original
+## User Interface Requirements
 ![Overview](https://user-images.githubusercontent.com/10249736/196857242-59344e50-788e-43bc-aee9-7d77db7597fb.png)
 
 ### User&Main
@@ -698,5 +698,3 @@ Distributed information about fitness might confuse beginners since there is no 
 ![Group](https://user-images.githubusercontent.com/10249736/196857686-c0ad50f2-4c57-41f3-8e9f-b6a21c77d635.png)
 
 * Description: Group-related pages of FITogether. Each group has their own goals to achieve. They can also communicate with other group members in private manner.
-
-## Final User Interface Requirements
