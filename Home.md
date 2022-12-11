@@ -32,3 +32,37 @@ Welcome to the swppfall2022-team4 wiki!
   - 현재 존재하는 모든 댓글 및 답글을 삭제합니다.
 - python manage.py delete_groups
   - 현재 존재하는 모든 그룹을 삭제합니다.
+
+## Summarized Features
+### Workout Routine
+
+### Group
+
+### Community(Posts)
+- Post Main Page
+  - 게시글을 조회할 수 있습니다(Paginated).
+  - Tag, Keyword로 검색이 가능합니다.
+  - 최근 댓글이 달린 글로 이동할 수 있습니다.
+  - 태그 목록을 '자세히보기'를 눌러 확인할 수 있습니다. 이렇게 열린 팝업에서는 태그 카테고리 또는 태그를 생성할 수도 있습니다.
+  - '글 쓰기'를 눌러 글을 작성할 수 있습니다.
+- Post Create & Edit Page
+  - 글의 제목, 내용은 기본적으로 Plain Text입니다. Image, Routine, Group을 첨부할 수 있고, 태그 및 대표 태그도 설정할 수 있습니다.
+- Post Detail Page
+  - 글에 이미지가 첨부되어 있다면 그를 눌러 이미지를 자세히 볼 수 있습니다.
+  - 글의 작성자라면 글을 편집하거나 삭제할 수 있습니다.
+  - 글(혹은 댓글)의 작성자 아바타를 누르면 그 유저에 대한 간단한 정보를 볼 수 있으며, 프로필 or 채팅 페이지로 이동할 수 있습니다.
+  - 글에 좋아요, 싫어요, 스크랩이 가능합니다.
+  - 댓글 및 답글을 작성할 수 있습니다. 답글에 대한 답글은 불가능합니다.
+  - 댓글에도 좋아요, 싫어요가 가능합니다.
+  - 댓글의 작성자라면 댓글을 편집하거나 삭제할 수 있습니다.
+
+### Information
+- Information Lobby Page
+  - 운동 태그 카테고리에 대한 태그가 생성되면 자동으로 Information Detail Page도 생성됩니다.
+  - Information Lobby Page에서는 운동 카테고리 종류별로 구분된 태그들을 조회하고, 이를 눌러 Information Detail Page로 이동할 수 있습니다.
+  - 키워드로 검색할 수 있습니다.
+- Information Detail Page
+  - 그 해당 태그를 가진 그룹과 게시글을 보여줍니다(누르면 그 해당 Detail Page로 이동합니다).
+  - 그 태그의 이름을 기준으로 유튜브 영상을 Crawling해옵니다.
+
+### User, Chatting, Notification
